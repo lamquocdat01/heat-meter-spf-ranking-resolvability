@@ -1,0 +1,65 @@
+{
+ "typed_numbers": {
+  "highlights": [],
+  "abstract": [],
+  "results": []
+ },
+ "typed_contexts": {
+  "highlights": [],
+  "abstract": [],
+  "results": []
+ },
+ "macros_used": 291,
+ "macros_undefined": [],
+ "macros_not_in_trace": [],
+ "sentences_gt35": [],
+ "n_words_body": 5679,
+ "banned_hits": {},
+ "first_occurrences": [
+  18993,
+  19371,
+  27288,
+  27418,
+  29098,
+  32499,
+  38199,
+  57785
+ ],
+ "first_contexts": [
+  "by the flow reading lay between 0.5 and 2; L/min was tested first. \\nFlowLmin{} systems reported L/min, \\nFlowMh{} repor",
+  "and 7.2\\,m$^3$/h (or was unknown), and the step was not the first after a compressor start. These bounds span the combin",
+  "ups.  Two kinds of uncertainty are reported separately. The first is a 95\\,\\% confidence interval from \\nBoot{} bootstra",
+  "s of systems, with ranks recomputed in each resample on the first 1\\,000 draws. Because the fleet is a self-selected set",
+  "an of $1/\\max(\\Delta T, 0.5\\,\\mathrm{K})$ over 0.5\\,K bins (first-order approximation $\\delta/\\Delta T$). Flow drift of ",
+  " of heat lay outside bench coverage: \\regStart{}\\,\\% in the first \\cStartMin{} minutes after a start, \\regLowdT{}\\,\\% be",
+  "and unresolvable pairs by error model. Pre-specified models first; post-review rows are exploratory. Rank-interval width",
+  " SHA-256 (prefix \\preHash{}) at \\preTime{} (UTC+7), and the first request for its time series followed at \\firstReq{}. T"
+ ],
+ "H3_without_range": [],
+ "internal_refs": [],
+ "todo_count": 1,
+ "highlights": [
+  [
+   81,
+   "Meter-error scenarios were propagated through a year of data from 203 heat pumps."
+  ],
+  [
+   75,
+   "Median 95 % rank interval: 19.7 % of the fleet (11.3–26.6 % across models)."
+  ],
+  [
+   67,
+   "Pairs need 0.18–0.21 SPF apart (same meter brand) to be told apart."
+  ],
+  [
+   66,
+   "35.3 % of heat was metered below the meters' rated 3 K minimum ΔT."
+  ],
+  [
+   73,
+   "Electricity metering limits contribute about a third of the SPF variance."
+  ]
+ ],
+ "abstract_words": 250,
+ "n_keywords": 6
+}

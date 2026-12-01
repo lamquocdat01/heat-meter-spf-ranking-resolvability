@@ -1,0 +1,91 @@
+{
+ "label": "post-review, exploratory",
+ "A": {
+  "same_brand": {
+   "h95_no_bias_median": 0.28936664680566776,
+   "d95_with_bias_median": 0.292004170819674
+  },
+  "diff_brand": {
+   "h95_no_bias_median": 0.2867671939822458,
+   "d95_with_bias_median": 0.2891250679353433
+  },
+  "Axioma_Sontex_pair": {
+   "h95_no_bias_median": 0.29123354425016845,
+   "d95_with_bias_median": 0.2937485546823754
+  },
+  "pair_with_untested": {
+   "h95_no_bias_median": 0.28073260207046824,
+   "d95_with_bias_median": 0.2833819515305984
+  },
+  "same_brand_tested": {
+   "h95_no_bias_median": 0.29095585173423816,
+   "d95_with_bias_median": 0.2933544273523599
+  }
+ },
+ "B_pooled": {
+  "same_brand": {
+   "h95_no_bias_median": 0.18517687384317583,
+   "d95_with_bias_median": 0.19518218199531442
+  },
+  "diff_brand": {
+   "h95_no_bias_median": 0.2224716365626313,
+   "d95_with_bias_median": 0.30344279489474063
+  },
+  "Axioma_Sontex_pair": {
+   "h95_no_bias_median": 0.20092428329530415,
+   "d95_with_bias_median": 0.3049150030295644
+  },
+  "pair_with_untested": {
+   "h95_no_bias_median": 0.25146305463840485,
+   "d95_with_bias_median": 0.29388792855418
+  },
+  "same_brand_tested": {
+   "h95_no_bias_median": 0.18554456752794649,
+   "d95_with_bias_median": 0.19575358594039108
+  }
+ },
+ "B_oem": {
+  "same_brand": {
+   "h95_no_bias_median": 0.18089885553412224,
+   "d95_with_bias_median": 0.19382950458212023
+  },
+  "diff_brand": {
+   "h95_no_bias_median": 0.2310103159718655,
+   "d95_with_bias_median": 0.3134550543307178
+  },
+  "Axioma_Sontex_pair": {
+   "h95_no_bias_median": 0.1960327773573054,
+   "d95_with_bias_median": 0.3169167933927234
+  },
+  "pair_with_untested": {
+   "h95_no_bias_median": 0.25213068184172993,
+   "d95_with_bias_median": 0.3066374987396371
+  },
+  "same_brand_tested": {
+   "h95_no_bias_median": 0.1803954021084732,
+   "d95_with_bias_median": 0.19367573233655996
+  }
+ },
+ "B_bre": {
+  "same_brand": {
+   "h95_no_bias_median": 0.12093579456269725,
+   "d95_with_bias_median": 0.14838955740975207
+  },
+  "diff_brand": {
+   "h95_no_bias_median": 0.12103090382927187,
+   "d95_with_bias_median": 0.14933352508835707
+  },
+  "Axioma_Sontex_pair": {
+   "h95_no_bias_median": 0.12108567622433045,
+   "d95_with_bias_median": 0.14785452748490652
+  },
+  "pair_with_untested": {
+   "h95_no_bias_median": 0.12090979828293995,
+   "d95_with_bias_median": 0.15111770658925405
+  },
+  "same_brand_tested": {
+   "h95_no_bias_median": 0.1210264070515144,
+   "d95_with_bias_median": 0.14777038524248973
+  }
+ }
+}

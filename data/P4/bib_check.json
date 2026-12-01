@@ -1,0 +1,28 @@
+{
+ "n_cited": 36,
+ "missing_in_bib": [],
+ "n_lit_bib": 54,
+ "lit_not_cited": [
+  "baack2020",
+  "bayer2024",
+  "brudermueller2023",
+  "iliu2026",
+  "jcgm100_2008",
+  "lee2025",
+  "lmmle2023",
+  "love2017",
+  "lundstrm2020b",
+  "pli2016",
+  "razmjoo2026",
+  "seo2026",
+  "shuo2017",
+  "sun2021",
+  "walther2021",
+  "watson2021",
+  "zhan2023",
+  "zhuang2026"
+ ],
+ "title_override": {
+  "marshall1998": "Reliability of league tables of in vitro fertilisation clinics: retrospective analysis of live birth rates"
+ }
+}

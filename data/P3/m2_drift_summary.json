@@ -1,0 +1,55 @@
+{
+ "n_pairs": 172,
+ "observed_median_abs_dSPF": 0.14690148069707165,
+ "WBIN_median_perK": 0.3234039168843488,
+ "D0_reproduces_P2": {
+  "max_abs_diff": 0.0,
+  "detail": {
+   "A_T1": {
+    "median_d95_within": 0.0,
+    "frac_sys_change_resolvable": 0.0,
+    "spearman_expected_median": 0.0
+   },
+   "A_T2": {
+    "median_d95_within": 0.0,
+    "frac_sys_change_resolvable": 0.0,
+    "spearman_expected_median": 0.0
+   },
+   "B_pooled": {
+    "median_d95_within": 0.0,
+    "frac_sys_change_resolvable": 0.0,
+    "spearman_expected_median": 0.0
+   }
+  }
+ },
+ "breakeven": {
+  "A_T1": {
+   "d_K_within_eq_observed_abs_dSPF": 0.12,
+   "d_K_within_eq_between": 0.24
+  },
+  "A_T2": {
+   "d_K_within_eq_observed_abs_dSPF": 0.13,
+   "d_K_within_eq_between": 0.15
+  },
+  "B_pooled": {
+   "d_K_within_eq_observed_abs_dSPF": 0.12,
+   "d_K_within_eq_between": 0.23
+  }
+ },
+ "placement_rule": {
+  "ratio_D5_B_pooled": 0.5420213727387254,
+  "threshold": 0.5,
+  "decision": "M2 xuống Discussion, không vào abstract/highlights"
+ },
+ "D6": {
+  "n_both_years": 166,
+  "median_abs_diff_K": 0.007999897003174716,
+  "p90_abs_diff_K": 0.17508250872293996,
+  "frac_gt_0.05K": 0.1927710843373494,
+  "frac_gt_0.10K": 0.15060240963855423,
+  "frac_gt_0.20K": 0.10240963855421686,
+  "median_dT0_S0": 0.0010000228881850148,
+  "median_dT0_V1": 0.0023330370585128435,
+  "label": "exploratory; crude upper bound, not pure drift"
+ }
+}

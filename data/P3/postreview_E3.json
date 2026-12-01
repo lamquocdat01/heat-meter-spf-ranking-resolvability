@@ -1,0 +1,20 @@
+{
+ "label": "post-review, exploratory",
+ "n_new": 31,
+ "A": {
+  "in_fleet_rank_width_median_new": 55.0,
+  "in_fleet_rank_width_median_new_frac": 0.270935960591133,
+  "in_fleet_unresolvable_pairs_with_new": 0.3403484560979817,
+  "within31_rank_width_median": 8.0,
+  "within31_rank_width_frac": 0.25806451612903225,
+  "within31_unresolvable": 0.3333333333333333
+ },
+ "B_pooled": {
+  "in_fleet_rank_width_median_new": 38.0,
+  "in_fleet_rank_width_median_new_frac": 0.18719211822660098,
+  "in_fleet_unresolvable_pairs_with_new": 0.2409867172675522,
+  "within31_rank_width_median": 6.0,
+  "within31_rank_width_frac": 0.1935483870967742,
+  "within31_unresolvable": 0.2064516129032258
+ }
+}

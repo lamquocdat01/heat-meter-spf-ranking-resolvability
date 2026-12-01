@@ -1,0 +1,20 @@
+\begin{tabular}{lrrrrr}
+\toprule
+Scenario & \multicolumn{3}{c}{Within/between ratio} & \multicolumn{2}{c}{Bench, pooled} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+ & Legal, F & Legal, D & Bench & Changes resolvable (\%) & Expected $\rho_S$ \\
+\midrule
+No drift & 0.04 & 0.07 & 0.04 & 98 & 0.9999 \\
+D1: $\Delta T$ pair, bound 0.05\,K & 0.23 & 0.36 & 0.24 & 78 & 0.9957 \\
+D1: $\Delta T$ pair, bound 0.10\,K & 0.44 & 0.69 & 0.46 & 54 & 0.9847 \\
+D1: $\Delta T$ pair, bound 0.20\,K & 0.85 & 1.36 & 0.90 & 30 & 0.9458 \\
+D2: flow $\pm$1\,\% & 0.15 & 0.23 & 0.15 & 86 & 0.9983 \\
+D2: flow $\pm$2\,\% & 0.28 & 0.43 & 0.29 & 70 & 0.9941 \\
+D3: electricity $\pm$0.5\,\% & 0.09 & 0.14 & 0.09 & 94 & 0.9994 \\
+D3: electricity $\pm$1\,\% & 0.15 & 0.23 & 0.15 & 86 & 0.9983 \\
+D4: 5\,\% meters replaced & 0.06 & 0.09 & 0.05 & 97 & 0.9994 \\
+D4: 10\,\% meters replaced & 0.33 & 0.27 & 0.15 & 86 & 0.9989 \\
+D4: 20\,\% meters replaced & 0.55 & 0.45 & 0.28 & 71 & 0.9976 \\
+D5: combined & 0.54 & 0.81 & 0.54 & 48 & 0.9821 \\
+\bottomrule
+\end{tabular}

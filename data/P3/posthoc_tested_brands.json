@@ -1,0 +1,20 @@
+{
+ "label": "post hoc, not pre-specified",
+ "n_systems": 163,
+ "n_axioma": 82,
+ "n_sontex": 81,
+ "rank_width95_median": 32.0,
+ "rank_width95_median_frac_N": 0.19631901840490798,
+ "H3_ci95": [
+  0.15966257668711656,
+  0.2147239263803681
+ ],
+ "frac_pairs_unresolvable": 0.2303264409603878,
+ "H4_ci95": [
+  0.20381239219428507,
+  0.2572194824584313
+ ],
+ "min_resolvable_dSPF_median_same_brand": 0.1968182010994251,
+ "min_resolvable_dSPF_median_diff_brand": 0.30558030097536,
+ "note": "rng stream starts at the same seed as P2 run_M1 but draws B_pooled directly (in P2 layer A was drawn first), so draws are not identical to P2"
+}

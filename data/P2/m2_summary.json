@@ -1,0 +1,41 @@
+{
+ "n_pairs": 172,
+ "note": "cửa sổ S0 là dữ liệu đã nhìn (P1)",
+ "A_T1": {
+  "median_d95_within": 0.012702134120849029,
+  "median_d95_between": 0.29015740195455264,
+  "ratio_within_over_between": 0.043776702008238154,
+  "frac_sys_change_resolvable": 0.9593023255813954,
+  "spearman_observed": 0.8428238815017876,
+  "spearman_expected_measurement_only_median": 0.9996839794067773,
+  "spearman_expected_ci95": [
+   0.9994150671072088,
+   0.9998136893517567
+  ]
+ },
+ "A_T2": {
+  "median_d95_within": 0.012123684723882488,
+  "median_d95_between": 0.1791568109024848,
+  "ratio_within_over_between": 0.06767080002602535,
+  "frac_sys_change_resolvable": 0.9534883720930233,
+  "spearman_observed": 0.8428238815017876,
+  "spearman_expected_measurement_only_median": 0.999759447011129,
+  "spearman_expected_ci95": [
+   0.999603736118088,
+   0.9998491237503624
+  ]
+ },
+ "B_pooled": {
+  "median_d95_within": 0.011280543665070237,
+  "median_d95_between": 0.27651775345668117,
+  "ratio_within_over_between": 0.04079500691747602,
+  "frac_sys_change_resolvable": 0.9825581395348837,
+  "spearman_observed": 0.8428238815017876,
+  "spearman_expected_measurement_only_median": 0.9999174573077402,
+  "spearman_expected_ci95": [
+   0.9996341589960921,
+   0.9999858498241839
+  ]
+ },
+ "median_abs_dSPF_observed": 0.14690148069707165
+}

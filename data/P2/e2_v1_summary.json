@@ -1,0 +1,453 @@
+{
+ "layerA_E1_1pct": {
+  "median_hw": 0.18421393612318182,
+  "median_hw_ci95": [
+   0.1779,
+   0.189
+  ],
+  "frac_ge025": 0.024630541871921183,
+  "frac_ge010": 1.0,
+  "median_hw_by_brand": {
+   "Axioma": 0.1855,
+   "Danfoss": 0.1657,
+   "Kamstrup": 0.1655,
+   "Sharky": 0.1609,
+   "Sontex": 0.1866
+  }
+ },
+ "layerA_MID2_lt5": {
+  "median_hw": 0.1996346504390969,
+  "median_hw_ci95": [
+   0.1933,
+   0.2063
+  ],
+  "frac_ge025": 0.06403940886699508,
+  "frac_ge010": 1.0,
+  "median_hw_by_brand": {
+   "Axioma": 0.2011,
+   "Danfoss": 0.1825,
+   "Kamstrup": 0.18,
+   "Sharky": 0.1819,
+   "Sontex": 0.2048
+  }
+ },
+ "layerB_pooled_MID2_lt5": {
+  "median_U95_B": 0.15459536262580675,
+  "median_U95_B_ci95": [
+   0.1513,
+   0.1609
+  ],
+  "frac_ge025": 0.0049261083743842365,
+  "frac_lt010": 0.009852216748768473,
+  "median_U95_by_brand": {
+   "Axioma": 0.1528,
+   "Danfoss": 0.2001,
+   "Kamstrup": 0.2094,
+   "Sharky": 0.2361,
+   "Sontex": 0.1488
+  },
+  "median_bias_by_brand": {
+   "Axioma": 0.0909,
+   "Danfoss": 0.0056,
+   "Kamstrup": 0.0049,
+   "Sharky": 0.0028,
+   "Sontex": -0.0121
+  }
+ },
+ "layerB_pooled_E1_1pct": {
+  "median_U95_B": 0.13759932661930918,
+  "median_U95_B_ci95": [
+   0.133,
+   0.1414
+  ],
+  "frac_ge025": 0.0049261083743842365,
+  "frac_lt010": 0.029556650246305417,
+  "median_U95_by_brand": {
+   "Axioma": 0.1348,
+   "Danfoss": 0.1925,
+   "Kamstrup": 0.2062,
+   "Sharky": 0.2281,
+   "Sontex": 0.1303
+  },
+  "median_bias_by_brand": {
+   "Axioma": 0.0911,
+   "Danfoss": 0.0064,
+   "Kamstrup": 0.0059,
+   "Sharky": 0.0033,
+   "Sontex": -0.0121
+  }
+ },
+ "layerB_oem_MID2_lt5": {
+  "median_U95_B": 0.15785213035400236,
+  "median_U95_B_ci95": [
+   0.1529,
+   0.1677
+  ],
+  "frac_ge025": 0.08866995073891626,
+  "frac_lt010": 0.0049261083743842365,
+  "median_U95_by_brand": {
+   "Axioma": 0.1507,
+   "Danfoss": 0.2295,
+   "Kamstrup": 0.2357,
+   "Sharky": 0.2404,
+   "Sontex": 0.1471
+  },
+  "median_bias_by_brand": {
+   "Axioma": 0.0988,
+   "Danfoss": 0.0304,
+   "Kamstrup": 0.0336,
+   "Sharky": 0.0335,
+   "Sontex": -0.0199
+  }
+ },
+ "layerB_oem_E1_1pct": {
+  "median_U95_B": 0.14074137309889112,
+  "median_U95_B_ci95": [
+   0.1341,
+   0.1494
+  ],
+  "frac_ge025": 0.07881773399014778,
+  "frac_lt010": 0.06403940886699508,
+  "median_U95_by_brand": {
+   "Axioma": 0.131,
+   "Danfoss": 0.2291,
+   "Kamstrup": 0.2285,
+   "Sharky": 0.2285,
+   "Sontex": 0.13
+  },
+  "median_bias_by_brand": {
+   "Axioma": 0.0986,
+   "Danfoss": 0.0324,
+   "Kamstrup": 0.0338,
+   "Sharky": 0.0361,
+   "Sontex": -0.0215
+  }
+ },
+ "layerB_bre_MID2_lt5": {
+  "median_U95_B": 0.11011710986797563,
+  "median_U95_B_ci95": [
+   0.109,
+   0.1142
+  ],
+  "frac_ge025": 0.0,
+  "frac_lt010": 0.2315270935960591,
+  "median_U95_by_brand": {
+   "Axioma": 0.1098,
+   "Danfoss": 0.098,
+   "Kamstrup": 0.1068,
+   "Sharky": 0.1192,
+   "Sontex": 0.1124
+  },
+  "median_bias_by_brand": {
+   "Axioma": -0.106,
+   "Danfoss": -0.0774,
+   "Kamstrup": -0.0846,
+   "Sharky": -0.1077,
+   "Sontex": -0.1045
+  }
+ },
+ "layerB_bre_E1_1pct": {
+  "median_U95_B": 0.0895757891813358,
+  "median_U95_B_ci95": [
+   0.0866,
+   0.0927
+  ],
+  "frac_ge025": 0.0,
+  "frac_lt010": 0.7635467980295566,
+  "median_U95_by_brand": {
+   "Axioma": 0.0885,
+   "Danfoss": 0.0805,
+   "Kamstrup": 0.0854,
+   "Sharky": 0.0984,
+   "Sontex": 0.0912
+  },
+  "median_bias_by_brand": {
+   "Axioma": -0.1068,
+   "Danfoss": -0.0782,
+   "Kamstrup": -0.0858,
+   "Sharky": -0.1086,
+   "Sontex": -0.105
+  }
+ },
+ "elec_shares": [
+  {
+   "scenario": "E1_1pct",
+   "layer": "A",
+   "elec_var_share_median": 0.050368735331556155,
+   "hw_median": 0.18375018463334114,
+   "elec_bias_median": 3.773024015264617e-06
+  },
+  {
+   "scenario": "E1_1pct",
+   "layer": "B",
+   "elec_var_share_median": 0.10572611732826313,
+   "hw_median": 0.13719893158603735,
+   "elec_bias_median": 3.773024015264617e-06
+  },
+  {
+   "scenario": "E2",
+   "layer": "A",
+   "elec_var_share_median": 0.050150889159834906,
+   "hw_median": 0.18383273145808965,
+   "elec_bias_median": -1.9063410371684947e-06
+  },
+  {
+   "scenario": "E2",
+   "layer": "B",
+   "elec_var_share_median": 0.10614122518784433,
+   "hw_median": 0.1371875367453641,
+   "elec_bias_median": -1.9063410371684947e-06
+  },
+  {
+   "scenario": "E3",
+   "layer": "A",
+   "elec_var_share_median": 0.05167833257595674,
+   "hw_median": 0.1838581862646087,
+   "elec_bias_median": 4.543346462614607e-06
+  },
+  {
+   "scenario": "E3",
+   "layer": "B",
+   "elec_var_share_median": 0.10747926882210557,
+   "hw_median": 0.1364141620274104,
+   "elec_bias_median": 4.543346462614607e-06
+  },
+  {
+   "scenario": "E4_miss",
+   "layer": "A",
+   "elec_var_share_median": 0.09605334197760297,
+   "hw_median": 0.18844069735610303,
+   "elec_bias_median": -0.009462758038509744
+  },
+  {
+   "scenario": "E4_miss",
+   "layer": "B",
+   "elec_var_share_median": 0.18375116971507616,
+   "hw_median": 0.14511037174465047,
+   "elec_bias_median": -0.009462758038509744
+  },
+  {
+   "scenario": "EM_MIDB_2pct",
+   "layer": "A",
+   "elec_var_share_median": 0.17563959624945724,
+   "hw_median": 0.19988532158360273,
+   "elec_bias_median": -1.3693001328406981e-05
+  },
+  {
+   "scenario": "EM_MIDB_2pct",
+   "layer": "B",
+   "elec_var_share_median": 0.32162252558170534,
+   "hw_median": 0.1560427858865021,
+   "elec_bias_median": -1.3693001328406981e-05
+  },
+  {
+   "scenario": "EM_miss",
+   "layer": "A",
+   "elec_var_share_median": 0.2126871427833174,
+   "hw_median": 0.2035239282096175,
+   "elec_bias_median": -0.009407637571852144
+  },
+  {
+   "scenario": "EM_miss",
+   "layer": "B",
+   "elec_var_share_median": 0.3670820157163697,
+   "hw_median": 0.16206717534604942,
+   "elec_bias_median": -0.009407637571852144
+  },
+  {
+   "scenario": "IEC1_lt5",
+   "layer": "A",
+   "elec_var_share_median": 0.05133467561289249,
+   "hw_median": 0.18449174640931165,
+   "elec_bias_median": -3.048355647133666e-06
+  },
+  {
+   "scenario": "IEC1_lt5",
+   "layer": "B",
+   "elec_var_share_median": 0.10750716165790247,
+   "hw_median": 0.13601782026915488,
+   "elec_bias_median": -3.048355647133666e-06
+  },
+  {
+   "scenario": "MID25_lt5",
+   "layer": "A",
+   "elec_var_share_median": 0.24852456692666008,
+   "hw_median": 0.20985620411397998,
+   "elec_bias_median": 1.2870027143677988e-05
+  },
+  {
+   "scenario": "MID25_lt5",
+   "layer": "B",
+   "elec_var_share_median": 0.42654720101961463,
+   "hw_median": 0.167255944994392,
+   "elec_bias_median": 1.2870027143677988e-05
+  },
+  {
+   "scenario": "MID2_lt10",
+   "layer": "A",
+   "elec_var_share_median": 0.17786982961575867,
+   "hw_median": 0.1993638928781416,
+   "elec_bias_median": 6.691483968629462e-06
+  },
+  {
+   "scenario": "MID2_lt10",
+   "layer": "B",
+   "elec_var_share_median": 0.3233726759844428,
+   "hw_median": 0.15609613881511497,
+   "elec_bias_median": 6.691483968629462e-06
+  },
+  {
+   "scenario": "MID2_lt5",
+   "layer": "A",
+   "elec_var_share_median": 0.1756096968870141,
+   "hw_median": 0.19975986077545826,
+   "elec_bias_median": 1.5385393273976206e-05
+  },
+  {
+   "scenario": "MID2_lt5",
+   "layer": "B",
+   "elec_var_share_median": 0.32105175135800335,
+   "hw_median": 0.1554959304711565,
+   "elec_bias_median": 1.5385393273976206e-05
+  },
+  {
+   "scenario": "MID2_miss",
+   "layer": "A",
+   "elec_var_share_median": 0.212370109802818,
+   "hw_median": 0.20366858917787178,
+   "elec_bias_median": -0.009557133414359383
+  },
+  {
+   "scenario": "MID2_miss",
+   "layer": "B",
+   "elec_var_share_median": 0.364693168716317,
+   "hw_median": 0.16329236837210725,
+   "elec_bias_median": -0.009557133414359383
+  }
+ ],
+ "elec_lowload": {
+  "pf0.5_ltItr": {
+   "frac_sys_ge5pct": 0.054187192118226604,
+   "ci95": [
+    0.0246,
+    0.0837
+   ],
+   "median_share": 0.021013237202119228,
+   "p90_share": 0.040972085796071395
+  },
+  "pf0.5_ltImin": {
+   "frac_sys_ge5pct": 0.024630541871921183,
+   "ci95": [
+    0.0049,
+    0.0493
+   ],
+   "median_share": 0.01326498465914607,
+   "p90_share": 0.030569758353783814
+  },
+  "pf0.8_ltItr": {
+   "frac_sys_ge5pct": 0.09852216748768473,
+   "ci95": [
+    0.0639,
+    0.1379
+   ],
+   "median_share": 0.022960482552437527,
+   "p90_share": 0.046590752902427805
+  },
+  "pf0.8_ltImin": {
+   "frac_sys_ge5pct": 0.03940886699507389,
+   "ci95": [
+    0.0148,
+    0.069
+   ],
+   "median_share": 0.018935417009404303,
+   "p90_share": 0.038393777751247665
+  },
+  "pf1.0_ltItr": {
+   "frac_sys_ge5pct": 0.10837438423645321,
+   "ci95": [
+    0.069,
+    0.1527
+   ],
+   "median_share": 0.023505882558658264,
+   "p90_share": 0.05315810356650844
+  },
+  "pf1.0_ltImin": {
+   "frac_sys_ge5pct": 0.054187192118226604,
+   "ci95": [
+    0.0246,
+    0.0837
+   ],
+   "median_share": 0.021013237202119228,
+   "p90_share": 0.040972085796071395
+  }
+ },
+ "standby_W_median": 9.476666609446207,
+ "n_not_SDM120": 15,
+ "domoney": {
+  "U_dom_timemean": {
+   "median": 0.20089169599906379,
+   "ci95": [
+    0.191,
+    0.2076
+   ],
+   "frac_ge010": 1.0,
+   "frac_ge025": 0.1625615763546798,
+   "frac_within_0.10_0.15": 0.10344827586206896
+  },
+  "U_dom_energyw": {
+   "median": 0.1758914956480339,
+   "ci95": [
+    0.1688,
+    0.1821
+   ],
+   "frac_ge010": 1.0,
+   "frac_ge025": 0.024630541871921183,
+   "frac_within_0.10_0.15": 0.2019704433497537
+  },
+  "U_dom_SH": {
+   "median": 0.20382052389002578,
+   "ci95": [
+    0.1917,
+    0.2111
+   ],
+   "frac_ge010": 1.0,
+   "frac_ge025": 0.17733990147783252,
+   "frac_within_0.10_0.15": 0.09359605911330049
+  },
+  "hw_layerA_MC_elec1pct": {
+   "median": 0.18421393612318182,
+   "ci95": [
+    0.1763,
+    0.1896
+   ],
+   "frac_ge010": 1.0,
+   "frac_ge025": 0.024630541871921183,
+   "frac_within_0.10_0.15": 0.16748768472906403
+  },
+  "U95_layerB_pooled_elec1pct": {
+   "median": 0.13759932661930918,
+   "ci95": [
+    0.133,
+    0.1414
+   ],
+   "frac_ge010": 0.9704433497536946,
+   "frac_ge025": 0.0049261083743842365,
+   "frac_within_0.10_0.15": 0.6502463054187192
+  },
+  "envelope_arith": {
+   "median": 0.2675679021485003,
+   "ci95": [
+    0.256,
+    0.2771
+   ],
+   "frac_ge010": 1.0,
+   "frac_ge025": 0.6206896551724138,
+   "frac_within_0.10_0.15": 0.0
+  },
+  "ratio_layerA_over_Udom_timemean_median": 0.9371613832365602,
+  "ratio_layerB_over_Udom_timemean_median": 0.6882759952870345,
+  "median_dT_op_timemean_run": 2.947929294976416
+ },
+ "N": 203,
+ "header": "XÁC NHẬN P2 — tập V1 (12/2024–11/2025), PREREG_P2_N08.md; lớp A là đường bao MPE (Monte Carlo), không phải U95"
+}

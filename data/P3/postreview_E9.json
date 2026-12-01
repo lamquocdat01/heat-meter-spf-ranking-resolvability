@@ -1,0 +1,24 @@
+{
+ "label": "post-review, exploratory",
+ "median": -0.042979323131654645,
+ "q25_q75": [
+  -0.05890470323451025,
+  -0.025491764769917324
+ ],
+ "p5_p95": [
+  -0.3215439672615148,
+  0.07521946354429529
+ ],
+ "frac_abs_gt_0.10": 0.1724137931034483,
+ "sd": 0.16307942865570813,
+ "spearman_with": {
+  "neg_heat_ratio_on100": -0.46595390325059827,
+  "missing_frac": -0.03026454761523189,
+  "heat_frac_dhw": 0.04475167053688095,
+  "frac_b_dTle0_on100": 0.03772979974939087
+ },
+ "spearman_rank_platform_vs_series": 0.9552346394319907,
+ "rank_width_median_series": 40.0,
+ "rank_width_frac_series": 0.19704433497536947,
+ "note": "chuỗi 5 phút cắt nhiệt âm (clip ≥ 0) khi tính spf_series; nền tảng: cách xử lý nhiệt âm không biết"
+}

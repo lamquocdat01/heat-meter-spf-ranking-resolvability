@@ -1,0 +1,324 @@
+{
+ "E1": {
+  "label": "post-review, exploratory",
+  "f0.0": {
+   "median_halfwidth": 0.1557608275160698,
+   "rank_width_median": 40.0,
+   "rank_width_frac": 0.19704433497536947,
+   "unresolvable": 0.2527922743013218
+  },
+  "f0.5": {
+   "median_halfwidth": 0.20734115587839574,
+   "rank_width_median": 54.0,
+   "rank_width_frac": 0.2660098522167488,
+   "unresolvable": 0.3313661415402624
+  },
+  "f1.0": {
+   "median_halfwidth": 0.242166417372897,
+   "rank_width_median": 64.0,
+   "rank_width_frac": 0.31527093596059114,
+   "unresolvable": 0.38965029507876897
+  },
+  "halfwidth_change_f1_vs_f0_pct": 55.473247821512,
+  "sigma_e_pooled_point": 2.40102224393311
+ },
+ "E2": {
+  "label": "post-review, exploratory",
+  "boxes_m3h": {
+   "OEM": [
+    1.43,
+    5.84,
+    0.324,
+    0.5760000000000001
+   ],
+   "BRE": [
+    3.0,
+    10.0,
+    0.18000000000000002,
+    7.2
+   ]
+  },
+  "frac_heat_in_OEM_box": 0.0160683442314451,
+  "frac_heat_in_BRE_box": 0.609264515133086,
+  "frac_heat_in_union": 0.6102684578557318,
+  "frac_heat_flow_unknown": 0.034014670949909204,
+  "frac_lt3K_heat_in_OEM_box": 0.002846450289359395,
+  "frac_heat_lt3K": 0.35269989656896283,
+  "old_definition_covered_fleet": 0.932665166532657
+ },
+ "E3": {
+  "label": "post-review, exploratory",
+  "n_new": 31,
+  "A": {
+   "in_fleet_rank_width_median_new": 55.0,
+   "in_fleet_rank_width_median_new_frac": 0.270935960591133,
+   "in_fleet_unresolvable_pairs_with_new": 0.3403484560979817,
+   "within31_rank_width_median": 8.0,
+   "within31_rank_width_frac": 0.25806451612903225,
+   "within31_unresolvable": 0.3333333333333333
+  },
+  "B_pooled": {
+   "in_fleet_rank_width_median_new": 38.0,
+   "in_fleet_rank_width_median_new_frac": 0.18719211822660098,
+   "in_fleet_unresolvable_pairs_with_new": 0.2409867172675522,
+   "within31_rank_width_median": 6.0,
+   "within31_rank_width_frac": 0.1935483870967742,
+   "within31_unresolvable": 0.2064516129032258
+  }
+ },
+ "E4": {
+  "label": "post-review, exploratory",
+  "B_pooled": {
+   "n5_same": 0.08783340385461232,
+   "n5_diff": 0.21525216777041184,
+   "n20_same": 0.04398063280773581,
+   "n20_diff": 0.18759413017549734,
+   "n40_same": 0.030977966647436912,
+   "n40_diff": 0.18134382545761873,
+   "n50_same": "infeasible (82 Axioma, 81 Sontex)",
+   "n50_diff": 0.180317415699803
+  },
+  "A": {
+   "n5_same": 0.13291357264989556,
+   "n5_diff": 0.13238490901924893,
+   "n20_same": 0.06685326374396039,
+   "n20_diff": 0.06666195901543154,
+   "n40_same": 0.04717065860827468,
+   "n40_diff": 0.04714765186092132,
+   "n50_same": "infeasible (82 Axioma, 81 Sontex)",
+   "n50_diff": 0.04223419219893442
+  }
+ },
+ "E5": {
+  "label": "post-review, exploratory",
+  "A": {
+   "same_brand": {
+    "h95_no_bias_median": 0.28936664680566776,
+    "d95_with_bias_median": 0.292004170819674
+   },
+   "diff_brand": {
+    "h95_no_bias_median": 0.2867671939822458,
+    "d95_with_bias_median": 0.2891250679353433
+   },
+   "Axioma_Sontex_pair": {
+    "h95_no_bias_median": 0.29123354425016845,
+    "d95_with_bias_median": 0.2937485546823754
+   },
+   "pair_with_untested": {
+    "h95_no_bias_median": 0.28073260207046824,
+    "d95_with_bias_median": 0.2833819515305984
+   },
+   "same_brand_tested": {
+    "h95_no_bias_median": 0.29095585173423816,
+    "d95_with_bias_median": 0.2933544273523599
+   }
+  },
+  "B_pooled": {
+   "same_brand": {
+    "h95_no_bias_median": 0.18517687384317583,
+    "d95_with_bias_median": 0.19518218199531442
+   },
+   "diff_brand": {
+    "h95_no_bias_median": 0.2224716365626313,
+    "d95_with_bias_median": 0.30344279489474063
+   },
+   "Axioma_Sontex_pair": {
+    "h95_no_bias_median": 0.20092428329530415,
+    "d95_with_bias_median": 0.3049150030295644
+   },
+   "pair_with_untested": {
+    "h95_no_bias_median": 0.25146305463840485,
+    "d95_with_bias_median": 0.29388792855418
+   },
+   "same_brand_tested": {
+    "h95_no_bias_median": 0.18554456752794649,
+    "d95_with_bias_median": 0.19575358594039108
+   }
+  },
+  "B_oem": {
+   "same_brand": {
+    "h95_no_bias_median": 0.18089885553412224,
+    "d95_with_bias_median": 0.19382950458212023
+   },
+   "diff_brand": {
+    "h95_no_bias_median": 0.2310103159718655,
+    "d95_with_bias_median": 0.3134550543307178
+   },
+   "Axioma_Sontex_pair": {
+    "h95_no_bias_median": 0.1960327773573054,
+    "d95_with_bias_median": 0.3169167933927234
+   },
+   "pair_with_untested": {
+    "h95_no_bias_median": 0.25213068184172993,
+    "d95_with_bias_median": 0.3066374987396371
+   },
+   "same_brand_tested": {
+    "h95_no_bias_median": 0.1803954021084732,
+    "d95_with_bias_median": 0.19367573233655996
+   }
+  },
+  "B_bre": {
+   "same_brand": {
+    "h95_no_bias_median": 0.12093579456269725,
+    "d95_with_bias_median": 0.14838955740975207
+   },
+   "diff_brand": {
+    "h95_no_bias_median": 0.12103090382927187,
+    "d95_with_bias_median": 0.14933352508835707
+   },
+   "Axioma_Sontex_pair": {
+    "h95_no_bias_median": 0.12108567622433045,
+    "d95_with_bias_median": 0.14785452748490652
+   },
+   "pair_with_untested": {
+    "h95_no_bias_median": 0.12090979828293995,
+    "d95_with_bias_median": 0.15111770658925405
+   },
+   "same_brand_tested": {
+    "h95_no_bias_median": 0.1210264070515144,
+    "d95_with_bias_median": 0.14777038524248973
+   }
+  }
+ },
+ "E6": {
+  "label": "post-review, exploratory",
+  "A": 0.9724137931034482,
+  "B_pooled": 0.9630541871921182,
+  "B_oem": 0.9610837438423645,
+  "B_bre": 0.9310344827586207,
+  "all_pairs_for_reference": {
+   "A": 0.34019411793396087,
+   "B_pooled": 0.25230454079890746,
+   "B_oem": 0.2582061161781203,
+   "B_bre": 0.1519289860020485
+  }
+ },
+ "E7": {
+  "label": "post-review, exploratory",
+  "B_pooled_direct": {
+   "1000": 40.0,
+   "2000": 41.0,
+   "4000": 41.0,
+   "8000": 41.0
+  },
+  "P2_matrix_4000": 40.02499999999999
+ },
+ "E8": {
+  "label": "post-review, exploratory",
+  "B_pooled_elec_50pct_common": {
+   "rank_width_median": 37.0,
+   "rank_width_frac": 0.18226600985221675,
+   "unresolvable": 0.23220992049943912
+  },
+  "A_50pct_common_within_brand": {
+   "rank_width_median": 51.0,
+   "rank_width_frac": 0.2512315270935961,
+   "unresolvable": 0.3167829098180754
+  },
+  "reference_P2": {
+   "B_pooled": 40.02499999999999,
+   "A": 54.0
+  }
+ },
+ "E9": {
+  "label": "post-review, exploratory",
+  "median": -0.042979323131654645,
+  "q25_q75": [
+   -0.05890470323451025,
+   -0.025491764769917324
+  ],
+  "p5_p95": [
+   -0.3215439672615148,
+   0.07521946354429529
+  ],
+  "frac_abs_gt_0.10": 0.1724137931034483,
+  "sd": 0.16307942865570813,
+  "spearman_with": {
+   "neg_heat_ratio_on100": -0.46595390325059827,
+   "missing_frac": -0.03026454761523189,
+   "heat_frac_dhw": 0.04475167053688095,
+   "frac_b_dTle0_on100": 0.03772979974939087
+  },
+  "spearman_rank_platform_vs_series": 0.9552346394319907,
+  "rank_width_median_series": 40.0,
+  "rank_width_frac_series": 0.19704433497536947,
+  "note": "chuỗi 5 phút cắt nhiệt âm (clip ≥ 0) khi tính spf_series; nền tảng: cách xử lý nhiệt âm không biết"
+ },
+ "E10": {
+  "label": "post-review, exploratory",
+  "n_meters": 13,
+  "full_point": {
+   "left_out": "none",
+   "mu_Axioma": -1.9905788934953947,
+   "mu_Sontex": 0.18698224132215574,
+   "mu_BRE": 1.5211300701277186,
+   "beta": 2.5681124362088514,
+   "sigma_m": 1.4476025023561703,
+   "mixedlm_ok": false,
+   "median_halfwidth_point": 0.15235245706319178
+  },
+  "range": {
+   "mu_Axioma": [
+    -3.4880587611709206,
+    -1.8584734990849463
+   ],
+   "mu_Sontex": [
+    -1.0006598157975781,
+    1.0480973875688755
+   ],
+   "mu_BRE": [
+    1.2728304090155576,
+    1.9121378638938415
+   ],
+   "beta": [
+    1.8485786670435886,
+    3.6096865038131325
+   ],
+   "sigma_m": [
+    0.9382494528302385,
+    1.511048034696532
+   ],
+   "median_halfwidth_point": [
+    0.1254513033068949,
+    0.15612383620588366
+   ]
+  },
+  "frozen_model_unchanged": true
+ },
+ "TableA10_check": {
+  "label": "post-review, exploratory",
+  "rows_full_precision": [
+   {
+    "variant": "elec_IEC1_lt5",
+    "layer": "A",
+    "H3_est": 0.24630541871921183,
+    "H3_est_ranks": 50.0,
+    "H4_est": 0.3178559235233868,
+    "H3_pass": true,
+    "H4_pass": true,
+    "H3_ci_lo": 0.22167487684729065,
+    "H3_ci_hi": 0.27586206896551724,
+    "H4_ci_lo": 0.28452713107748717,
+    "H4_ci_hi": 0.35461373429746107,
+    "median_hw95": 0.18391552851286064,
+    "min_resolvable_dSPF_median": 0.26897365023182074
+   },
+   {
+    "variant": "Axioma2K_ref_only",
+    "layer": "A",
+    "H3_est": 0.24630541871921183,
+    "H3_est_ranks": 50.0,
+    "H4_est": 0.317758376822904,
+    "H3_pass": true,
+    "H4_pass": true,
+    "H3_ci_lo": 0.22179802955665012,
+    "H3_ci_hi": 0.28078817733990147,
+    "H4_ci_lo": 0.2850680273018209,
+    "H4_ci_hi": 0.35482342058223393,
+    "median_hw95": 0.18168564170577595,
+    "min_resolvable_dSPF_median": 0.2683416652284071
+   }
+  ],
+  "explanation": "H3 là trung vị độ rộng khoảng hạng (số nguyên bậc) / N, nên chỉ nhận các giá trị k/203; hai biến thể cùng cho 50 bậc. H3 cận dưới, H4 và H4 cận dưới khác nhau ở chữ số thứ 4 (0,22167 / 0,22180; 0,31786 / 0,31776; 0,28453 / 0,28507), trùng nhau khi làm tròn 1 chữ số thập phân. Biến thể Axioma 2 K chạy với điện chính MID2_lt5 (XA mặc định). Không phải lỗi."
+ }
+}

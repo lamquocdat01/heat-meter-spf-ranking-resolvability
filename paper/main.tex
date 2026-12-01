@@ -1,0 +1,388 @@
+\documentclass[preprint,12pt]{elsarticle}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\def\UrlBreaks{\do\/\do-\do\.\do\_}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\input{numbers.tex}
+\graphicspath{{./}}
+\journal{Applied Thermal Engineering}
+
+\begin{document}
+\begin{frontmatter}
+\title{How well do heat meters resolve heat pump performance rankings? Error propagation through one year of data from \nMain{} monitored systems}
+
+\author[a]{Dat Lam Quoc\corref{cor1}}
+\cortext[cor1]{Corresponding author. ORCID: 0009-0004-5432-9343}
+\affiliation[a]{organization={FPT School of Business and Technology (FSB), FPT University}, city={Ho Chi Minh City}, country={Vietnam}}
+
+\begin{abstract}
+Open monitoring platforms rank hundreds of domestic heat pumps by seasonal performance factor (SPF) to two decimal places.
+This scenario analysis asks how precisely such rankings are known, using one year of \cFiveMin{}-minute data from \nMain{} systems; it does not measure meter error in the field.
+\HtwoEst{}\,\% of the heat was delivered below the heat meters' rated \cThreeK{}\,K minimum temperature difference, and only \eTwoUnion{}\,\% lay within the flow and temperature range of published bench tests, with almost none below \cThreeK{}\,K.
+For independent errors, the median 95\,\% rank interval, as a share of the fleet, followed $c\,u_{ns}/s$, where $u_{ns}$ is the non-shared per-system error, $s$ the spread of SPF in the fleet and $c=$\,\cTwo{}.
+This first-order relation had a median error of \errMedOther{}\,\% on a second year of \exN{} systems, and larger errors on small subsamples.
+Here, a rank interval below \cTenPctFleet{}\,\% of the fleet would need a non-shared error of about $\pm$\uTen{} in SPF.
+Scenarios at verification limits, from bench tests or legal limits with $\pm$\cElecIec{}\,\% or $\pm$\litMidB{}\,\% electricity, gave $\pm$\hwBbre{} to $\pm$\eOneHwFull{}. Their rank intervals were \HthreeBbre{}--\eOneFracFull{}\,\% of the fleet, and \inServRank{}\,\% at doubled in-service limits.
+Between \HfourBbre{} and \eOneUnresFull{}\,\% of system pairs could not be ordered, and the median SPF difference needed to separate a pair ranged from \dSameBre{} to \eFiveOemDiffBias{} across scenarios.
+No scenario has been validated in the field.
+Rankings of this fleet are therefore informative only as broad bands.
+\end{abstract}
+
+\begin{highlights}
+\item Rank intervals of \nMain{} heat pumps scale with non-shared error over SPF spread.
+\item Error scenarios give rank intervals of \HthreeBbre{}--\eOneFracFull{}\,\% of the fleet (\inServRank{}\,\% in service).
+\item Only \eTwoUnion{}\,\% of heat lies where bench tests exist; almost none below \cThreeK{}\,K.
+\item \HtwoEst{}\,\% of heat was metered below the meters' rated \cThreeK{}\,K minimum $\Delta T$.
+\item A pair of systems needs a median \dSameBre{}--\eFiveOemDiffBias{} SPF apart to be told apart.
+\end{highlights}
+
+\begin{keyword}
+heat pump \sep seasonal performance factor \sep heat meter \sep measurement uncertainty \sep field monitoring \sep ranking
+\end{keyword}
+\end{frontmatter}
+
+\section{Introduction}
+\label{sec:intro}
+Heat pumps are central to the decarbonisation of domestic heating, and their field performance is now monitored at scale.
+Open platforms publish the seasonal performance factor (SPF) of hundreds of systems and sort them into league tables~\cite{hpmon_2026}.
+Installers and owners use these tables to compare designs and settings, and field studies use similar data to explain why systems differ~\cite{brudermueller2025,guenther2020,rhpp_final_2016,eoh2023}.
+
+Every SPF in such a table is a ratio of two metered energies.
+Heat meters have legal error limits that widen as the flow--return temperature difference $\Delta T$ falls~\cite{oiml_r75_2002,en1434_2022}, and domestic heat pumps often run at small $\Delta T$.
+For single installations the resulting uncertainty is fairly well established: Domoney et al.\ reported about $\pm$\litDomLo{} to $\pm$\litDomHi{} in SPF ($k=2$) for independently metered homes~\cite{domoney2026}.
+Bench tests by the OpenEnergyMonitor community and by BRE found brand-specific heat-meter errors of a few per cent~\cite{oem_bench_2024,bre_2016}.
+
+How such errors affect comparisons between systems has not been quantified for a monitored fleet.
+It is known from other fields that league tables hide large rank uncertainty~\cite{goldstein1996,marshall1998}, and to first order the rank interval of a system is twice its error times the local density of competitors.
+This paper applies that idea to a monitored heat pump fleet.
+It contributes three things.
+First, a map of where the fleet operates relative to the rated range of its heat meters and the range of published bench tests.
+Second, a check of the first-order relation on real fleets, with the error split into a part shared between systems and a part that is not, which is the part that matters for ranks.
+Third, the placement of concrete meter-error scenarios on that relation, giving rank intervals, unresolvable pairs and resolvable differences.
+Table~\ref{tab:rq} lists the research questions.
+
+\begin{table}[t]
+\centering
+\caption{Research questions and main results.}
+\label{tab:rq}
+\small
+\begin{tabular}{p{0.32\linewidth}p{0.48\linewidth}l}
+\toprule
+Question & Main result & Section \\
+\midrule
+RQ1: Where does the fleet operate relative to the meters' rated range and to bench data? & \HtwoEst{}\,\% of heat below \cThreeK{}\,K; \eTwoUnion{}\,\% within the bench range, almost none below \cThreeK{}\,K & \ref{sec:rq1} \\
+RQ2: How large is the per-system SPF error under different scenarios? & $\pm$\hwBbre{} to $\pm$\eOneHwFull{} at verification limits; $\pm$\inServHw{} at in-service limits & \ref{sec:rq2} \\
+RQ3: How does per-system error translate into rank uncertainty? & Rank interval $\approx c\,u_{ns}/s$ with $c=$\,\cTwo{}; \HthreeBbre{}--\eOneFracFull{}\,\% of the fleet across scenarios & \ref{sec:rq3} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Background}
+\label{sec:background}
+OIML R~75-1 sets the maximum permissible error (MPE) of a heat meter as the sum of three sub-assembly limits~\cite{oiml_r75_2002}. These are $E_c = 0.5 + \Delta\Theta_{\min}/\Delta T$\,\% for the calculator, $E_t = 0.5 + 3\Delta\Theta_{\min}/\Delta T$\,\% for the temperature pair and $E_f = 2 + 0.02\,q_p/q$\,\% (at most 5\,\%) for a class~2 flow sensor.
+$\Delta\Theta_{\min}$ is the lower limit of the rated temperature-difference range, $q$ the flow rate and $q_p$ the permanent flow rate.
+EN~1434 and the Measuring Instruments Directive (MID) use the same structure~\cite{en1434_2022,mid_2014}; the MID admits $\Delta\Theta_{\min}$ of 3, 5 or 10\,K.
+The MPE is a conformity limit, not an uncertainty~\cite{jcgm106_2012}, and meters in service may be allowed up to twice the limit~\cite{oiml_r75_2002,iea_hpt_a52_2021}.
+For active electricity meters, MID class B allows $\pm$\litMidB{}\,\% over most of the current range~\cite{mid_2014}.
+
+Bench tests give smaller, brand-specific errors.
+BRE tested \benchBreM{} meters over flow and $\Delta T$~\cite{bre_2016}, and AECOM reviewed heat-meter errors for the UK government~\cite{aecom_2016}. The OpenEnergyMonitor community compared two brands against an electrical reference at $\Delta T$ from \litOemDtLo{} to \litOemDtHi{}\,K~\cite{oem_bench_2024}.
+Field verification with clamp-on master meters~\cite{ficco2019}, temperature-difference error calculation~\cite{goszczyski2009} and uncertainty in district-heating meter readings~\cite{lundstrm2020,schaffer2023} have also been studied.
+
+For field SPF, system boundaries H1--H4 derive from the SEPEMO-Build proposal~\cite{sepemo2011,hpmon_2026}, and guidelines for uncertainty exist~\cite{iea_hpt_a52_2021}.
+The UK RHPP trial discussed bias errors~\cite{rhpp_bias_2016,rhpp_detailed_2016}, the Electrification of Heat project reports sampling confidence intervals~\cite{eoh2023}, and G\"unther et al.\ propagated meter limits for one assumed operating point (\litGunJaz{}\,$\pm$\,\litGunU{})~\cite{guenther2020}.
+Domoney et al.\ applied the GUM at mean operating values to \litDomHomes{} homes and warned that small biases can propagate through large datasets~\cite{domoney2026}.
+Brudermueller et al.\ could not compute measurement uncertainty for \litBrudN{} heat pumps because sensor specifications were unavailable~\cite{brudermueller2025}.
+Reviews and meta-analyses of field trials exist~\cite{carroll2020,gleeson2013}, field evaluations appear in this journal~\cite{ate_inverter2026,ate_co2field2026}, and field performance often departs from laboratory ratings~\cite{chesser2021}.
+Statistical methods for ranking under uncertainty include empirical Bayes ranking~\cite{laird1989}, confidence intervals for ranks~\cite{xie2009,hall2009} and joint confidence sets for a whole ranking~\cite{klein2020,mogstad2024}. They address sampling error, whereas meter error is largely systematic.
+
+\section{Data and methods}
+\label{sec:methods}
+Fig.~\ref{fig:method} summarises the workflow and Table~\ref{tab:nom} the symbols.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\linewidth]{fig1_method_v5.pdf}
+\caption{Workflow. Two meter-error scenarios and a generic error sweep are propagated by Monte Carlo through each system's operating conditions.}
+\label{fig:method}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Nomenclature.}
+\label{tab:nom}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{ll}
+\toprule
+Symbol & Meaning \\
+\midrule
+$\Delta T$, $\Delta T_w$ & flow--return temperature difference; its heat-weighted annual mean (K) \\
+$\Delta\Theta_{\min}$, $q$, $q_p$ & lower rated $\Delta T$ limit (K); flow rate, permanent flow rate (m$^3$/h) \\
+$a_{k,i}$, $\bar{A}_k$ & MPE of sub-assembly $k\in\{c,t,f\}$ in step $i$; heat-weighted annual mean (\%) \\
+$\xi$ & standardised error draw, $U(-1,1)$ \\
+$e_Q$, $e_E$ & relative error of annual heat and electricity \\
+$\mu_g$, $\beta$, $m_j$, $\eta_{jt}$ & bench model: group mean, $1/\Delta T$ slope, meter effect, residual (\%) \\
+$W_s$ & heat-weighted mean of $1/\Delta T$ of system $s$ (K$^{-1}$) \\
+$u$, $u_{ns}$ & 95\,\% half-width of a system's SPF error at the median system; its non-shared part \\
+$s$ & SPF spread of the fleet: inverse kernel density at the median \\
+$c$ & constant of the first-order rank relation \\
+$h_{95}$, $d_{95}$ & half-width of the 95\,\% interval of a pair difference, without and with its expected bias \\
+F, D & error fixed for the year; half fixed and half varying from day to day \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Data}
+\label{sec:data}
+Data came from HeatpumpMonitor.org under CC BY 4.0~\cite{hpmon_2026}.
+Systems were eligible if they were public, used the H4 boundary, declared MID-certified meters and had at least 330 days of data between 1 December 2024 and 30 November 2025.
+Five-minute averages of flow and return temperature, heat, electrical input, flow rate and the hot-water flag were downloaded, and the platform's SPF for the window was used as the reported SPF.
+Of \nIds{} eligible systems, \nApiErr{} returned an interface error, leaving \nMain{}; none had more than 10\,\% missing steps.
+Most systems use a bundle that logs at 10-second intervals and reads the heat meter over M-Bus and the electricity meter over Modbus~\cite{hpmon_2026,oem_emonhp}.
+Table~\ref{tab:meters} lists the meters; models and $q_p$ are inferred from the recorded brand.
+
+\begin{table}[t]
+\centering
+\caption{Meters in the fleet. ``n/a'': not available from the metadata or a verified datasheet.}
+\label{tab:meters}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{lrllll}
+\toprule
+Meter (metadata) & Systems & Probable model & $\Delta\Theta_{\min}$ & $q_p$ & Class \\
+\midrule
+Axioma Qalcosonic heat meter & \nBrandAxioma{} & E4 & 3\,K~\cite{axioma_e4_manual} & n/a (0.6--10\,m$^3$/h offered) & 2 \\
+Sontex heat meter & \nBrandSontex{} & Superstatic 789 & 3\,K & n/a & 2 \\
+Kamstrup heat meter & \nBrandKamstrup{} & MULTICAL 403 & 3\,K & n/a & 2 \\
+Danfoss Sono / Sharky heat meter & 1 / 1 & SonoMeter 30 / n/a & 3\,K / n/a (2\,K assumed) & n/a & 2 \\
+Eastron SDM120 & \nElSdmOneTwenty{} & SDM120 & -- & $I_{\min}$ 0.25\,A & 1 / MID B \\
+Eastron SDM630, SDM220, other & \nElSdmSixThirty{}, \nElSdmTwoTwenty{}, \nElOther{} & -- & -- & n/a & 1 (metadata) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Operating conditions and bench coverage}
+\label{sec:op}
+A step counted as running when flow and return temperature and heat were valid and heat and electrical input were positive.
+The heat-weighted mean $\Delta T_w$ was compared with the mean over running steps and with the platform's displayed time mean, which includes idle periods.
+The flow unit (L/min or m$^3$/h) was identified per system from the heat balance $P = q\,\rho c_p\,\Delta T$; \nFlowUnknown{} systems could not be identified and were given $E_f = 2$\,\%.
+Bench coverage was assessed per source: a step was covered when its $\Delta T$ and flow lay within the tested ranges of either the OpenEnergyMonitor or the BRE tests (Supplementary Table~S3).
+
+\subsection{Error scenarios}
+\label{sec:scen}
+\textit{Legal-limit scenario.}
+For each running step the MPE components $a_{k,i}$ were computed with $\Delta\Theta_{\min}=3$\,K ($q_p = 1.5$\,m$^3$/h, $\Delta T$ floored at 0.5\,K).
+Below $\Delta\Theta_{\min}$ the formulas lie outside the rated conditions and are used as an extrapolation.
+The annual heat error is $e_Q = \sum_k \bar{A}_k\,\xi_k$, with independent rectangular $\xi_k$ fixed for the year (F), and independent between systems.
+The rectangular choice and independence of sub-assemblies are assumptions; a triangular distribution, a half day-to-day variant (D) and doubled in-service limits were tested.
+
+\textit{Bench-informed scenario.}
+Bench energy errors were modelled as $e_{jt} = \mu_g + \beta(1/\Delta T_{jt} - 1/4) + m_j + \eta_{jt}$ for meter $j$ and test $t$, with groups Axioma, Sontex and anonymised BRE meters (\benchPoints{} points from \benchMeters{} meters; the single Kamstrup point was not fitted).
+A mixed model did not converge for the pooled data, so least squares with a between-meter variance was used, and parameter uncertainty came from a bootstrap over meters.
+With three Axioma and two Sontex meters this bootstrap is coarse, and $\beta$ does not differ from zero (Supplementary Table~S4).
+Per system, $e_{Q,s} = \mu_{g(s)} + \beta(W_s - 1/4) + m_s$, with bench parameters shared by all systems in a draw.
+The \nUntested{} systems with untested brands drew $\mu$ from the spread of fitted group means.
+Variants used only one source (OEM-only, BRE-only) or treated half or all of the residual $\eta$ as a fixed error per system.
+
+\textit{Electricity.}
+No observed errors were available for the electricity meters.
+Electricity was split into three current bands at 230\,V and power factor 0.8 ($I_{\min}=\litImin{}$\,A from the SDM120 datasheet, $I_{tr}=\litItr{}$\,A assumed), with an error $e_E = \sum_b s_b a_b \xi_b$ from the share $s_b$ of electricity in each band.
+Bounds of $\pm$1\,\% and $\pm$2\,\% above $I_{\min}$ (with $\pm$5\,\% below) are reported side by side.
+Each draw gives $X_s = \mathrm{SPF}_{\mathrm{rep},s}(1+e_{E,s})/(1+e_{Q,s})$.
+
+\subsection{Ranks, resolvability and the error-to-rank relation}
+\label{sec:ranks}
+\nDraws{} joint draws of all systems were generated by Monte Carlo~\cite{jcgm101_2008}.
+The 95\,\% rank interval of a system spans the 2.5th to 97.5th percentiles of its rank; a pair is unresolvable when the 95\,\% interval of its difference contains zero.
+The resolvable difference of a pair, $d_{95}$, is the half-width of that interval plus the absolute expected bias of the difference; $h_{95}$ omits the bias.
+
+To obtain a relation that transfers to other fleets, each system was also given an independent normal relative error (exploratory, not pre-specified). Its 95\,\% half-width at the median system is $u$, for $u$ from 0.02 to 0.40.
+The median rank interval as a share of the fleet was fitted as $c\,u/s$ through the origin, where $s$ is the inverse kernel density of SPF at the median. The interquartile range divided by 1.349 was tested as an alternative spread.
+The fit was checked by Monte Carlo on a second year of \exN{} systems from the same platform and on random subsamples of 50, 100 and 150 systems.
+Each error scenario was then split into two parts. The shared part is common to all systems, or to all systems of a brand, within a draw (bench parameters and reference shifts). The non-shared part comprises meter effects, residual, electricity and all legal-limit terms.
+The non-shared half-width $u_{ns}$ was obtained with the shared parameters fixed at their point estimates, and the scenario placed on the relation at $u_{ns}/s$.
+
+\subsection{Pre-specified checks}
+\label{sec:prereg}
+Thresholds and models for four checks were fixed and hashed before the analysis-year time series were downloaded.
+The thresholds were derived from the following year, which shares \nOverlap{} of the \nMain{} systems and was examined first.
+A check was met when the lower bound of its 95\,\% bootstrap interval over systems reached the threshold.
+These checks therefore show stability between two years, not independent confirmation; they, the timeline and all sensitivity variants are reported in the Supplementary material.
+The error-to-rank relation and the coverage analysis were not pre-specified.
+
+\section{Results}
+\label{sec:results}
+\subsection{RQ1: operating conditions and bench coverage}
+\label{sec:rq1}
+The median energy-weighted $\Delta T$ was \dTwMed{}\,K.
+Within systems it exceeded the mean over running steps by a median of \dTwMinusRun{}\,K (95\,\% CI \dTwMinusRunLo{}--\dTwMinusRunHi{}) and the platform's displayed time mean by \HoneEst{}\,K; these are medians of per-system differences, not differences of medians.
+\HtwoEst{}\,\% of the fleet's heat was delivered below \cThreeK{}\,K (Fig.~\ref{fig:dT}) at \cFiveMin{}-minute resolution; corrected for averaging with \cTenSec{}-second data the share was \HtwoCorr{}\,\%.
+
+Only \eTwoUnion{}\,\% of the heat lay within the tested flow and $\Delta T$ range of either bench source, almost all of it in the BRE range (\eTwoBre{}\,\%).
+Of the heat delivered below \cThreeK{}\,K, \eTwoLtThreeOem{}\,\% fell in the OpenEnergyMonitor range, the only brand-labelled data there, because fleet flows exceed the tested flows.
+Coverage rose with operating $\Delta T$ (Table~\ref{tab:e14}): from \tCovLow{}\,\% of heat in the lowest tercile of $\Delta T_w$ to \tCovHigh{}\,\% in the highest (exploratory).
+Negative heat during defrosting amounted to \regDefrost{}\,\% of positive heat.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\linewidth]{fig2_heat_by_dT_v5.pdf}
+\caption{Share of fleet heat by flow--return temperature difference (\nMain{} systems, running steps, \cFiveMin{}-minute data) with the class~2 MPE envelope for $\Delta\Theta_{\min}=\cThreeK{}$\,K.}
+\label{fig:dT}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{By tercile of the system's energy-weighted $\Delta T$ (exploratory): heat below \cThreeK{}\,K, heat within the bench range, and median per-system half-width under the legal-limit and bench-informed scenarios (electricity $\pm$\litMidB{}\,\%).}
+\label{tab:e14}
+\small
+\resizebox{\linewidth}{!}{\input{tab_e14.tex}}
+\end{table}
+
+\subsection{RQ2: per-system SPF error by scenario}
+\label{sec:rq2}
+Table~\ref{tab:scen} gives the median per-system half-width $u$ under each scenario.
+The bench-informed scenarios gave $\pm$\hwBbre{} (BRE-only) to $\pm$\hwBoem{} (OEM-only), and $\pm$\hwBpool{} pooled with $\pm$\litMidB{}\,\% electricity or $\pm$\hwBpoolOne{} with $\pm$\cElecIec{}\,\%.
+They rest on bench data that cover \eTwoUnion{}\,\% of the fleet's heat and almost none below \cThreeK{}\,K.
+Treating the bench residual as fixed raised the pooled value to $\pm$\eOneHwFull{}.
+The legal-limit scenario gave $\pm$\hwAmid{} with $\pm$\litMidB{}\,\% electricity and $\pm$\hwAone{} with $\pm$\cElecIec{}\,\%; with $\pm$\litMidB{}\,\% it fell from $\pm$\tAhwLow{} to $\pm$\tAhwHigh{} from the lowest to the highest $\Delta T_w$ tercile, and doubled in-service limits gave $\pm$\inServHw{}.
+Electricity accounted for \elecShareBMid{}\,\% of the variance of log SPF in the pooled bench scenario with $\pm$\litMidB{}\,\%, and \elecShareBIec{}\,\% with $\pm$\cElecIec{}\,\%.
+
+The bench model implies a brand bias: Axioma meters read \muAxSo{} percentage points below Sontex meters (95\,\% CI \muAxSoLo{} to \muAxSoHi{}). At the point estimates, Axioma systems would have a true SPF about \axBiasPoint{} higher than reported.
+An observational regression did not have the power to detect this in the field (Supplementary Table~S8).
+Applied to this fleet, the single-operating-point method of Domoney et al.\ gave $\pm$\domUthree{}, above their range of $\pm$\litDomLo{}--\litDomHi{}, and the legal-limit scenario with $\pm$\cElecIec{}\,\% electricity gave $\pm$\hwAone{}. Only the bench-informed scenarios fall within their range.
+Platform SPF and SPF recomputed from the \cFiveMin{}-minute series differed with a standard deviation of \eNineSd{}, related to how negative defrost heat is counted. This data-processing difference is not meter error, but it is of similar size.
+
+\begin{table}[t]
+\centering
+\caption{Scenarios: median per-system half-width $u$ and its non-shared part $u_{ns}$; median 95\,\% rank interval from the full model and predicted by $c\,u_{ns}/s$; unresolvable pairs; median $d_{95}$ of pairs with the same or different heat-meter brand. Bench and legal-limit scenarios use verification limits unless stated.}
+\label{tab:scen}
+\resizebox{\linewidth}{!}{\input{tab_scen.tex}}
+\end{table}
+
+\subsection{RQ3: from per-system error to rank uncertainty}
+\label{sec:rq3}
+The fleet's SPF had a median of \spfMed{} and an interquartile range of \spfQone{} to \spfQthree{}, with about \spfBinPerHund{} systems per \cSpfBin{} of SPF near the median (Fig.~\ref{fig:rank}a).
+For generic independent errors, the median rank interval as a share of the fleet followed $c\,u/s$ with $c=$\,\cTwo{} for $s=$\,\sTwo{}, the inverse density at the median (Fig.~\ref{fig:relation}).
+The coefficient of determination was \eThirteenRsq{}, and the largest deviation on the grid was \eThirteenMaxErr{}\,\%.
+The first-order argument (rank interval $\approx$ twice the error times the local density) gives a larger constant. The fitted value is smaller because the median is taken over all systems, including those in the sparse tails.
+With the same $c$, the relation predicted the Monte Carlo result for the other year's \exN{} systems with a median relative error of \errMedOther{}\,\% (Table~\ref{tab:e13check}). For random subsamples of the smallest size the error ranged from \errLoSubFifty{} to \errHiSubFifty{}\,\% (central nine-tenths of subsamples).
+A rank interval of \cTenPctFleet{}\,\% of the fleet therefore corresponds to $u_{ns}/s\approx$\,\xTen{}, and \cFivePctFleet{}\,\% to \xFive{}.
+For this fleet these are $\pm$\uTenFormula{} and $\pm$\uFiveFormula{} from the relation, or $\pm$\uTen{} and $\pm$\uFive{} by direct interpolation.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_e13_v5.pdf}
+\caption{Median 95\,\% rank interval against the non-shared per-system error divided by the SPF spread (exploratory). Open symbols: generic independent errors on this fleet, on the other year's fleet and on subsamples. Filled symbols: error scenarios at their non-shared error; the horizontal bar extends to the total error including shared parts. Dash-dotted lines: \cFivePctFleet{}\,\% and \cTenPctFleet{}\,\% of the fleet.}
+\label{fig:relation}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Check of the relation $c\,u/s$ ($c$ fitted on the analysis year) against Monte Carlo for generic errors at $u=$\,\cUfive{}, \cUten{} and \cUtwenty{} (exploratory). The other year is from the same platform and was examined first.}
+\label{tab:e13check}
+\small
+\input{tab_e13check.tex}
+\end{table}
+
+The scenarios fall close to the relation when placed at their non-shared error (Table~\ref{tab:scen}); predicted rank intervals deviated from the full model by \scenErrLo{} to \scenErrHi{}\,\%.
+The shared part was \sharedPool{}\,\% of the pooled bench half-width and \sharedBre{}\,\% of the BRE-only half-width, which is why BRE-only lies furthest below the line.
+All scenarios at verification limits gave rank intervals of \HthreeBbre{} to \eOneFracFull{}\,\% of the fleet, and doubled in-service limits \inServRank{}\,\%.
+No system had a non-shared error small enough for a rank interval below \cTenPctFleet{}\,\% under any scenario.
+Rank intervals were widest in the middle of the ranking, where systems are densest, and narrow at the extremes (Fig.~\ref{fig:rank}b).
+
+Between \HfourBbre{}\,\% (BRE-only) and \eOneUnresFull{}\,\% (bench residual fixed) of the \nPairs{} pairs could not be ordered at verification limits, and \inServUnres{}\,\% at in-service limits.
+Among each system's \cNear{} nearest neighbours in SPF, \eSixBre{}--\eSixA{}\,\% of pairs could not be ordered.
+The median resolvable difference of a pair ranged from \dSameBre{} (BRE-only) to \eFiveOemDiffBias{} (OEM-only, different brands; Table~\ref{tab:scen}), and was \dSameA{} under legal limits.
+A brand difference appears only under scenarios with OpenEnergyMonitor bench data.
+For groups of systems with the same brand, independent errors average. Under the pooled bench scenario the mean of \cGtwenty{} systems resolved about \eFourBSameTwenty{}, while a brand offset of about \eFourBDiffFifty{} remained between brands of \cGfifty{} systems each.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig4_rank_v5.pdf}
+\caption{(a) Reported SPF of the \nMain{} systems in bins of \cSpfBin{} centred on the median. (b) Width of each system's 95\,\% rank interval against its nominal rank under the legal-limit and pooled bench-informed scenarios (electricity $\pm$\litMidB{}\,\%).}
+\label{fig:rank}
+\end{figure}
+
+\section{Discussion}
+\label{sec:discussion}
+\subsection{What is new and what is not}
+The per-system bench-informed error is of the same size as the single-site estimate of Domoney et al.~\cite{domoney2026}, and the league-table effect is known~\cite{goldstein1996,marshall1998}.
+The first-order relation itself is elementary.
+What this study adds is evidence that the relation, with a single constant, describes rank uncertainty in real monitored fleets of different size and year. It also shows that the relevant quantity is the non-shared part of the error, and where concrete meter-error scenarios fall on the relation.
+The coverage map adds that published bench data barely reach the low-$\Delta T$ operation in which a third of the fleet's heat is metered.
+
+\subsection{Engineering implications}
+\label{sec:eng}
+The relation gives a measurement target for any fleet: for ranks known within 10\,\% of the fleet, the non-shared error must be below about \xTen{} times the fleet's SPF spread $s$.
+For this fleet, that is about $\pm$\uTenFormula{} in SPF, well below every scenario.
+Shared errors, such as a common calibration offset or a brand bias, do not widen rank intervals, so the target applies to the scatter between individual meters.
+A rectangular $\pm$2\,\% electricity error alone has a 95\,\% half-width of 1.9\,\%, about the whole allowance in this fleet, so tighter electricity metering is as important as heat metering for rankings.
+Under legal limits, systems with a larger operating $\Delta T$ are metered more precisely (Table~\ref{tab:e14}); this follows from the MPE formulas, since the bench data do not resolve a $\Delta T$ dependence.
+For a $\Delta\Theta_{\min}$ of 3\,K, the temperature-pair and calculator limits sum to 5\,\% at $\Delta T=3$\,K and 3.4\,\% at 5\,K, and the flow limit stays near 2\,\% down to a tenth of $q_p$.
+Bench tests at field flows and at $\Delta T$ below 3\,K would narrow the widest part of the uncertainty.
+
+\subsection{Reporting rules for monitoring platforms}
+A platform can show each SPF with an interval whose width depends on the metering scenario, from about $\pm$\hwBbre{} to $\pm$\eOneHwFull{} at verification limits, and show rank positions as bands.
+Under the bench data used here, comparisons within a meter brand are tighter than across brands, but this rests on five brand-labelled meters and should be treated as an observation, not a rule.
+
+\subsection{Comparing a system with itself over time}
+For the \mtwoN{} systems present in both years, meter errors that stay fixed cancel in a year-on-year comparison, leaving a median error of \mtwoWithinB{} against \mtwoBetweenB{} between two systems.
+This advantage disappears if the temperature pair drifts by about \beObsB{}\,K or more between years, and the drift of the meters is unknown (Supplementary Section~S6).
+
+\subsection{What is not in the budget}
+\label{sec:notbudget}
+Defrost cycles produce negative heat that meters may register differently, and the platform and recomputed SPF differed accordingly.
+Glycol mixtures, sensor installation, dynamic errors during the median \startsDay{} starts per day and register resolution are not included; each would widen the intervals.
+The trade-off between operating $\Delta T$ and pump energy or COP was not examined, because pump electricity is not metered separately.
+
+\section{Limitations}
+\label{sec:limits}
+This is a scenario analysis: no scenario has been validated against reference measurements in the field.
+The bench-informed scenario rests on \benchPoints{} points from \benchMeters{} meters, only \benchOemM{} of them brand-labelled, and the two sources disagree; the legal-limit scenario extrapolates the MPE formulas below $\Delta\Theta_{\min}$.
+The electricity side uses legal limits, and $I_{tr}$, power factor and $q_p$ were assumed.
+Meter models are inferred from brands, and no history of meter replacement was available.
+The analysis year shares \nOverlap{} of its systems with the year used to set the check thresholds.
+A search of public reports for bench data below 3\,K or at field flows found no usable source.
+Simultaneous confidence sets for the whole ranking were not computed.
+
+\section{Conclusions}
+\label{sec:conclusions}
+In a monitored fleet of \nMain{} heat pumps, the rank interval of a system follows the first-order relation $c\,u_{ns}/s$ with $c=$\,\cTwo{}, which also held for a second year of \exN{} systems and for subsamples.
+For this fleet, rank intervals below \cTenPctFleet{}\,\% of the fleet would need non-shared errors of about $\pm$\uTenFormula{}.
+Error scenarios at verification limits give $\pm$\hwBbre{} to $\pm$\eOneHwFull{} and rank intervals of \HthreeBbre{}--\eOneFracFull{}\,\% of the fleet, and in-service limits \inServRank{}\,\%.
+Published bench data cover \eTwoUnion{}\,\% of the fleet's heat and almost none of the \HtwoEst{}\,\% delivered below \cThreeK{}\,K.
+Rankings of this fleet are informative only as broad bands; bench data at field conditions and field validation are needed to narrow them.
+
+\section*{Data availability}
+The monitoring data are public on HeatpumpMonitor.org and are used under CC BY 4.0; the contributors of HeatpumpMonitor.org and the OpenEnergyMonitor community are gratefully acknowledged.
+Bench data were taken from the OpenEnergyMonitor tests~\cite{oem_bench_2024} and the BRE report~\cite{bre_2016}.
+The analysis code, the digitised bench table, the list of system identifiers and derived tables are available at \url{https://github.com/lamquocdat01/heat-meter-spf-ranking-resolvability} (tag v1.0-submission). The repository also holds the pre-specification documents with their SHA-256 hashes and the download log.
+
+\section*{CRediT authorship contribution statement}
+Dat Lam Quoc: Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Writing -- original draft, Writing -- review \& editing, Visualization.
+
+\section*{Funding}
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+
+\section*{Declaration of competing interest}
+The author declares no competing interests.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+During the preparation of this work the author used Claude (Anthropic), a generative AI assistant, to help reframe and copy-edit portions of the manuscript text. After using this tool, the author reviewed and edited the content as needed and takes full responsibility for the content of the published article.
+
+\appendix
+\section{Worked example}
+\label{app:example}
+System \wkId{} (\wkBrand{} heat meter) has the reported SPF closest to the fleet median, \wkSpf{}.
+Its energy-weighted $\Delta T$ was \wkdTw{}\,K against a platform time mean of \wkdTtm{}\,K, and \wkLtThree{}\,\% of its heat was delivered below 3\,K.
+Its heat-weighted MPE components were $\bar{A}_c=$\,\wkAc{}\,\%, $\bar{A}_t=$\,\wkAt{}\,\% and $\bar{A}_f=$\,\wkAf{}\,\%, whose sum \wkAsum{}\,\% corresponds to a legal envelope of $\pm$\wkAsumLegal{} in SPF.
+With independent rectangular errors and $\pm$2\,\% electricity, the legal-limit scenario gives a 95\,\% half-width of $\pm$\wkHwA{}; with $W=$\,\wkW{}\,K$^{-1}$, the pooled bench scenario gives $\pm$\wkHwB{} with an expected bias of \wkBias{}.
+Its nominal rank was \wkRank{} of \nMain{}, and its 95\,\% rank interval under the pooled bench scenario was \wkRankLo{} to \wkRankHi{}.
+
+\bibliographystyle{elsarticle-num}
+\bibliography{refs}
+\end{document}

@@ -1,0 +1,23 @@
+{
+ "label": "post-review, exploratory",
+ "f0.0": {
+  "median_halfwidth": 0.1557608275160698,
+  "rank_width_median": 40.0,
+  "rank_width_frac": 0.19704433497536947,
+  "unresolvable": 0.2527922743013218
+ },
+ "f0.5": {
+  "median_halfwidth": 0.20734115587839574,
+  "rank_width_median": 54.0,
+  "rank_width_frac": 0.2660098522167488,
+  "unresolvable": 0.3313661415402624
+ },
+ "f1.0": {
+  "median_halfwidth": 0.242166417372897,
+  "rank_width_median": 64.0,
+  "rank_width_frac": 0.31527093596059114,
+  "unresolvable": 0.38965029507876897
+ },
+ "halfwidth_change_f1_vs_f0_pct": 55.473247821512,
+ "sigma_e_pooled_point": 2.40102224393311
+}

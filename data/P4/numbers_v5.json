@@ -1,0 +1,4090 @@
+{
+ "nIds": {
+  "value": 207.0,
+  "text": "207",
+  "src": "P2/v1_ids.csv",
+  "key": "rows",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "nApiErr": {
+  "value": 4.0,
+  "text": "4",
+  "src": "P2/e1_v1_summary.json",
+  "key": "counts.API_ERROR",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "nMain": {
+  "value": 203.0,
+  "text": "203",
+  "src": "P2/e1_v1_summary.json",
+  "key": "counts.n_main",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "nOverlap": {
+  "value": 172.0,
+  "text": "172",
+  "src": "P2/e1_v1_summary.json",
+  "key": "counts.n_main_in_S0_355",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "nNew": {
+  "value": 31.0,
+  "text": "31",
+  "src": "P2/e1_v1_summary.json",
+  "key": "counts.n_main_not_in_S0_355",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "nRequests": {
+  "value": 534.0,
+  "text": "534",
+  "src": "P2/fetch_v1_summary.json",
+  "key": "requests_p2_log",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "nPairs": {
+  "value": 20503.0,
+  "text": "20,503",
+  "src": "P2/e1_v1_summary.json",
+  "key": "n_main*(n_main-1)/2",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "nFlowLmin": {
+  "value": 178.0,
+  "text": "178",
+  "src": "P2/e1_v1_summary.json",
+  "key": "flow_unit_counts.L/min",
+  "label": "pre-specified descriptive"
+ },
+ "nFlowMh": {
+  "value": 17.0,
+  "text": "17",
+  "src": "P2/e1_v1_summary.json",
+  "key": "flow_unit_counts.m3/h",
+  "label": "pre-specified descriptive"
+ },
+ "nFlowUnknown": {
+  "value": 8.0,
+  "text": "8",
+  "src": "P2/e1_v1_summary.json",
+  "key": "flow_unit_counts.unknown",
+  "label": "pre-specified descriptive"
+ },
+ "missMedian": {
+  "value": 0.0024828767123287188,
+  "text": "0.25",
+  "src": "P2/fetch_v1_summary.json",
+  "key": "missing_frac_median_ok",
+  "label": "pre-specified descriptive"
+ },
+ "missPninety": {
+  "value": 0.035780060882800585,
+  "text": "3.6",
+  "src": "P2/fetch_v1_summary.json",
+  "key": "missing_frac_p90_ok",
+  "label": "pre-specified descriptive"
+ },
+ "spfCheckR": {
+  "value": 0.9450634360536064,
+  "text": "0.945",
+  "src": "P2/e1_v1_summary.json",
+  "key": "data_check_spf_platform_vs_series.pearson",
+  "label": "pre-specified descriptive"
+ },
+ "spfCheckDiff": {
+  "value": -0.042979323131654645,
+  "text": "-0.04",
+  "src": "P2/e1_v1_summary.json",
+  "key": "data_check...median_diff",
+  "label": "pre-specified descriptive"
+ },
+ "HoneEst": {
+  "value": 1.309361549301486,
+  "text": "1.31",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1.est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HoneLo": {
+  "value": 1.2433463185922147,
+  "text": "1.24",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1.ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HoneHi": {
+  "value": 1.4670657570229704,
+  "text": "1.47",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1.ci95[1]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HtwoEst": {
+  "value": 0.3526998965689629,
+  "text": "35.3",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H2.est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HtwoLo": {
+  "value": 0.3222929976528312,
+  "text": "32.2",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H2.ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HtwoHi": {
+  "value": 0.38426766939308565,
+  "text": "38.4",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H2.ci95[1]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "dTwMed": {
+  "value": 3.6880864300975698,
+  "text": "3.69",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1_descriptive.median_dT_w",
+  "label": "pre-specified descriptive"
+ },
+ "dTtmMed": {
+  "value": 2.3441174117753434,
+  "text": "2.34",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1_descriptive.median_dT_tm_platform",
+  "label": "pre-specified descriptive"
+ },
+ "dTrunMed": {
+  "value": 2.947929294976416,
+  "text": "2.95",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1_descriptive.median_dT_timemean_run_300s",
+  "label": "pre-specified descriptive"
+ },
+ "dTwMinusRun": {
+  "value": 0.585595014393018,
+  "text": "0.59",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1_descriptive.median_diff_dT_w_minus_timemean_run",
+  "label": "pre-specified descriptive"
+ },
+ "fracSysTmLeThree": {
+  "value": 0.7980295566502463,
+  "text": "80",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1_descriptive.frac_sys_dT_tm_platform_le3",
+  "label": "pre-specified descriptive"
+ },
+ "fracSysWLeThree": {
+  "value": 0.1625615763546798,
+  "text": "16",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1_descriptive.frac_sys_dT_w_le3",
+  "label": "pre-specified descriptive"
+ },
+ "binLtTwo": {
+  "value": 0.06481186088440061,
+  "text": "6.5",
+  "src": "P2/e1_v1_summary.json",
+  "key": "heat_frac_bins_fleet.lt2",
+  "label": "pre-specified descriptive"
+ },
+ "binTwoThree": {
+  "value": 0.2878880356845622,
+  "text": "28.8",
+  "src": "P2/e1_v1_summary.json",
+  "key": "heat_frac_bins_fleet.2to3",
+  "label": "pre-specified descriptive"
+ },
+ "binThreeFour": {
+  "value": 0.24133679106450107,
+  "text": "24.1",
+  "src": "P2/e1_v1_summary.json",
+  "key": "heat_frac_bins_fleet.3to4",
+  "label": "pre-specified descriptive"
+ },
+ "binGeFour": {
+  "value": 0.405963312366536,
+  "text": "40.6",
+  "src": "P2/e1_v1_summary.json",
+  "key": "heat_frac_bins_fleet.ge4",
+  "label": "pre-specified descriptive"
+ },
+ "dhwFrac": {
+  "value": 0.15295895479396926,
+  "text": "15.3",
+  "src": "P2/e1_v1_summary.json",
+  "key": "dhw_space.fleet_heat_frac_dhw",
+  "label": "pre-specified descriptive"
+ },
+ "nDhw": {
+  "value": 105.0,
+  "text": "105",
+  "src": "P2/e1_v1_summary.json",
+  "key": "dhw_space.n",
+  "label": "pre-specified descriptive"
+ },
+ "dTwSpace": {
+  "value": 3.5843942605067696,
+  "text": "3.58",
+  "src": "P2/e1_v1_summary.json",
+  "key": "dhw_space.median_dT_w_space",
+  "label": "pre-specified descriptive"
+ },
+ "dTwDhw": {
+  "value": 4.134040478992981,
+  "text": "4.13",
+  "src": "P2/e1_v1_summary.json",
+  "key": "dhw_space.median_dT_w_dhw",
+  "label": "pre-specified descriptive"
+ },
+ "notCov": {
+  "value": 0.06733483346734304,
+  "text": "6.7",
+  "src": "P2/e1_v1_summary.json",
+  "key": "regimes.not_covered_fleet_on100",
+  "label": "pre-specified descriptive"
+ },
+ "notCovLo": {
+  "value": 0.06149648210706993,
+  "text": "6.1",
+  "src": "P2/e1_v1_summary.json",
+  "key": "1-regimes.frac_covered_on100.ci95[1]",
+  "label": "pre-specified descriptive"
+ },
+ "notCovHi": {
+  "value": 0.0742591631480013,
+  "text": "7.4",
+  "src": "P2/e1_v1_summary.json",
+  "key": "1-regimes.frac_covered_on100.ci95[0]",
+  "label": "pre-specified descriptive"
+ },
+ "regStart": {
+  "value": 0.03738640044088667,
+  "text": "3.7",
+  "src": "P2/e1_v1_summary.json",
+  "key": "regimes.frac_a_first5min_on100.fleet",
+  "label": "pre-specified descriptive"
+ },
+ "regLowdT": {
+  "value": 0.018240833428420263,
+  "text": "1.8",
+  "src": "P2/e1_v1_summary.json",
+  "key": "regimes.frac_c_dTlt1p4_on100.fleet",
+  "label": "pre-specified descriptive"
+ },
+ "regHighdT": {
+  "value": 0.013167591881492411,
+  "text": "1.3",
+  "src": "P2/e1_v1_summary.json",
+  "key": "regimes.frac_dTgt10_on100.fleet",
+  "label": "pre-specified descriptive"
+ },
+ "regFlow": {
+  "value": 0.002280323432100398,
+  "text": "0.2",
+  "src": "P2/e1_v1_summary.json",
+  "key": "regimes.frac_d_flow_out_on100.fleet",
+  "label": "pre-specified descriptive"
+ },
+ "regNeg": {
+  "value": 0.0012305934224400752,
+  "text": "0.1",
+  "src": "P2/e1_v1_summary.json",
+  "key": "regimes.frac_b_dTle0_on100.fleet",
+  "label": "pre-specified descriptive"
+ },
+ "regDefrost": {
+  "value": 0.019590102232749144,
+  "text": "2.0",
+  "src": "P2/e1_v1_summary.json",
+  "key": "regimes.neg_heat_ratio_on100.fleet",
+  "label": "pre-specified descriptive"
+ },
+ "startsDay": {
+  "value": 6.0,
+  "text": "6",
+  "src": "P2/e1_v1_summary.json",
+  "key": "regimes.starts_per_runday_median_sys",
+  "label": "pre-specified descriptive"
+ },
+ "resNweeks": {
+  "value": 116.0,
+  "text": "116",
+  "src": "P2/e1_v1_resolution_summary.json",
+  "key": "n_system_weeks",
+  "label": "pre-specified descriptive"
+ },
+ "resdTw": {
+  "value": -0.1732714963252302,
+  "text": "-0.17",
+  "src": "P2/e1_v1_resolution_summary.json",
+  "key": "dT_w.median_diff_5m_minus_10s",
+  "label": "pre-specified descriptive"
+ },
+ "resFrac": {
+  "value": 0.015740195837995078,
+  "text": "1.6",
+  "src": "P2/e1_v1_resolution_summary.json",
+  "key": "frac_lt3K.median_diff_5m_minus_10s",
+  "label": "pre-specified descriptive"
+ },
+ "resCov": {
+  "value": 0.01693219809499663,
+  "text": "1.7",
+  "src": "P2/e1_v1_resolution_summary.json",
+  "key": "reg_frac_covered.median_diff_5m_minus_10s",
+  "label": "pre-specified descriptive"
+ },
+ "HoneCorr": {
+  "value": 1.4826330456267165,
+  "text": "1.48",
+  "src": "P2/e1_v1_summary.json",
+  "key": "sens_10s_correction.H1.est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HtwoCorr": {
+  "value": 0.3369597007309678,
+  "text": "33.7",
+  "src": "P2/e1_v1_summary.json",
+  "key": "sens_10s_correction.H2.est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HtwoCorrLo": {
+  "value": 0.30655280181483613,
+  "text": "30.7",
+  "src": "P2/e1_v1_summary.json",
+  "key": "sens_10s_correction.H2.ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HoneNew": {
+  "value": 1.5120938014204008,
+  "text": "1.51",
+  "src": "P2/e1_v1_summary.json",
+  "key": "sens_not_in_S0.H1.est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HoneNewLo": {
+  "value": 1.2370751033214917,
+  "text": "1.24",
+  "src": "P2/e1_v1_summary.json",
+  "key": "sens_not_in_S0.H1.ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HtwoNew": {
+  "value": 0.3449477928807694,
+  "text": "34.5",
+  "src": "P2/e1_v1_summary.json",
+  "key": "sens_not_in_S0.H2.est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HtwoNewLo": {
+  "value": 0.2744638106324369,
+  "text": "27.4",
+  "src": "P2/e1_v1_summary.json",
+  "key": "sens_not_in_S0.H2.ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "hwAmid": {
+  "value": 0.1996346504390969,
+  "text": "0.20",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerA_MID2_lt5.median_hw",
+  "label": "pre-specified descriptive"
+ },
+ "hwAmidLo": {
+  "value": 0.1933,
+  "text": "0.193",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerA_MID2_lt5.median_hw_ci95[0]",
+  "label": "pre-specified descriptive"
+ },
+ "hwAmidHi": {
+  "value": 0.2063,
+  "text": "0.206",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerA_MID2_lt5.median_hw_ci95[1]",
+  "label": "pre-specified descriptive"
+ },
+ "hwAone": {
+  "value": 0.18421393612318182,
+  "text": "0.18",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerA_E1_1pct.median_hw",
+  "label": "pre-specified descriptive"
+ },
+ "fracAgeQ": {
+  "value": 0.06403940886699508,
+  "text": "6.4",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerA_MID2_lt5.frac_ge025",
+  "label": "pre-specified descriptive"
+ },
+ "hwBpool": {
+  "value": 0.15459536262580675,
+  "text": "0.15",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_pooled_MID2_lt5.median_U95_B",
+  "label": "pre-specified descriptive"
+ },
+ "hwBpoolOne": {
+  "value": 0.13759932661930918,
+  "text": "0.14",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_pooled_E1_1pct.median_U95_B",
+  "label": "pre-specified descriptive"
+ },
+ "hwBoem": {
+  "value": 0.15785213035400236,
+  "text": "0.16",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_oem_MID2_lt5.median_U95_B",
+  "label": "pre-specified descriptive"
+ },
+ "hwBoemOne": {
+  "value": 0.14074137309889112,
+  "text": "0.14",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_oem_E1_1pct.median_U95_B",
+  "label": "pre-specified descriptive"
+ },
+ "hwBbre": {
+  "value": 0.11011710986797563,
+  "text": "0.11",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_bre_MID2_lt5.median_U95_B",
+  "label": "pre-specified descriptive"
+ },
+ "hwBbreOne": {
+  "value": 0.0895757891813358,
+  "text": "0.09",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_bre_E1_1pct.median_U95_B",
+  "label": "pre-specified descriptive"
+ },
+ "hwBpoolLo": {
+  "value": 0.1513,
+  "text": "0.151",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_pooled_MID2_lt5.median_U95_B_ci95[0]",
+  "label": "pre-specified descriptive"
+ },
+ "hwBpoolHi": {
+  "value": 0.1609,
+  "text": "0.161",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_pooled_MID2_lt5.median_U95_B_ci95[1]",
+  "label": "pre-specified descriptive"
+ },
+ "hwBAxioma": {
+  "value": 0.1528,
+  "text": "0.15",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_pooled_MID2_lt5.median_U95_by_brand.Axioma",
+  "label": "pre-specified descriptive"
+ },
+ "hwBSontex": {
+  "value": 0.1488,
+  "text": "0.15",
+  "src": "P2/e2_v1_summary.json",
+  "key": "...Sontex",
+  "label": "pre-specified descriptive"
+ },
+ "hwBKamstrup": {
+  "value": 0.2094,
+  "text": "0.21",
+  "src": "P2/e2_v1_summary.json",
+  "key": "...Kamstrup",
+  "label": "pre-specified descriptive"
+ },
+ "biasAxioma": {
+  "value": 0.0909,
+  "text": "0.09",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_pooled_MID2_lt5.median_bias_by_brand.Axioma",
+  "label": "pre-specified descriptive"
+ },
+ "biasSontex": {
+  "value": -0.0121,
+  "text": "-0.01",
+  "src": "P2/e2_v1_summary.json",
+  "key": "...Sontex",
+  "label": "pre-specified descriptive"
+ },
+ "biasBreAxioma": {
+  "value": -0.106,
+  "text": "-0.11",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_bre_MID2_lt5.median_bias_by_brand.Axioma",
+  "label": "pre-specified descriptive"
+ },
+ "elecShareAMid": {
+  "value": 0.1756096968870141,
+  "text": "18",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_shares[MID2_lt5,A]",
+  "label": "pre-specified descriptive"
+ },
+ "elecShareBMid": {
+  "value": 0.32105175135800335,
+  "text": "32",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_shares[MID2_lt5,B]",
+  "label": "pre-specified descriptive"
+ },
+ "elecShareAMidtf": {
+  "value": 0.24852456692666008,
+  "text": "25",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_shares[MID25_lt5,A]",
+  "label": "pre-specified descriptive"
+ },
+ "elecShareBMidtf": {
+  "value": 0.42654720101961463,
+  "text": "43",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_shares[MID25_lt5,B]",
+  "label": "pre-specified descriptive"
+ },
+ "elecShareAIec": {
+  "value": 0.05133467561289249,
+  "text": "5",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_shares[IEC1_lt5,A]",
+  "label": "pre-specified descriptive"
+ },
+ "elecShareBIec": {
+  "value": 0.10750716165790247,
+  "text": "11",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_shares[IEC1_lt5,B]",
+  "label": "pre-specified descriptive"
+ },
+ "elecMissBias": {
+  "value": -0.009557133414359383,
+  "text": "-1.0",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_shares[MID2_miss,B].elec_bias_median",
+  "label": "pre-specified descriptive"
+ },
+ "lowImin": {
+  "value": 0.03940886699507389,
+  "text": "3.9",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_lowload.pf0.8_ltImin.frac_sys_ge5pct",
+  "label": "pre-specified descriptive"
+ },
+ "lowIminLo": {
+  "value": 0.0148,
+  "text": "1.5",
+  "src": "P2/e2_v1_summary.json",
+  "key": "...ci95[0]",
+  "label": "pre-specified descriptive"
+ },
+ "lowIminHi": {
+  "value": 0.069,
+  "text": "6.9",
+  "src": "P2/e2_v1_summary.json",
+  "key": "...ci95[1]",
+  "label": "pre-specified descriptive"
+ },
+ "lowItr": {
+  "value": 0.09852216748768473,
+  "text": "9.9",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_lowload.pf0.8_ltItr.frac_sys_ge5pct",
+  "label": "pre-specified descriptive"
+ },
+ "lowIminShare": {
+  "value": 0.018935417009404303,
+  "text": "1.9",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_lowload.pf0.8_ltImin.median_share",
+  "label": "pre-specified descriptive"
+ },
+ "standbyW": {
+  "value": 9.476666609446207,
+  "text": "9",
+  "src": "P2/e2_v1_summary.json",
+  "key": "standby_W_median",
+  "label": "pre-specified descriptive"
+ },
+ "domU": {
+  "value": 0.20089169599906379,
+  "text": "0.20",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.U_dom_timemean.median",
+  "label": "pre-specified descriptive"
+ },
+ "domUw": {
+  "value": 0.1758914956480339,
+  "text": "0.18",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.U_dom_energyw.median",
+  "label": "pre-specified descriptive"
+ },
+ "domA": {
+  "value": 0.18421393612318182,
+  "text": "0.18",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.hw_layerA_MC_elec1pct.median",
+  "label": "pre-specified descriptive"
+ },
+ "domRatio": {
+  "value": 0.9371613832365602,
+  "text": "0.94",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.ratio_layerA_over_Udom_timemean_median",
+  "label": "pre-specified descriptive"
+ },
+ "domEnv": {
+  "value": 0.2675679021485003,
+  "text": "0.27",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.envelope_arith.median",
+  "label": "pre-specified descriptive"
+ },
+ "domEnvGeQ": {
+  "value": 0.6206896551724138,
+  "text": "62",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.envelope_arith.frac_ge025",
+  "label": "pre-specified descriptive"
+ },
+ "domdTop": {
+  "value": 2.947929294976416,
+  "text": "2.95",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.median_dT_op_timemean_run",
+  "label": "pre-specified descriptive"
+ },
+ "domWithinB": {
+  "value": 0.6502463054187192,
+  "text": "65",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.U95_layerB_pooled_elec1pct.frac_within_0.10_0.15",
+  "label": "pre-specified descriptive"
+ },
+ "HthreeRankA": {
+  "value": 54.0,
+  "text": "54",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[A].H3_est_ranks",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeA": {
+  "value": 0.2660098522167488,
+  "text": "26.6",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[A].H3_est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeALo": {
+  "value": 0.23657635467980298,
+  "text": "23.7",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[A].H3_ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeAHi": {
+  "value": 0.2955665024630542,
+  "text": "29.6",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[A].H3_ci95[1]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourA": {
+  "value": 0.34019411793396087,
+  "text": "34.0",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[A].H4_est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourALo": {
+  "value": 0.3046491265426357,
+  "text": "30.5",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[A].H4_ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourAHi": {
+  "value": 0.37537910487942805,
+  "text": "37.5",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[A].H4_ci95[1]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "topStayA": {
+  "value": 0.7964249999999999,
+  "text": "0.80",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[A].top10pct_stay_prob_mean",
+  "label": "pre-specified descriptive"
+ },
+ "HthreeRankBpool": {
+  "value": 40.02499999999999,
+  "text": "40",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].H3_est_ranks",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeBpool": {
+  "value": 0.19716748768472903,
+  "text": "19.7",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].H3_est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeBpoolLo": {
+  "value": 0.1724137931034483,
+  "text": "17.2",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].H3_ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeBpoolHi": {
+  "value": 0.22660098522167488,
+  "text": "22.7",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].H3_ci95[1]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourBpool": {
+  "value": 0.25230454079890746,
+  "text": "25.2",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].H4_est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourBpoolLo": {
+  "value": 0.22381212082013083,
+  "text": "22.4",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].H4_ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourBpoolHi": {
+  "value": 0.2839523257960052,
+  "text": "28.4",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].H4_ci95[1]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "topStayBpool": {
+  "value": 0.9007499999999998,
+  "text": "0.90",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].top10pct_stay_prob_mean",
+  "label": "pre-specified descriptive"
+ },
+ "HthreeRankBoem": {
+  "value": 38.02499999999999,
+  "text": "38",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_oem].H3_est_ranks",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeBoem": {
+  "value": 0.18731527093596054,
+  "text": "18.7",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_oem].H3_est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeBoemLo": {
+  "value": 0.1724137931034483,
+  "text": "17.2",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_oem].H3_ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeBoemHi": {
+  "value": 0.22167487684729065,
+  "text": "22.2",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_oem].H3_ci95[1]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourBoem": {
+  "value": 0.2582061161781203,
+  "text": "25.8",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_oem].H4_est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourBoemLo": {
+  "value": 0.23073069108705982,
+  "text": "23.1",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_oem].H4_ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourBoemHi": {
+  "value": 0.29115471992125097,
+  "text": "29.1",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_oem].H4_ci95[1]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "topStayBoem": {
+  "value": 0.9026624999999999,
+  "text": "0.90",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_oem].top10pct_stay_prob_mean",
+  "label": "pre-specified descriptive"
+ },
+ "HthreeRankBbre": {
+  "value": 23.0,
+  "text": "23",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_bre].H3_est_ranks",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeBbre": {
+  "value": 0.11330049261083744,
+  "text": "11.3",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_bre].H3_est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeBbreLo": {
+  "value": 0.10344827586206896,
+  "text": "10.3",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_bre].H3_ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HthreeBbreHi": {
+  "value": 0.13793103448275862,
+  "text": "13.8",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_bre].H3_ci95[1]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourBbre": {
+  "value": 0.1519289860020485,
+  "text": "15.2",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_bre].H4_est",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourBbreLo": {
+  "value": 0.13331993601805053,
+  "text": "13.3",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_bre].H4_ci95[0]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourBbreHi": {
+  "value": 0.1709449854384315,
+  "text": "17.1",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_bre].H4_ci95[1]",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "topStayBbre": {
+  "value": 0.9224125000000003,
+  "text": "0.92",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_bre].top10pct_stay_prob_mean",
+  "label": "pre-specified descriptive"
+ },
+ "rankIqrLo": {
+  "value": 27.51249999999999,
+  "text": "28",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].rank_width95_IQR[0]",
+  "label": "pre-specified descriptive"
+ },
+ "rankIqrHi": {
+  "value": 47.0,
+  "text": "47",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].rank_width95_IQR[1]",
+  "label": "pre-specified descriptive"
+ },
+ "topN": {
+  "value": 20.0,
+  "text": "20",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].top10pct_n",
+  "label": "pre-specified descriptive"
+ },
+ "dSameLo": {
+  "value": 0.179,
+  "text": "0.18",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].min_resolvable_dSPF_median_by[same].min",
+  "label": "pre-specified descriptive"
+ },
+ "dSameHi": {
+  "value": 0.208,
+  "text": "0.21",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "...[same].max",
+  "label": "pre-specified descriptive"
+ },
+ "dDiffLo": {
+  "value": 0.278,
+  "text": "0.28",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "...[diff].min",
+  "label": "pre-specified descriptive"
+ },
+ "dDiffHi": {
+  "value": 0.329,
+  "text": "0.33",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "...[diff].max",
+  "label": "pre-specified descriptive"
+ },
+ "resSame": {
+  "value": 0.7800110132158591,
+  "text": "78",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].frac_resolvable_same_brand",
+  "label": "pre-specified descriptive"
+ },
+ "resDiff": {
+  "value": 0.7299644988292167,
+  "text": "73",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled].frac_resolvable_diff_brand",
+  "label": "pre-specified descriptive"
+ },
+ "HthreeRankBpoolOne": {
+  "value": 35.0,
+  "text": "35",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled_elec1pct_P1cmp].H3_est_ranks",
+  "label": "pre-specified descriptive"
+ },
+ "HfourBpoolOneLo": {
+  "value": 0.19748864139193129,
+  "text": "19.7",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_pooled_elec1pct_P1cmp].H4_ci95[0]",
+  "label": "pre-specified descriptive"
+ },
+ "sensHthreeMinLo": {
+  "value": 0.15270935960591134,
+  "text": "15.3",
+  "src": "P2/sensitivity_v1.csv",
+  "key": "min(H3_ci_lo)",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "sensHthreeMaxLo": {
+  "value": 0.44347290640394077,
+  "text": "44.3",
+  "src": "P2/sensitivity_v1.csv",
+  "key": "max(H3_ci_lo)",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "sensTtwoHfourLo": {
+  "value": 0.1908480232989558,
+  "text": "19.1",
+  "src": "P2/sensitivity_v1.csv",
+  "key": "T2|A.H4_ci_lo",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "sensIecHfourLo": {
+  "value": 0.1949274547436017,
+  "text": "19.5",
+  "src": "P2/sensitivity_v1.csv",
+  "key": "elec_IEC1_lt5|B_pooled.H4_ci_lo",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "sensXtwoHthree": {
+  "value": 0.4876847290640394,
+  "text": "48.8",
+  "src": "P2/sensitivity_v1.csv",
+  "key": "inservice_x2|A.H3_est_fracN",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "nSensVariants": {
+  "value": 19.0,
+  "text": "19",
+  "src": "P2/sensitivity_v1.csv",
+  "key": "rows with layer A/B_pooled",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "mtwoN": {
+  "value": 172.0,
+  "text": "172",
+  "src": "P2/m2_summary.json",
+  "key": "n_pairs",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoAbsd": {
+  "value": 0.14690148069707165,
+  "text": "0.15",
+  "src": "P2/m2_summary.json",
+  "key": "median_abs_dSPF_observed",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoRhoObs": {
+  "value": 0.8428238815017876,
+  "text": "0.84",
+  "src": "P2/m2_summary.json",
+  "key": "B_pooled.spearman_observed",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoWithinAT": {
+  "value": 0.012702134120849029,
+  "text": "0.013",
+  "src": "P2/m2_summary.json",
+  "key": "A_T1.median_d95_within",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoBetweenAT": {
+  "value": 0.29015740195455264,
+  "text": "0.29",
+  "src": "P2/m2_summary.json",
+  "key": "A_T1.median_d95_between",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoRatioAT": {
+  "value": 0.043776702008238154,
+  "text": "0.04",
+  "src": "P2/m2_summary.json",
+  "key": "A_T1.ratio_within_over_between",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoResAT": {
+  "value": 0.9593023255813954,
+  "text": "96",
+  "src": "P2/m2_summary.json",
+  "key": "A_T1.frac_sys_change_resolvable",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoWithinATT": {
+  "value": 0.012123684723882488,
+  "text": "0.012",
+  "src": "P2/m2_summary.json",
+  "key": "A_T2.median_d95_within",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoBetweenATT": {
+  "value": 0.1791568109024848,
+  "text": "0.18",
+  "src": "P2/m2_summary.json",
+  "key": "A_T2.median_d95_between",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoRatioATT": {
+  "value": 0.06767080002602535,
+  "text": "0.07",
+  "src": "P2/m2_summary.json",
+  "key": "A_T2.ratio_within_over_between",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoResATT": {
+  "value": 0.9534883720930233,
+  "text": "95",
+  "src": "P2/m2_summary.json",
+  "key": "A_T2.frac_sys_change_resolvable",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoWithinB": {
+  "value": 0.011280543665070237,
+  "text": "0.011",
+  "src": "P2/m2_summary.json",
+  "key": "B_pooled.median_d95_within",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoBetweenB": {
+  "value": 0.27651775345668117,
+  "text": "0.28",
+  "src": "P2/m2_summary.json",
+  "key": "B_pooled.median_d95_between",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoRatioB": {
+  "value": 0.04079500691747602,
+  "text": "0.04",
+  "src": "P2/m2_summary.json",
+  "key": "B_pooled.ratio_within_over_between",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoResB": {
+  "value": 0.9825581395348837,
+  "text": "98",
+  "src": "P2/m2_summary.json",
+  "key": "B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "mtwoRhoExp": {
+  "value": 0.9999174573077402,
+  "text": "0.9999",
+  "src": "P2/m2_summary.json",
+  "key": "B_pooled.spearman_expected_measurement_only_median",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "driftDoneARatio": {
+  "value": 0.24383151995729668,
+  "text": "0.24",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.05K|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneAWithin": {
+  "value": 0.0674237441205196,
+  "text": "0.067",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.05K|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneARes": {
+  "value": 0.7848837209302325,
+  "text": "78",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.05K|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneARho": {
+  "value": 0.9957290052662237,
+  "text": "0.996",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.05K|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneBRatio": {
+  "value": 0.4637864802110557,
+  "text": "0.46",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.10K|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneBWithin": {
+  "value": 0.12824519559154263,
+  "text": "0.128",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.10K|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneBRes": {
+  "value": 0.5406976744186046,
+  "text": "54",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.10K|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneBRho": {
+  "value": 0.9846989432177027,
+  "text": "0.985",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.10K|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneCRatio": {
+  "value": 0.8971872831490179,
+  "text": "0.90",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.20K|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneCWithin": {
+  "value": 0.24808821196626973,
+  "text": "0.248",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.20K|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneCRes": {
+  "value": 0.3023255813953488,
+  "text": "30",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.20K|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDoneCRho": {
+  "value": 0.9457836013612468,
+  "text": "0.946",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D1_dT_0.20K|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDtwoARatio": {
+  "value": 0.15406714721871798,
+  "text": "0.15",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D2_flow_1pct|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDtwoAWithin": {
+  "value": 0.04260230143039966,
+  "text": "0.043",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D2_flow_1pct|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDtwoARes": {
+  "value": 0.8604651162790697,
+  "text": "86",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D2_flow_1pct|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDtwoARho": {
+  "value": 0.9982642450999119,
+  "text": "0.998",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D2_flow_1pct|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDtwoBRatio": {
+  "value": 0.2888332806875064,
+  "text": "0.29",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D2_flow_2pct|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDtwoBWithin": {
+  "value": 0.07986752989923229,
+  "text": "0.080",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D2_flow_2pct|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDtwoBRes": {
+  "value": 0.6976744186046512,
+  "text": "70",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D2_flow_2pct|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDtwoBRho": {
+  "value": 0.9940781514210313,
+  "text": "0.994",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D2_flow_2pct|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDthreeARatio": {
+  "value": 0.08676525039706147,
+  "text": "0.09",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D3_elec_0.5pct|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDthreeAWithin": {
+  "value": 0.02399213211790185,
+  "text": "0.024",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D3_elec_0.5pct|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDthreeARes": {
+  "value": 0.9418604651162791,
+  "text": "94",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D3_elec_0.5pct|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDthreeARho": {
+  "value": 0.9994080509783667,
+  "text": "0.999",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D3_elec_0.5pct|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDthreeBRatio": {
+  "value": 0.15193792149372223,
+  "text": "0.15",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D3_elec_1pct|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDthreeBWithin": {
+  "value": 0.04201353271632166,
+  "text": "0.042",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D3_elec_1pct|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDthreeBRes": {
+  "value": 0.8604651162790697,
+  "text": "86",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D3_elec_1pct|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDthreeBRho": {
+  "value": 0.9982666034625478,
+  "text": "0.998",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D3_elec_1pct|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourARatio": {
+  "value": 0.053362870436951426,
+  "text": "0.05",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_5pct|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourAWithin": {
+  "value": 0.014755781051225755,
+  "text": "0.015",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_5pct|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourARes": {
+  "value": 0.9709302325581395,
+  "text": "97",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_5pct|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourARho": {
+  "value": 0.9994457847805424,
+  "text": "0.999",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_5pct|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourBRatio": {
+  "value": 0.1545424567997355,
+  "text": "0.15",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_10pct|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourBWithin": {
+  "value": 0.04273373296793906,
+  "text": "0.043",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_10pct|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourBRes": {
+  "value": 0.8604651162790697,
+  "text": "86",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_10pct|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourBRho": {
+  "value": 0.9988526565775913,
+  "text": "0.999",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_10pct|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourCRatio": {
+  "value": 0.2802854941112502,
+  "text": "0.28",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_20pct|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourCWithin": {
+  "value": 0.07750391515813874,
+  "text": "0.078",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_20pct|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourCRes": {
+  "value": 0.7093023255813954,
+  "text": "71",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_20pct|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfourCRho": {
+  "value": 0.9976369206387388,
+  "text": "0.998",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D4_replace_20pct|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfiveRatio": {
+  "value": 0.5420213727387254,
+  "text": "0.54",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D5_combined|B_pooled.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfiveWithin": {
+  "value": 0.14987853231521875,
+  "text": "0.150",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D5_combined|B_pooled.median_d95_within",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfiveRes": {
+  "value": 0.48255813953488375,
+  "text": "48",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D5_combined|B_pooled.frac_sys_change_resolvable",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfiveRho": {
+  "value": 0.9820870565983448,
+  "text": "0.982",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D5_combined|B_pooled.spearman_expected_median",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfiveRatioAT": {
+  "value": 0.536221854418346,
+  "text": "0.54",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D5|A_T1.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "driftDfiveRatioATT": {
+  "value": 0.8059562826446602,
+  "text": "0.81",
+  "src": "P3/m2_drift_sensitivity.csv",
+  "key": "D5|A_T2.ratio",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "beObsB": {
+  "value": 0.12,
+  "text": "0.12",
+  "src": "P3/m2_drift_summary.json",
+  "key": "breakeven.B_pooled.d_K_within_eq_observed_abs_dSPF",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "beBetB": {
+  "value": 0.23,
+  "text": "0.23",
+  "src": "P3/m2_drift_summary.json",
+  "key": "breakeven.B_pooled.d_K_within_eq_between",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "beObsAT": {
+  "value": 0.12,
+  "text": "0.12",
+  "src": "P3/m2_drift_summary.json",
+  "key": "breakeven.A_T1...observed",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "beBetAT": {
+  "value": 0.24,
+  "text": "0.24",
+  "src": "P3/m2_drift_summary.json",
+  "key": "breakeven.A_T1...between",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "beObsATT": {
+  "value": 0.13,
+  "text": "0.13",
+  "src": "P3/m2_drift_summary.json",
+  "key": "breakeven.A_T2...observed",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "beBetATT": {
+  "value": 0.15,
+  "text": "0.15",
+  "src": "P3/m2_drift_summary.json",
+  "key": "breakeven.A_T2...between",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "wbinMed": {
+  "value": 0.3234039168843488,
+  "text": "0.32",
+  "src": "P3/m2_drift_summary.json",
+  "key": "WBIN_median_perK",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "dsixN": {
+  "value": 166.0,
+  "text": "166",
+  "src": "P3/m2_drift_summary.json",
+  "key": "D6.n_both_years",
+  "label": "exploratory"
+ },
+ "dsixMed": {
+  "value": 0.007999897003174716,
+  "text": "0.008",
+  "src": "P3/m2_drift_summary.json",
+  "key": "D6.median_abs_diff_K",
+  "label": "exploratory"
+ },
+ "dsixPninety": {
+  "value": 0.17508250872293996,
+  "text": "0.18",
+  "src": "P3/m2_drift_summary.json",
+  "key": "D6.p90_abs_diff_K",
+  "label": "exploratory"
+ },
+ "dsixGtTen": {
+  "value": 0.15060240963855423,
+  "text": "15",
+  "src": "P3/m2_drift_summary.json",
+  "key": "D6.frac_gt_0.10K",
+  "label": "exploratory"
+ },
+ "dsixGtTwenty": {
+  "value": 0.10240963855421686,
+  "text": "10",
+  "src": "P3/m2_drift_summary.json",
+  "key": "D6.frac_gt_0.20K",
+  "label": "exploratory"
+ },
+ "xPct": {
+  "value": -4.100335554991485,
+  "text": "-4.1",
+  "src": "P2/x_v1_meter_brand.csv",
+  "key": "S1_min|Axioma - Sontex.pct",
+  "label": "pre-specified descriptive"
+ },
+ "xLo": {
+  "value": -11.80259114200608,
+  "text": "-11.8",
+  "src": "P2/x_v1_meter_brand.csv",
+  "key": "...ci95_lo_pct",
+  "label": "pre-specified descriptive"
+ },
+ "xHi": {
+  "value": 4.274555905297062,
+  "text": "4.3",
+  "src": "P2/x_v1_meter_brand.csv",
+  "key": "...ci95_hi_pct",
+  "label": "pre-specified descriptive"
+ },
+ "xN": {
+  "value": 132.0,
+  "text": "132",
+  "src": "P2/x_v1_meter_brand.csv",
+  "key": "...n",
+  "label": "pre-specified descriptive"
+ },
+ "exRankBmid": {
+  "value": 63.0,
+  "text": "63",
+  "src": "P1/m1_resolvability.json",
+  "key": "B_pooled+elecMID2_lt5.rank_width95_median",
+  "label": "exploratory"
+ },
+ "exRankBmidFrac": {
+  "value": 0.17746478873239438,
+  "text": "17.7",
+  "src": "P1/m1_resolvability.json",
+  "key": "B_pooled+elecMID2_lt5.rank_width95_median/355",
+  "label": "exploratory"
+ },
+ "exUnresBmid": {
+  "value": 0.22697541179279068,
+  "text": "22.7",
+  "src": "P1/m1_resolvability.json",
+  "key": "B_pooled+elecMID2_lt5.frac_pairs_unresolvable",
+  "label": "exploratory"
+ },
+ "exTopStay": {
+  "value": 0.8102152777777778,
+  "text": "0.81",
+  "src": "P1/m1_resolvability.json",
+  "key": "B_pooled+elecMID2_lt5.top10pct_stay_prob_mean",
+  "label": "exploratory"
+ },
+ "exN": {
+  "value": 355.0,
+  "text": "355",
+  "src": "s0/s0_summary.json",
+  "key": "n_main",
+  "label": "exploratory"
+ },
+ "exHwA": {
+  "value": 0.19155575961223903,
+  "text": "0.19",
+  "src": "P1/e2_layerA_summary.json",
+  "key": "summary[rect,T1,1,std].median_hw",
+  "label": "exploratory"
+ },
+ "exHwB": {
+  "value": 0.13946840388552317,
+  "text": "0.14",
+  "src": "P1/e2_layerB_G1.json",
+  "key": "pooled.median_U95_B",
+  "label": "exploratory"
+ },
+ "exBiasAx": {
+  "value": 0.0929,
+  "text": "0.09",
+  "src": "P1/e2_layerB_G1.json",
+  "key": "pooled.median_bias_by_brand.Axioma",
+  "label": "exploratory"
+ },
+ "exElecB": {
+  "value": 0.3220099493424522,
+  "text": "32",
+  "src": "P1/e2_elec_summary.json",
+  "key": "shares[MID2_lt5,B]",
+  "label": "exploratory"
+ },
+ "exHwBmid": {
+  "value": 0.15976650572140105,
+  "text": "0.16",
+  "src": "P1/e2_elec_summary.json",
+  "key": "shares[MID2_lt5,B].hw_median",
+  "label": "exploratory"
+ },
+ "exdTw": {
+  "value": 3.6257627984022616,
+  "text": "3.63",
+  "src": "s0/s0_summary.json",
+  "key": "dT_compare_median.heatweighted_300s",
+  "label": "exploratory"
+ },
+ "exdTtm": {
+  "value": 2.3027999999999977,
+  "text": "2.30",
+  "src": "s0/s0_summary.json",
+  "key": "dT_compare_median.timemean_site_28_11",
+  "label": "exploratory"
+ },
+ "exLtThree": {
+  "value": 0.37220762420827264,
+  "text": "37.2",
+  "src": "s0/s0_summary.json",
+  "key": "heat_frac_below_3K_fleet",
+  "label": "exploratory"
+ },
+ "exHone": {
+  "value": 1.297169067954524,
+  "text": "1.30",
+  "src": "s0/dt_energy_weighted_by_system.csv",
+  "key": "median(dT_w_mean - dT_timemean_site_28_11)",
+  "label": "exploratory"
+ },
+ "exNotCov": {
+  "value": 0.06343518961149774,
+  "text": "6.3",
+  "src": "P1/e1_regimes_summary.json",
+  "key": "1-frac_covered_on100.fleet",
+  "label": "exploratory"
+ },
+ "exDomRatio": {
+  "value": 0.944080862093594,
+  "text": "0.94",
+  "src": "P1/domoney_point_vs_distribution.json",
+  "key": "ratio_layerA_over_Udom_timemean_median",
+  "label": "exploratory"
+ },
+ "exdSameLo": {
+  "value": 0.186,
+  "text": "0.19",
+  "src": "P1/m1_resolvability.json",
+  "key": "B+MID.[same].min",
+  "label": "exploratory"
+ },
+ "exdSameHi": {
+  "value": 0.22,
+  "text": "0.22",
+  "src": "P1/m1_resolvability.json",
+  "key": "B+MID.[same].max",
+  "label": "exploratory"
+ },
+ "exdDiffLo": {
+  "value": 0.29,
+  "text": "0.29",
+  "src": "P1/m1_resolvability.json",
+  "key": "B+MID.[diff].min",
+  "label": "exploratory"
+ },
+ "exdDiffHi": {
+  "value": 0.347,
+  "text": "0.35",
+  "src": "P1/m1_resolvability.json",
+  "key": "B+MID.[diff].max",
+  "label": "exploratory"
+ },
+ "exXPct": {
+  "value": -5.736906168724632,
+  "text": "-5.7",
+  "src": "P1/x_meter_brand.csv",
+  "key": "S1_min|Axioma - Sontex.pct",
+  "label": "exploratory"
+ },
+ "benchPoints": {
+  "value": 72.0,
+  "text": "72",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.pooled.n_points",
+  "label": "pre-specified descriptive"
+ },
+ "benchMeters": {
+  "value": 13.0,
+  "text": "13",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.pooled.n_meters",
+  "label": "pre-specified descriptive"
+ },
+ "benchOemN": {
+  "value": 29.0,
+  "text": "29",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.oem.n_points",
+  "label": "pre-specified descriptive"
+ },
+ "benchBreM": {
+  "value": 8.0,
+  "text": "8",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.bre.n_meters",
+  "label": "pre-specified descriptive"
+ },
+ "benchOemM": {
+  "value": 5.0,
+  "text": "5",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.oem.n_meters",
+  "label": "pre-specified descriptive"
+ },
+ "benchBreN": {
+  "value": 43.0,
+  "text": "43",
+  "src": "P1/e2_layerB_model.json",
+  "key": "counts[BRE].n_points",
+  "label": "pre-specified descriptive"
+ },
+ "muAxSo": {
+  "value": -2.1775611348175503,
+  "text": "-2.2",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.pooled.mu_Axioma_minus_Sontex.est",
+  "label": "pre-specified descriptive"
+ },
+ "muAxSoLo": {
+  "value": -4.62,
+  "text": "-4.6",
+  "src": "P1/e2_layerB_model.json",
+  "key": "...ci95[0]",
+  "label": "pre-specified descriptive"
+ },
+ "muAxSoHi": {
+  "value": -0.953,
+  "text": "-1.0",
+  "src": "P1/e2_layerB_model.json",
+  "key": "...ci95[1]",
+  "label": "pre-specified descriptive"
+ },
+ "bootN": {
+  "value": 891.0,
+  "text": "891",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.pooled.boot_n",
+  "label": "pre-specified descriptive"
+ },
+ "thrHone": {
+  "value": 1.0,
+  "text": "1.0",
+  "src": "P2/PREREG_P2_N08.md §4",
+  "key": "H1 threshold (K)",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "thrHtwo": {
+  "value": 30.0,
+  "text": "30",
+  "src": "P2/PREREG_P2_N08.md §4",
+  "key": "H2 threshold (%)",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "thrHthree": {
+  "value": 8.5,
+  "text": "8.5",
+  "src": "P2/PREREG_P2_N08.md §4",
+  "key": "H3 threshold (% of fleet)",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "thrHfour": {
+  "value": 20.0,
+  "text": "20",
+  "src": "P2/PREREG_P2_N08.md §4",
+  "key": "H4 threshold (%)",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "thrPlace": {
+  "value": 0.5,
+  "text": "0.5",
+  "src": "P3/PREREG_M2_DRIFT_N08.md §5",
+  "key": "placement threshold",
+  "label": "pre-specified sensitivity (after main M2 result)"
+ },
+ "nBoot": {
+  "value": 2000.0,
+  "text": "2,000",
+  "src": "P2/PREREG_P2_N08.md §4",
+  "key": "bootstrap resamples",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "nDraws": {
+  "value": 4000.0,
+  "text": "4,000",
+  "src": "P2/PREREG_P2_N08.md §3",
+  "key": "joint Monte Carlo draws",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "nDrawsA": {
+  "value": 20000.0,
+  "text": "20,000",
+  "src": "P2/PREREG_P2_N08.md §3",
+  "key": "layer A draws per system",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "cThreeK": {
+  "value": 3.0,
+  "text": "3",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "ΔT bin edge 3 K = ΔΘmin (H2)",
+  "label": "design constant (pre-specified)"
+ },
+ "cLowDT": {
+  "value": 1.4,
+  "text": "1.4",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "bench coverage lower ΔT (K)",
+  "label": "design constant (pre-specified)"
+ },
+ "cHighDT": {
+  "value": 10.0,
+  "text": "10",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "bench coverage upper ΔT (K)",
+  "label": "design constant (pre-specified)"
+ },
+ "cStartMin": {
+  "value": 5.0,
+  "text": "5",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "first minutes after start (not covered)",
+  "label": "design constant (pre-specified)"
+ },
+ "cFiveMin": {
+  "value": 5.0,
+  "text": "5",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "5-minute resolution",
+  "label": "design constant (pre-specified)"
+ },
+ "cTenSec": {
+  "value": 10.0,
+  "text": "10",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "10-second resolution",
+  "label": "design constant (pre-specified)"
+ },
+ "cElecIec": {
+  "value": 1.0,
+  "text": "1",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "electricity ±1 % scenario",
+  "label": "design constant (pre-specified)"
+ },
+ "cElecMidtf": {
+  "value": 2.5,
+  "text": "2.5",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "electricity ±2.5 % scenario",
+  "label": "design constant (pre-specified)"
+ },
+ "cElecLowMain": {
+  "value": 5.0,
+  "text": "5",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "±5 % below Imin (main)",
+  "label": "design constant (pre-specified)"
+ },
+ "cLowShare": {
+  "value": 5.0,
+  "text": "5",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "≥5 % of electricity below Imin",
+  "label": "design constant (pre-specified)"
+ },
+ "cTtwo": {
+  "value": 50.0,
+  "text": "50",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "T2 day-to-day share (%)",
+  "label": "design constant (pre-specified)"
+ },
+ "cDriftD": {
+  "value": 0.1,
+  "text": "0.10",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "D1 drift bound (K)",
+  "label": "design constant (pre-specified)"
+ },
+ "cIdleMin": {
+  "value": 30.0,
+  "text": "30",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "D6 idle minutes",
+  "label": "design constant (pre-specified)"
+ },
+ "cMinDays": {
+  "value": 330.0,
+  "text": "330",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "minimum days",
+  "label": "design constant (pre-specified)"
+ },
+ "cMissMax": {
+  "value": 10.0,
+  "text": "10",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "max missing steps (%)",
+  "label": "design constant (pre-specified)"
+ },
+ "cFourK": {
+  "value": 4.0,
+  "text": "4",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "ΔT bin edge 4 K",
+  "label": "design constant (pre-specified)"
+ },
+ "cDTfloor": {
+  "value": 0.5,
+  "text": "0.5",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "ΔT floor (K)",
+  "label": "design constant (pre-specified)"
+ },
+ "cQp": {
+  "value": 1.5,
+  "text": "1.5",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "qp (m3/h)",
+  "label": "design constant (pre-specified)"
+ },
+ "cDtminAlt": {
+  "value": 2.0,
+  "text": "2",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "ΔΘmin other brands (K)",
+  "label": "design constant (pre-specified)"
+ },
+ "cVolt": {
+  "value": 230.0,
+  "text": "230",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "voltage (V)",
+  "label": "design constant (pre-specified)"
+ },
+ "cPF": {
+  "value": 0.8,
+  "text": "0.8",
+  "src": "P2/PREREG_P2_N08.md; P1/DESIGN_P1_N08.md; P3/PREREG_M2_DRIFT_N08.md",
+  "key": "power factor",
+  "label": "design constant (pre-specified)"
+ },
+ "litDomHomes": {
+  "value": 7.0,
+  "text": "7",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "Domoney 2026 abstract: seven residential heat pumps",
+  "label": "literature (read in full)"
+ },
+ "litDomLo": {
+  "value": 0.1,
+  "text": "0.10",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "Domoney 2026 Table 7 IM bound min",
+  "label": "literature (read in full)"
+ },
+ "litDomHi": {
+  "value": 0.15,
+  "text": "0.15",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "Domoney 2026 Table 7 IM bound max",
+  "label": "literature (read in full)"
+ },
+ "litDomElec": {
+  "value": 1.0,
+  "text": "1",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "Domoney 2026 electricity MPE ±1 %",
+  "label": "literature (read in full)"
+ },
+ "litGunJaz": {
+  "value": 4.2,
+  "text": "4.2",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "Günther 2020 Tabelle 3-4 JAZ",
+  "label": "literature (read in full)"
+ },
+ "litGunU": {
+  "value": 0.19,
+  "text": "0.19",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "Günther 2020 Tabelle 3-4 max error",
+  "label": "literature (read in full)"
+ },
+ "litGunHomes": {
+  "value": 56.0,
+  "text": "56",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "Günther 2020: 56 houses",
+  "label": "literature (read in full)"
+ },
+ "litBrudN": {
+  "value": 1023.0,
+  "text": "1,023",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "Brudermueller 2025: 1 023 heat pumps",
+  "label": "literature (read in full)"
+ },
+ "litOemDtLo": {
+  "value": 1.4,
+  "text": "1.4",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "OEM bench 2024 ΔT min",
+  "label": "literature (read in full)"
+ },
+ "litOemDtHi": {
+  "value": 5.8,
+  "text": "5.8",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "OEM bench 2024 ΔT max",
+  "label": "literature (read in full)"
+ },
+ "litMidB": {
+  "value": 2.0,
+  "text": "2",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "MID Annex V Table 2 class B (EUR-Lex text)",
+  "label": "regulatory/datasheet text"
+ },
+ "litImin": {
+  "value": 0.25,
+  "text": "0.25",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "SDM120 datasheet Imin",
+  "label": "regulatory/datasheet text"
+ },
+ "litItr": {
+  "value": 0.5,
+  "text": "0.5",
+  "src": "lit/READ_Domoney_2026.md; lit/READ_N08.md; P1/MID_CHECK_N08.md",
+  "key": "Itr assumed (UNVERIFIED)",
+  "label": "regulatory/datasheet text"
+ },
+ "spfMed": {
+  "value": 3.873369368399525,
+  "text": "3.87",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "median(spf_rep_v1|OK)",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "spfQone": {
+  "value": 3.572804018901593,
+  "text": "3.57",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "p25",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "spfQthree": {
+  "value": 4.197589826547409,
+  "text": "4.20",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "p75",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "spfIqr": {
+  "value": 0.6247858076458161,
+  "text": "0.62",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "p75-p25",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "spfMin": {
+  "value": 2.336680357837165,
+  "text": "2.34",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "min",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "spfMax": {
+  "value": 5.785119194994427,
+  "text": "5.79",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "max",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "spfNnear": {
+  "value": 54.0,
+  "text": "54",
+  "src": "P2/e1_v1_by_system.csv + P2/e2_v1_summary.json",
+  "key": "count |spf-median| <= median U95_B (MID)",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "spfFracNear": {
+  "value": 0.2660098522167488,
+  "text": "27",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "share |spf-median| <= median U95_B",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "spfBinCentral": {
+  "value": 15.0,
+  "text": "15",
+  "src": "P3/spf_distribution.csv",
+  "key": "n in central 0.1 bin (median ± 0.05)",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "spfBinMax": {
+  "value": 20.0,
+  "text": "20",
+  "src": "P3/spf_distribution.csv",
+  "key": "max n per 0.1 bin within median ± 0.55",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "spfBinPerHund": {
+  "value": 16.6,
+  "text": "17",
+  "src": "P3/spf_distribution.csv",
+  "key": "mean n per 0.1 bin within median ± 0.25",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "nBrandAxioma": {
+  "value": 82.0,
+  "text": "82",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "brand count Axioma",
+  "label": "pre-specified descriptive"
+ },
+ "nBrandSontex": {
+  "value": 81.0,
+  "text": "81",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "brand count Sontex",
+  "label": "pre-specified descriptive"
+ },
+ "nBrandKamstrup": {
+  "value": 38.0,
+  "text": "38",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "brand count Kamstrup",
+  "label": "pre-specified descriptive"
+ },
+ "nBrandOther": {
+  "value": 2.0,
+  "text": "2",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "brand count Danfoss+Sharky",
+  "label": "pre-specified descriptive"
+ },
+ "nUntested": {
+  "value": 40.0,
+  "text": "40",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "systems without bench-tested brand",
+  "label": "pre-specified descriptive"
+ },
+ "domUthree": {
+  "value": 0.20089169599906379,
+  "text": "0.201",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.U_dom_timemean.median",
+  "label": "pre-specified descriptive"
+ },
+ "domAthree": {
+  "value": 0.18421393612318182,
+  "text": "0.184",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.hw_layerA_MC_elec1pct.median",
+  "label": "pre-specified descriptive"
+ },
+ "domRatioThree": {
+  "value": 0.9371613832365602,
+  "text": "0.937",
+  "src": "P2/e2_v1_summary.json",
+  "key": "domoney.ratio_layerA_over_Udom_timemean_median (median of per-system ratios)",
+  "label": "pre-specified descriptive"
+ },
+ "HfourBbreR": {
+  "value": 0.1519289860020485,
+  "text": "15",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "round(H4 BRE-only, 5 %)",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "HfourBpoolR": {
+  "value": 0.25230454079890746,
+  "text": "25",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "round(H4 pooled, 5 %)",
+  "label": "confirmatory (pre-specified, hashed)"
+ },
+ "phN": {
+  "value": 163.0,
+  "text": "163",
+  "src": "P3/posthoc_tested_brands.json",
+  "key": "n_systems",
+  "label": "post hoc, not pre-specified (P3b)"
+ },
+ "phRank": {
+  "value": 32.0,
+  "text": "32",
+  "src": "P3/posthoc_tested_brands.json",
+  "key": "rank_width95_median",
+  "label": "post hoc, not pre-specified (P3b)"
+ },
+ "phFrac": {
+  "value": 0.19631901840490798,
+  "text": "19.6",
+  "src": "P3/posthoc_tested_brands.json",
+  "key": "rank_width95_median_frac_N",
+  "label": "post hoc, not pre-specified (P3b)"
+ },
+ "phFracLo": {
+  "value": 0.15966257668711656,
+  "text": "16.0",
+  "src": "P3/posthoc_tested_brands.json",
+  "key": "H3_ci95[0]",
+  "label": "post hoc, not pre-specified (P3b)"
+ },
+ "phFracHi": {
+  "value": 0.2147239263803681,
+  "text": "21.5",
+  "src": "P3/posthoc_tested_brands.json",
+  "key": "H3_ci95[1]",
+  "label": "post hoc, not pre-specified (P3b)"
+ },
+ "phUnres": {
+  "value": 0.2303264409603878,
+  "text": "23.0",
+  "src": "P3/posthoc_tested_brands.json",
+  "key": "frac_pairs_unresolvable",
+  "label": "post hoc, not pre-specified (P3b)"
+ },
+ "nPtsPool": {
+  "value": 72.0,
+  "text": "72",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.pooled.n_points",
+  "label": "pre-specified descriptive"
+ },
+ "nMetPool": {
+  "value": 13.0,
+  "text": "13",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.pooled.n_meters",
+  "label": "pre-specified descriptive"
+ },
+ "nPtsOem": {
+  "value": 29.0,
+  "text": "29",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.oem.n_points",
+  "label": "pre-specified descriptive"
+ },
+ "nMetOem": {
+  "value": 5.0,
+  "text": "5",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.oem.n_meters",
+  "label": "pre-specified descriptive"
+ },
+ "nPtsBre": {
+  "value": 43.0,
+  "text": "43",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.bre.n_points",
+  "label": "pre-specified descriptive"
+ },
+ "nMetBre": {
+  "value": 8.0,
+  "text": "8",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.bre.n_meters",
+  "label": "pre-specified descriptive"
+ },
+ "wkSpf": {
+  "value": 3.873369368399525,
+  "text": "3.87",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "spf_rep_v1 [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkdTw": {
+  "value": 3.1531499398769545,
+  "text": "3.15",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "dT_w [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkdTtm": {
+  "value": 2.0306894201772927,
+  "text": "2.03",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "dT_tm_platform [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkLtThree": {
+  "value": 49.8420994442081,
+  "text": "49.8",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "frac_lt3K*100 [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkAc": {
+  "value": 1.5809339053965275,
+  "text": "1.58",
+  "src": "_data/N08/p2_agg.pkl",
+  "key": "A.std.Abar[c] [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkAt": {
+  "value": 3.7428017161895824,
+  "text": "3.74",
+  "src": "_data/N08/p2_agg.pkl",
+  "key": "A.std.Abar[t] [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkAf": {
+  "value": 2.0381679640134944,
+  "text": "2.04",
+  "src": "_data/N08/p2_agg.pkl",
+  "key": "A.std.Abar[f] [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkAsum": {
+  "value": 7.361903585599604,
+  "text": "7.36",
+  "src": "_data/N08/p2_agg.pkl",
+  "key": "sum Abar [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkW": {
+  "value": 0.34579099368386534,
+  "text": "0.346",
+  "src": "_data/N08/p2_agg.pkl",
+  "key": "W_cov (1/K) [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkHwA": {
+  "value": 0.2110033313858124,
+  "text": "0.21",
+  "src": "P2/e2_v1_layerA.csv",
+  "key": "halfwidth95_layerA (MID) [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkHwB": {
+  "value": 0.14815517480131923,
+  "text": "0.15",
+  "src": "P2/e2_v1_layerB.csv",
+  "key": "U95_B_halfwidth (pooled, MID) [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkBias": {
+  "value": -0.014967835636122473,
+  "text": "-0.01",
+  "src": "P2/e2_v1_layerB.csv",
+  "key": "bias_expected [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkRank": {
+  "value": 102.0,
+  "text": "102",
+  "src": "P2/m1_v1_rank_intervals.csv",
+  "key": "rank_nominal [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkRankLo": {
+  "value": 82.0,
+  "text": "82",
+  "src": "P2/m1_v1_rank_intervals.csv",
+  "key": "rank_lo95 [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkRankHi": {
+  "value": 129.0,
+  "text": "129",
+  "src": "P2/m1_v1_rank_intervals.csv",
+  "key": "rank_hi95 [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkBrand": {
+  "value": 0.0,
+  "text": "Sontex",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "brand [id 446]",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "wkAsumLegal": {
+  "value": 0.0,
+  "text": "0.29",
+  "src": "_data/N08/p2_agg.pkl",
+  "key": "SPF*sum(Abar)/100",
+  "label": "worked example (system closest to median SPF; id withheld)"
+ },
+ "preTime": {
+  "value": 0.0,
+  "text": "06:38:31",
+  "src": "P2/PREREG_P2_N08.sha256",
+  "key": "hash time (UTC+7)",
+  "label": "procedure (log)"
+ },
+ "preDate": {
+  "value": 0.0,
+  "text": "1 December 2026",
+  "src": "P2/PREREG_P2_N08.sha256",
+  "key": "hash date",
+  "label": "procedure (log)"
+ },
+ "preHash": {
+  "value": 0.0,
+  "text": "1d267116c137",
+  "src": "P2/PREREG_P2_N08.sha256",
+  "key": "sha256 prefix",
+  "label": "procedure (log)"
+ },
+ "firstReq": {
+  "value": 0.0,
+  "text": "06:39:10",
+  "src": "P2/fetch_v1_summary.json",
+  "key": "first_request_after_prereg (UTC+7)",
+  "label": "procedure (log)"
+ },
+ "driftTime": {
+  "value": 0.0,
+  "text": "09:37:40",
+  "src": "P3/PREREG_M2_DRIFT_N08.sha256",
+  "key": "hash time (UTC+7)",
+  "label": "procedure (log)"
+ },
+ "driftHash": {
+  "value": 0.0,
+  "text": "80fedd7622d4",
+  "src": "P3/PREREG_M2_DRIFT_N08.sha256",
+  "key": "sha256 prefix",
+  "label": "procedure (log)"
+ },
+ "cQuarter": {
+  "value": 0.25,
+  "text": "0.25",
+  "src": "P1/DESIGN_P1_N08.md §4 (G1 threshold)",
+  "key": "SPF half-width threshold",
+  "label": "design constant (pre-specified)"
+ },
+ "cSpfBin": {
+  "value": 0.1,
+  "text": "0.1",
+  "src": "P3/spf_distribution.csv",
+  "key": "SPF bin width",
+  "label": "descriptive (P3b, from P2 tables)"
+ },
+ "lowItrLo": {
+  "value": 0.0639,
+  "text": "6.4",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_lowload.pf0.8_ltItr.ci95[0]",
+  "label": "pre-specified descriptive"
+ },
+ "lowItrHi": {
+  "value": 0.1379,
+  "text": "13.8",
+  "src": "P2/e2_v1_summary.json",
+  "key": "elec_lowload.pf0.8_ltItr.ci95[1]",
+  "label": "pre-specified descriptive"
+ },
+ "covResAbs": {
+  "value": 0.01693219809499663,
+  "text": "1.7",
+  "src": "P2/e1_v1_resolution_summary.json",
+  "key": "|reg_frac_covered.median_diff|",
+  "label": "pre-specified descriptive"
+ },
+ "resdTwAbs": {
+  "value": 0.1732714963252302,
+  "text": "0.17",
+  "src": "P2/e1_v1_resolution_summary.json",
+  "key": "|dT_w.median_diff_5m_minus_10s|",
+  "label": "pre-specified descriptive"
+ },
+ "nTestRun": {
+  "value": 12.0,
+  "text": "12",
+  "src": "P2/P2_REPORT_N08.md §5",
+  "key": "systems in post-hash code test run",
+  "label": "procedure (log)"
+ },
+ "dTwMinusRunLo": {
+  "value": 0.5248571675244769,
+  "text": "0.52",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1_descriptive.median_diff_ci95_running[0]",
+  "label": "pre-specified descriptive"
+ },
+ "dTwMinusRunHi": {
+  "value": 0.6537189270199049,
+  "text": "0.65",
+  "src": "P2/e1_v1_summary.json",
+  "key": "H1_descriptive.median_diff_ci95_running[1]",
+  "label": "pre-specified descriptive"
+ },
+ "mtwoRhoExpThree": {
+  "value": 0.9999174573077402,
+  "text": "0.9999",
+  "src": "P2/m2_summary.json",
+  "key": "B_pooled.spearman_expected_measurement_only_median",
+  "label": "pre-specified secondary (uses previously seen window)"
+ },
+ "eOneHwZero": {
+  "value": 0.1557608275160698,
+  "text": "0.16",
+  "src": "P3/postreview_E1.json",
+  "key": "f0.0.median_halfwidth",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneRankZero": {
+  "value": 40.0,
+  "text": "40",
+  "src": "P3/postreview_E1.json",
+  "key": "f0.0.rank_width_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneFracZero": {
+  "value": 0.19704433497536947,
+  "text": "19.7",
+  "src": "P3/postreview_E1.json",
+  "key": "f0.0.rank_width_frac",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneUnresZero": {
+  "value": 0.2527922743013218,
+  "text": "25.3",
+  "src": "P3/postreview_E1.json",
+  "key": "f0.0.unresolvable",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneHwHalf": {
+  "value": 0.20734115587839574,
+  "text": "0.21",
+  "src": "P3/postreview_E1.json",
+  "key": "f0.5.median_halfwidth",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneRankHalf": {
+  "value": 54.0,
+  "text": "54",
+  "src": "P3/postreview_E1.json",
+  "key": "f0.5.rank_width_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneFracHalf": {
+  "value": 0.2660098522167488,
+  "text": "26.6",
+  "src": "P3/postreview_E1.json",
+  "key": "f0.5.rank_width_frac",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneUnresHalf": {
+  "value": 0.3313661415402624,
+  "text": "33.1",
+  "src": "P3/postreview_E1.json",
+  "key": "f0.5.unresolvable",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneHwFull": {
+  "value": 0.242166417372897,
+  "text": "0.24",
+  "src": "P3/postreview_E1.json",
+  "key": "f1.0.median_halfwidth",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneRankFull": {
+  "value": 64.0,
+  "text": "64",
+  "src": "P3/postreview_E1.json",
+  "key": "f1.0.rank_width_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneFracFull": {
+  "value": 0.31527093596059114,
+  "text": "31.5",
+  "src": "P3/postreview_E1.json",
+  "key": "f1.0.rank_width_frac",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneUnresFull": {
+  "value": 0.38965029507876897,
+  "text": "39.0",
+  "src": "P3/postreview_E1.json",
+  "key": "f1.0.unresolvable",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eOneChange": {
+  "value": 55.473247821512,
+  "text": "55",
+  "src": "P3/postreview_E1.json",
+  "key": "halfwidth_change_f1_vs_f0_pct",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "sigmaE": {
+  "value": 2.40102224393311,
+  "text": "2.40",
+  "src": "P1/e2_layerB_model.json",
+  "key": "variants.pooled.estimate.sigma_e",
+  "label": "pre-specified descriptive"
+ },
+ "eTwoUnion": {
+  "value": 0.6102684578557318,
+  "text": "61.0",
+  "src": "P3/postreview_E2.json",
+  "key": "frac_heat_in_union",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTwoOem": {
+  "value": 0.0160683442314451,
+  "text": "1.6",
+  "src": "P3/postreview_E2.json",
+  "key": "frac_heat_in_OEM_box",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTwoBre": {
+  "value": 0.609264515133086,
+  "text": "60.9",
+  "src": "P3/postreview_E2.json",
+  "key": "frac_heat_in_BRE_box",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTwoUnknown": {
+  "value": 0.034014670949909204,
+  "text": "3.4",
+  "src": "P3/postreview_E2.json",
+  "key": "frac_heat_flow_unknown",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTwoLtThreeOem": {
+  "value": 0.002846450289359395,
+  "text": "0.3",
+  "src": "P3/postreview_E2.json",
+  "key": "frac_lt3K_heat_in_OEM_box",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTwoOld": {
+  "value": 0.932665166532657,
+  "text": "93.3",
+  "src": "P3/postreview_E2.json",
+  "key": "old_definition_covered_fleet",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTwoOutside": {
+  "value": 0.3897315421442682,
+  "text": "39",
+  "src": "P3/postreview_E2.json",
+  "key": "1-frac_heat_in_union",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eThreeFleetB": {
+  "value": 0.18719211822660098,
+  "text": "18.7",
+  "src": "P3/postreview_E3.json",
+  "key": "B_pooled.in_fleet_rank_width_median_new_frac",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eThreeFleetUnresB": {
+  "value": 0.2409867172675522,
+  "text": "24.1",
+  "src": "P3/postreview_E3.json",
+  "key": "B_pooled.in_fleet_unresolvable_pairs_with_new",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eThreeWithinB": {
+  "value": 0.1935483870967742,
+  "text": "19.4",
+  "src": "P3/postreview_E3.json",
+  "key": "B_pooled.within31_rank_width_frac",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eThreeWithinUnresB": {
+  "value": 0.2064516129032258,
+  "text": "20.6",
+  "src": "P3/postreview_E3.json",
+  "key": "B_pooled.within31_unresolvable",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eThreeFleetA": {
+  "value": 0.270935960591133,
+  "text": "27.1",
+  "src": "P3/postreview_E3.json",
+  "key": "A.in_fleet_rank_width_median_new_frac",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eThreeFleetUnresA": {
+  "value": 0.3403484560979817,
+  "text": "34.0",
+  "src": "P3/postreview_E3.json",
+  "key": "A.in_fleet_unresolvable_pairs_with_new",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eThreeWithinA": {
+  "value": 0.25806451612903225,
+  "text": "25.8",
+  "src": "P3/postreview_E3.json",
+  "key": "A.within31_rank_width_frac",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eThreeWithinUnresA": {
+  "value": 0.3333333333333333,
+  "text": "33.3",
+  "src": "P3/postreview_E3.json",
+  "key": "A.within31_unresolvable",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourBSameFive": {
+  "value": 0.08783340385461232,
+  "text": "0.09",
+  "src": "P3/postreview_E4.json",
+  "key": "B_pooled.n5_same",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourBSameTwenty": {
+  "value": 0.04398063280773581,
+  "text": "0.04",
+  "src": "P3/postreview_E4.json",
+  "key": "B_pooled.n20_same",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourBSameForty": {
+  "value": 0.030977966647436912,
+  "text": "0.03",
+  "src": "P3/postreview_E4.json",
+  "key": "B_pooled.n40_same",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourBDiffFive": {
+  "value": 0.21525216777041184,
+  "text": "0.22",
+  "src": "P3/postreview_E4.json",
+  "key": "B_pooled.n5_diff",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourBDiffTwenty": {
+  "value": 0.18759413017549734,
+  "text": "0.19",
+  "src": "P3/postreview_E4.json",
+  "key": "B_pooled.n20_diff",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourBDiffFifty": {
+  "value": 0.180317415699803,
+  "text": "0.18",
+  "src": "P3/postreview_E4.json",
+  "key": "B_pooled.n50_diff",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourASameFive": {
+  "value": 0.13291357264989556,
+  "text": "0.13",
+  "src": "P3/postreview_E4.json",
+  "key": "A.n5_same",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourASameTwenty": {
+  "value": 0.06685326374396039,
+  "text": "0.07",
+  "src": "P3/postreview_E4.json",
+  "key": "A.n20_same",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourASameForty": {
+  "value": 0.04717065860827468,
+  "text": "0.05",
+  "src": "P3/postreview_E4.json",
+  "key": "A.n40_same",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourADiffFive": {
+  "value": 0.13238490901924893,
+  "text": "0.13",
+  "src": "P3/postreview_E4.json",
+  "key": "A.n5_diff",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourADiffTwenty": {
+  "value": 0.06666195901543154,
+  "text": "0.07",
+  "src": "P3/postreview_E4.json",
+  "key": "A.n20_diff",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFourADiffFifty": {
+  "value": 0.04223419219893442,
+  "text": "0.04",
+  "src": "P3/postreview_E4.json",
+  "key": "A.n50_diff",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBSame": {
+  "value": 0.18517687384317583,
+  "text": "0.19",
+  "src": "P3/postreview_E5.json",
+  "key": "B_pooled.same_brand.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBSameBias": {
+  "value": 0.19518218199531442,
+  "text": "0.20",
+  "src": "P3/postreview_E5.json",
+  "key": "B_pooled.same_brand.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBDiff": {
+  "value": 0.2224716365626313,
+  "text": "0.22",
+  "src": "P3/postreview_E5.json",
+  "key": "B_pooled.diff_brand.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBDiffBias": {
+  "value": 0.30344279489474063,
+  "text": "0.30",
+  "src": "P3/postreview_E5.json",
+  "key": "B_pooled.diff_brand.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBAxSo": {
+  "value": 0.20092428329530415,
+  "text": "0.20",
+  "src": "P3/postreview_E5.json",
+  "key": "B_pooled.Axioma_Sontex_pair.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBAxSoBias": {
+  "value": 0.3049150030295644,
+  "text": "0.30",
+  "src": "P3/postreview_E5.json",
+  "key": "B_pooled.Axioma_Sontex_pair.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBUntested": {
+  "value": 0.25146305463840485,
+  "text": "0.25",
+  "src": "P3/postreview_E5.json",
+  "key": "B_pooled.pair_with_untested.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBUntestedBias": {
+  "value": 0.29388792855418,
+  "text": "0.29",
+  "src": "P3/postreview_E5.json",
+  "key": "B_pooled.pair_with_untested.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveOemSame": {
+  "value": 0.18089885553412224,
+  "text": "0.18",
+  "src": "P3/postreview_E5.json",
+  "key": "B_oem.same_brand.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveOemSameBias": {
+  "value": 0.19382950458212023,
+  "text": "0.19",
+  "src": "P3/postreview_E5.json",
+  "key": "B_oem.same_brand.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveOemDiff": {
+  "value": 0.2310103159718655,
+  "text": "0.23",
+  "src": "P3/postreview_E5.json",
+  "key": "B_oem.diff_brand.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveOemDiffBias": {
+  "value": 0.3134550543307178,
+  "text": "0.31",
+  "src": "P3/postreview_E5.json",
+  "key": "B_oem.diff_brand.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveOemAxSo": {
+  "value": 0.1960327773573054,
+  "text": "0.20",
+  "src": "P3/postreview_E5.json",
+  "key": "B_oem.Axioma_Sontex_pair.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveOemAxSoBias": {
+  "value": 0.3169167933927234,
+  "text": "0.32",
+  "src": "P3/postreview_E5.json",
+  "key": "B_oem.Axioma_Sontex_pair.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveOemUntested": {
+  "value": 0.25213068184172993,
+  "text": "0.25",
+  "src": "P3/postreview_E5.json",
+  "key": "B_oem.pair_with_untested.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveOemUntestedBias": {
+  "value": 0.3066374987396371,
+  "text": "0.31",
+  "src": "P3/postreview_E5.json",
+  "key": "B_oem.pair_with_untested.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBreSame": {
+  "value": 0.12093579456269725,
+  "text": "0.12",
+  "src": "P3/postreview_E5.json",
+  "key": "B_bre.same_brand.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBreSameBias": {
+  "value": 0.14838955740975207,
+  "text": "0.15",
+  "src": "P3/postreview_E5.json",
+  "key": "B_bre.same_brand.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBreDiff": {
+  "value": 0.12103090382927187,
+  "text": "0.12",
+  "src": "P3/postreview_E5.json",
+  "key": "B_bre.diff_brand.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBreDiffBias": {
+  "value": 0.14933352508835707,
+  "text": "0.15",
+  "src": "P3/postreview_E5.json",
+  "key": "B_bre.diff_brand.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBreAxSo": {
+  "value": 0.12108567622433045,
+  "text": "0.12",
+  "src": "P3/postreview_E5.json",
+  "key": "B_bre.Axioma_Sontex_pair.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBreAxSoBias": {
+  "value": 0.14785452748490652,
+  "text": "0.15",
+  "src": "P3/postreview_E5.json",
+  "key": "B_bre.Axioma_Sontex_pair.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBreUntested": {
+  "value": 0.12090979828293995,
+  "text": "0.12",
+  "src": "P3/postreview_E5.json",
+  "key": "B_bre.pair_with_untested.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveBreUntestedBias": {
+  "value": 0.15111770658925405,
+  "text": "0.15",
+  "src": "P3/postreview_E5.json",
+  "key": "B_bre.pair_with_untested.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveASame": {
+  "value": 0.28936664680566776,
+  "text": "0.29",
+  "src": "P3/postreview_E5.json",
+  "key": "A.same_brand.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveASameBias": {
+  "value": 0.292004170819674,
+  "text": "0.29",
+  "src": "P3/postreview_E5.json",
+  "key": "A.same_brand.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveADiff": {
+  "value": 0.2867671939822458,
+  "text": "0.29",
+  "src": "P3/postreview_E5.json",
+  "key": "A.diff_brand.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveADiffBias": {
+  "value": 0.2891250679353433,
+  "text": "0.29",
+  "src": "P3/postreview_E5.json",
+  "key": "A.diff_brand.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveAAxSo": {
+  "value": 0.29123354425016845,
+  "text": "0.29",
+  "src": "P3/postreview_E5.json",
+  "key": "A.Axioma_Sontex_pair.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveAAxSoBias": {
+  "value": 0.2937485546823754,
+  "text": "0.29",
+  "src": "P3/postreview_E5.json",
+  "key": "A.Axioma_Sontex_pair.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveAUntested": {
+  "value": 0.28073260207046824,
+  "text": "0.28",
+  "src": "P3/postreview_E5.json",
+  "key": "A.pair_with_untested.h95_no_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eFiveAUntestedBias": {
+  "value": 0.2833819515305984,
+  "text": "0.28",
+  "src": "P3/postreview_E5.json",
+  "key": "A.pair_with_untested.d95_with_bias_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eSixB": {
+  "value": 0.9630541871921182,
+  "text": "96",
+  "src": "P3/postreview_E6.json",
+  "key": "B_pooled",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eSixOem": {
+  "value": 0.9610837438423645,
+  "text": "96",
+  "src": "P3/postreview_E6.json",
+  "key": "B_oem",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eSixBre": {
+  "value": 0.9310344827586207,
+  "text": "93",
+  "src": "P3/postreview_E6.json",
+  "key": "B_bre",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eSixA": {
+  "value": 0.9724137931034482,
+  "text": "97",
+  "src": "P3/postreview_E6.json",
+  "key": "A",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eSevenOne": {
+  "value": 40.0,
+  "text": "40",
+  "src": "P3/postreview_E7.json",
+  "key": "B_pooled_direct.1000",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eSevenTwo": {
+  "value": 41.0,
+  "text": "41",
+  "src": "P3/postreview_E7.json",
+  "key": "B_pooled_direct.2000",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eSevenEight": {
+  "value": 41.0,
+  "text": "41",
+  "src": "P3/postreview_E7.json",
+  "key": "B_pooled_direct.8000",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eEightB": {
+  "value": 37.0,
+  "text": "37",
+  "src": "P3/postreview_E8.json",
+  "key": "B_pooled_elec_50pct_common.rank_width_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eEightBFrac": {
+  "value": 0.18226600985221675,
+  "text": "18.2",
+  "src": "P3/postreview_E8.json",
+  "key": "...rank_width_frac",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eEightA": {
+  "value": 51.0,
+  "text": "51",
+  "src": "P3/postreview_E8.json",
+  "key": "A_50pct_common_within_brand.rank_width_median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eEightAFrac": {
+  "value": 0.2512315270935961,
+  "text": "25.1",
+  "src": "P3/postreview_E8.json",
+  "key": "...rank_width_frac",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eNineMed": {
+  "value": -0.042979323131654645,
+  "text": "-0.04",
+  "src": "P3/postreview_E9.json",
+  "key": "median",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eNineQone": {
+  "value": -0.05890470323451025,
+  "text": "-0.06",
+  "src": "P3/postreview_E9.json",
+  "key": "q25",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eNineQthree": {
+  "value": -0.025491764769917324,
+  "text": "-0.03",
+  "src": "P3/postreview_E9.json",
+  "key": "q75",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eNinePfive": {
+  "value": -0.3215439672615148,
+  "text": "-0.32",
+  "src": "P3/postreview_E9.json",
+  "key": "p5",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eNinePninetyfive": {
+  "value": 0.07521946354429529,
+  "text": "0.08",
+  "src": "P3/postreview_E9.json",
+  "key": "p95",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eNineSd": {
+  "value": 0.16307942865570813,
+  "text": "0.16",
+  "src": "P3/postreview_E9.json",
+  "key": "sd",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eNineGt": {
+  "value": 0.1724137931034483,
+  "text": "17",
+  "src": "P3/postreview_E9.json",
+  "key": "frac_abs_gt_0.10",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eNineRhoDefrost": {
+  "value": -0.46595390325059827,
+  "text": "-0.47",
+  "src": "P3/postreview_E9.json",
+  "key": "spearman_with.neg_heat_ratio_on100",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eNineRank": {
+  "value": 40.0,
+  "text": "40",
+  "src": "P3/postreview_E9.json",
+  "key": "rank_width_median_series",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eNineRankRho": {
+  "value": 0.9552346394319907,
+  "text": "0.96",
+  "src": "P3/postreview_E9.json",
+  "key": "spearman_rank_platform_vs_series",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenHwLo": {
+  "value": 0.1254513033068949,
+  "text": "0.13",
+  "src": "P3/postreview_E10.json",
+  "key": "range.median_halfwidth_point[0]",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenHwHi": {
+  "value": 0.15612383620588366,
+  "text": "0.16",
+  "src": "P3/postreview_E10.json",
+  "key": "range.median_halfwidth_point[1]",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenBetaLo": {
+  "value": 1.8485786670435886,
+  "text": "1.85",
+  "src": "P3/postreview_E10.json",
+  "key": "range.beta[0]",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenBetaHi": {
+  "value": 3.6096865038131325,
+  "text": "3.61",
+  "src": "P3/postreview_E10.json",
+  "key": "range.beta[1]",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenMuAxLo": {
+  "value": -3.4880587611709206,
+  "text": "-3.49",
+  "src": "P3/postreview_E10.json",
+  "key": "range.mu_Axioma[0]",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenMuAxHi": {
+  "value": -1.8584734990849463,
+  "text": "-1.86",
+  "src": "P3/postreview_E10.json",
+  "key": "range.mu_Axioma[1]",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenMuSoLo": {
+  "value": -1.0006598157975781,
+  "text": "-1.00",
+  "src": "P3/postreview_E10.json",
+  "key": "range.mu_Sontex[0]",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenMuSoHi": {
+  "value": 1.0480973875688755,
+  "text": "1.05",
+  "src": "P3/postreview_E10.json",
+  "key": "range.mu_Sontex[1]",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenSmLo": {
+  "value": 0.9382494528302385,
+  "text": "0.94",
+  "src": "P3/postreview_E10.json",
+  "key": "range.sigma_m[0]",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenSmHi": {
+  "value": 1.511048034696532,
+  "text": "1.51",
+  "src": "P3/postreview_E10.json",
+  "key": "range.sigma_m[1]",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "eTenHwFull": {
+  "value": 0.15235245706319178,
+  "text": "0.15",
+  "src": "P3/postreview_E10.json",
+  "key": "full_point.median_halfwidth_point",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "muAxBootMean": {
+  "value": -2.4602379259643667,
+  "text": "-2.46",
+  "src": "_data/N08/p1_layerB_boot.npz",
+  "key": "mean(pooled[:,0])",
+  "label": "pre-specified descriptive"
+ },
+ "axW": {
+  "value": 0.3233794866834947,
+  "text": "0.32",
+  "src": "P2/e2_v1_layerB.csv",
+  "key": "median W (Axioma)",
+  "label": "pre-specified descriptive"
+ },
+ "axSpf": {
+  "value": 3.8003573115087717,
+  "text": "3.80",
+  "src": "P2/e2_v1_layerB.csv",
+  "key": "median spf (Axioma)",
+  "label": "pre-specified descriptive"
+ },
+ "axBiasPoint": {
+  "value": 0.06974434507566185,
+  "text": "0.07",
+  "src": "P1/e2_layerB_model.json + P2/e2_v1_layerB.csv",
+  "key": "SPF/(1+e_Q,point)-SPF at median W, SPF",
+  "label": "pre-specified descriptive"
+ },
+ "axEqPoint": {
+  "value": 1.8021321211808903,
+  "text": "1.8",
+  "src": "P1/e2_layerB_model.json",
+  "key": "-(mu_Ax + beta(W-1/4)) %",
+  "label": "pre-specified descriptive"
+ },
+ "hwBpoolThree": {
+  "value": 0.15459536262580675,
+  "text": "0.155",
+  "src": "P2/e2_v1_summary.json",
+  "key": "layerB_pooled_MID2_lt5.median_U95_B (3 d.p.)",
+  "label": "pre-specified descriptive"
+ },
+ "nSdm": {
+  "value": 188.0,
+  "text": "188",
+  "src": "P2/e2_v1_elec_bands.csv",
+  "key": "count electric_meter contains SDM120",
+  "label": "pre-specified descriptive"
+ },
+ "nNotSdm": {
+  "value": 15.0,
+  "text": "15",
+  "src": "P2/e2_v1_elec_bands.csv",
+  "key": "count other meters",
+  "label": "pre-specified descriptive"
+ },
+ "dSameA": {
+  "value": 0.292004170819674,
+  "text": "0.29",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[A].min_resolvable_dSPF_median_same_brand",
+  "label": "pre-specified descriptive"
+ },
+ "dDiffA": {
+  "value": 0.2891250679353433,
+  "text": "0.29",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[A].min_resolvable_dSPF_median_diff_brand",
+  "label": "pre-specified descriptive"
+ },
+ "dSameBre": {
+  "value": 0.14838955740975207,
+  "text": "0.15",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_bre].min_resolvable_dSPF_median_same_brand",
+  "label": "pre-specified descriptive"
+ },
+ "dDiffBre": {
+  "value": 0.14933352508835707,
+  "text": "0.15",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "layers[B_bre].min_resolvable_dSPF_median_diff_brand",
+  "label": "pre-specified descriptive"
+ },
+ "cNear": {
+  "value": 10.0,
+  "text": "10",
+  "src": "P3/POSTREVIEW_PLAN_N08.md",
+  "key": "design constant (post-review plan)",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "cDrawsLo": {
+  "value": 1000.0,
+  "text": "1,000",
+  "src": "P3/POSTREVIEW_PLAN_N08.md",
+  "key": "design constant (post-review plan)",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "cDrawsHi": {
+  "value": 8000.0,
+  "text": "8,000",
+  "src": "P3/POSTREVIEW_PLAN_N08.md",
+  "key": "design constant (post-review plan)",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "cHalfPct": {
+  "value": 50.0,
+  "text": "50",
+  "src": "P3/POSTREVIEW_PLAN_N08.md",
+  "key": "design constant (post-review plan)",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "cFullPct": {
+  "value": 100.0,
+  "text": "100",
+  "src": "P3/POSTREVIEW_PLAN_N08.md",
+  "key": "design constant (post-review plan)",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "cGfive": {
+  "value": 5.0,
+  "text": "5",
+  "src": "P3/POSTREVIEW_PLAN_N08.md",
+  "key": "design constant (post-review plan)",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "cGtwenty": {
+  "value": 20.0,
+  "text": "20",
+  "src": "P3/POSTREVIEW_PLAN_N08.md",
+  "key": "design constant (post-review plan)",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "cGfifty": {
+  "value": 50.0,
+  "text": "50",
+  "src": "P3/POSTREVIEW_PLAN_N08.md",
+  "key": "design constant (post-review plan)",
+  "label": "post-review, exploratory (P3c)"
+ },
+ "wExp": {
+  "value": 0.0,
+  "text": "December 2025 to November 2026",
+  "src": "P2/PREREG_P2_N08.md §1",
+  "key": "data window",
+  "label": "design constant (pre-specified)"
+ },
+ "wAna": {
+  "value": 0.0,
+  "text": "December 2024 to November 2025",
+  "src": "P2/PREREG_P2_N08.md §1",
+  "key": "data window",
+  "label": "design constant (pre-specified)"
+ },
+ "nResWeeks": {
+  "value": 120.0,
+  "text": "120",
+  "src": "P2/PREREG_P2_N08.md §7",
+  "key": "planned system-weeks (30 × 4)",
+  "label": "pre-specified descriptive"
+ },
+ "uFive": {
+  "value": 0.03383333333333334,
+  "text": "0.034",
+  "src": "P4/postreview_E12.json",
+  "key": "thresholds.u_for_5pct",
+  "label": "post-review, exploratory (P4)"
+ },
+ "uTen": {
+  "value": 0.06892857142857142,
+  "text": "0.069",
+  "src": "P4/postreview_E12.json",
+  "key": "thresholds.u_for_10pct",
+  "label": "post-review, exploratory (P4)"
+ },
+ "uTenRel": {
+  "value": 0.017795506927616535,
+  "text": "1.8",
+  "src": "P4/postreview_E12.json",
+  "key": "u_for_10pct / spf_median",
+  "label": "post-review, exploratory (P4)"
+ },
+ "uFiveRel": {
+  "value": 0.008734858495386218,
+  "text": "0.9",
+  "src": "P4/postreview_E12.json",
+  "key": "u_for_5pct / spf_median",
+  "label": "post-review, exploratory (P4)"
+ },
+ "uTenRect": {
+  "value": 0.06535714285714286,
+  "text": "0.065",
+  "src": "P4/postreview_E12_curve.csv",
+  "key": "interp u at 10% (rectangular)",
+  "label": "post-review, exploratory (P4)"
+ },
+ "uTenBrand": {
+  "value": 0.05541666666666668,
+  "text": "0.055",
+  "src": "P4/postreview_E12_curve.csv",
+  "key": "interp u at 10% (normal+brand0.05)",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveAtPool": {
+  "value": 0.2177083462202451,
+  "text": "21.8",
+  "src": "P4/postreview_E12.json",
+  "key": "curve_at_pooled_halfwidth",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveCheck": {
+  "value": 2.054085853551607,
+  "text": "2.1",
+  "src": "P4/postreview_E12.json",
+  "key": "|check_diff_points|",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveAtBre": {
+  "value": 0.1568117771577989,
+  "text": "15.7",
+  "src": "P4/postreview_E12.json",
+  "key": "scenario_points.BRE-only.curve_rank_frac_at_halfwidth",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveAtA": {
+  "value": 0.27539413356731623,
+  "text": "27.5",
+  "src": "P4/postreview_E12.json",
+  "key": "scenario_points.Layer A.curve...",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveDomLo": {
+  "value": 0.14285714285714285,
+  "text": "14",
+  "src": "P4/postreview_E12.json",
+  "key": "curve_at_domoney[0]",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveDomHi": {
+  "value": 0.21182266009852216,
+  "text": "21",
+  "src": "P4/postreview_E12.json",
+  "key": "curve_at_domoney[1]",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveRankFive": {
+  "value": 0.07389162561576355,
+  "text": "7.4",
+  "src": "P4/postreview_E12_curve.csv",
+  "key": "normal u=0.05 rank_width_frac",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveUnresFive": {
+  "value": 0.08340242891284202,
+  "text": "8",
+  "src": "P4/postreview_E12_curve.csv",
+  "key": "normal u=0.05 unresolvable",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveRankTen": {
+  "value": 0.14285714285714285,
+  "text": "14.3",
+  "src": "P4/postreview_E12_curve.csv",
+  "key": "normal u=0.1 rank_width_frac",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveUnresTen": {
+  "value": 0.16851192508413404,
+  "text": "17",
+  "src": "P4/postreview_E12_curve.csv",
+  "key": "normal u=0.1 unresolvable",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveRankFifteen": {
+  "value": 0.21182266009852216,
+  "text": "21.2",
+  "src": "P4/postreview_E12_curve.csv",
+  "key": "normal u=0.15 rank_width_frac",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveUnresFifteen": {
+  "value": 0.2537677413061503,
+  "text": "25",
+  "src": "P4/postreview_E12_curve.csv",
+  "key": "normal u=0.15 unresolvable",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveRankTwenty": {
+  "value": 0.27586206896551724,
+  "text": "27.6",
+  "src": "P4/postreview_E12_curve.csv",
+  "key": "normal u=0.2 rank_width_frac",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveUnresTwenty": {
+  "value": 0.3355118763107838,
+  "text": "34",
+  "src": "P4/postreview_E12_curve.csv",
+  "key": "normal u=0.2 unresolvable",
+  "label": "post-review, exploratory (P4)"
+ },
+ "hwAdtLt": {
+  "value": 0.23518512641742162,
+  "text": "0.24",
+  "src": "P2/e2_v1_layerA.csv + P2/e1_v1_by_system.csv",
+  "key": "median layerA hw (MID) for dT_w bin Lt",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "nAdtLt": {
+  "value": 33.0,
+  "text": "33",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "n systems dT_w bin Lt",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "hwAdtMid": {
+  "value": 0.21023056569895493,
+  "text": "0.21",
+  "src": "P2/e2_v1_layerA.csv + P2/e1_v1_by_system.csv",
+  "key": "median layerA hw (MID) for dT_w bin Mid",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "nAdtMid": {
+  "value": 93.0,
+  "text": "93",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "n systems dT_w bin Mid",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "hwAdtHi": {
+  "value": 0.17279118552897144,
+  "text": "0.17",
+  "src": "P2/e2_v1_layerA.csv + P2/e1_v1_by_system.csv",
+  "key": "median layerA hw (MID) for dT_w bin Hi",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "nAdtHi": {
+  "value": 55.0,
+  "text": "55",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "n systems dT_w bin Hi",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "hwAdtTop": {
+  "value": 0.1594742588541711,
+  "text": "0.16",
+  "src": "P2/e2_v1_layerA.csv + P2/e1_v1_by_system.csv",
+  "key": "median layerA hw (MID) for dT_w bin Top",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "nAdtTop": {
+  "value": 22.0,
+  "text": "22",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "n systems dT_w bin Top",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "fracAleTen": {
+  "value": 0.0,
+  "text": "0",
+  "src": "P2/e2_v1_layerA.csv + P4/postreview_E12.json",
+  "key": "share layer-A hw <= u10",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "fracBleTen": {
+  "value": 0.0,
+  "text": "0",
+  "src": "P2/e2_v1_layerB.csv + P4/postreview_E12.json",
+  "key": "share layer-B hw <= u10",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "nElSdmOneTwenty": {
+  "value": 188.0,
+  "text": "188",
+  "src": "P2/e2_v1_elec_bands.csv",
+  "key": "count SDM120",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "nElSdmSixThirty": {
+  "value": 7.0,
+  "text": "7",
+  "src": "P2/e2_v1_elec_bands.csv",
+  "key": "count SDM630",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "nElSdmTwoTwenty": {
+  "value": 2.0,
+  "text": "2",
+  "src": "P2/e2_v1_elec_bands.csv",
+  "key": "count SDM220",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "nElOther": {
+  "value": 6.0,
+  "text": "6",
+  "src": "P2/e2_v1_elec_bands.csv",
+  "key": "count Other",
+  "label": "descriptive (P4, from P2 tables)"
+ },
+ "cTenPctFleet": {
+  "value": 10.0,
+  "text": "10",
+  "src": "P4/POSTREVIEW_PLAN2_N08.md",
+  "key": "threshold 10 % of fleet",
+  "label": "post-review, exploratory (P4)"
+ },
+ "cFivePctFleet": {
+  "value": 5.0,
+  "text": "5",
+  "src": "P4/POSTREVIEW_PLAN2_N08.md",
+  "key": "threshold 5 % of fleet",
+  "label": "post-review, exploratory (P4)"
+ },
+ "cUfive": {
+  "value": 0.05,
+  "text": "0.05",
+  "src": "P4/POSTREVIEW_PLAN2_N08.md",
+  "key": "grid u",
+  "label": "post-review, exploratory (P4)"
+ },
+ "cUten": {
+  "value": 0.1,
+  "text": "0.10",
+  "src": "P4/POSTREVIEW_PLAN2_N08.md",
+  "key": "grid u",
+  "label": "post-review, exploratory (P4)"
+ },
+ "cUtwenty": {
+  "value": 0.2,
+  "text": "0.20",
+  "src": "P4/POSTREVIEW_PLAN2_N08.md",
+  "key": "grid u",
+  "label": "post-review, exploratory (P4)"
+ },
+ "cBrandHw": {
+  "value": 0.05,
+  "text": "0.05",
+  "src": "P4/POSTREVIEW_PLAN2_N08.md",
+  "key": "shared brand component half-width",
+  "label": "post-review, exploratory (P4)"
+ },
+ "eTwelveDraws": {
+  "value": 4000.0,
+  "text": "4,000",
+  "src": "P4/POSTREVIEW_PLAN2_N08.md",
+  "key": "draws",
+  "label": "post-review, exploratory (P4)"
+ },
+ "cTwo": {
+  "value": 1.605644162899005,
+  "text": "1.61",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s2_invdensity.c",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "cOne": {
+  "value": 0.6076416908351816,
+  "text": "0.61",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s1_IQR.c",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "sTwo": {
+  "value": 1.2238295840853075,
+  "text": "1.22",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s2_invdensity.s",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "sOne": {
+  "value": 0.4631473740888185,
+  "text": "0.46",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s1_IQR.s",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "eThirteenRsq": {
+  "value": 0.9915969189745527,
+  "text": "0.99",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s2_invdensity.R2",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "eThirteenMaxErr": {
+  "value": 0.11222453053077515,
+  "text": "11",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s2_invdensity.max_rel_err_on_grid",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "xTen": {
+  "value": 0.062280299901224134,
+  "text": "0.062",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s2_invdensity.x10",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "xFive": {
+  "value": 0.031140149950612067,
+  "text": "0.031",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s2_invdensity.x5",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "xTenOne": {
+  "value": 0.16457066970265588,
+  "text": "0.16",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s1_IQR.x10",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "uTenFormula": {
+  "value": 0.07622047352482335,
+  "text": "0.076",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s2_invdensity.u10_this_fleet",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "uFiveFormula": {
+  "value": 0.038110236762411674,
+  "text": "0.038",
+  "src": "P4/postreview_E13.json",
+  "key": "fit.s2_invdensity.u5_this_fleet",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errMedOther": {
+  "value": -0.059939656459499856,
+  "text": "-6",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.exploratory355_seen.s2.median",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errLoOther": {
+  "value": -0.07741251719269847,
+  "text": "-8",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.exploratory355_seen.s2.p5",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errHiOther": {
+  "value": -0.04948280544708329,
+  "text": "-5",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.exploratory355_seen.s2.p95",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errMedSubFifty": {
+  "value": -0.07882694110607695,
+  "text": "-8",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.sub50.s2.median",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errLoSubFifty": {
+  "value": -0.245719823416299,
+  "text": "-25",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.sub50.s2.p5",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errHiSubFifty": {
+  "value": 0.08143467684544198,
+  "text": "8",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.sub50.s2.p95",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errMedSubOneFifty": {
+  "value": -0.06207430015210036,
+  "text": "-6",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.sub150.s2.median",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errLoSubOneFifty": {
+  "value": -0.150240810854847,
+  "text": "-15",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.sub150.s2.p5",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errHiSubOneFifty": {
+  "value": 0.02249838816619496,
+  "text": "2",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.sub150.s2.p95",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errMedFleet": {
+  "value": -0.08161158330769844,
+  "text": "-8",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.fleet203.s2.median",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errLoFleet": {
+  "value": -0.1091632358084676,
+  "text": "-11",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.fleet203.s2.p5",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "errHiFleet": {
+  "value": -0.03692307834279781,
+  "text": "-4",
+  "src": "P4/postreview_E13.json",
+  "key": "checks.fleet203.s2.p95",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "scenErrLo": {
+  "value": -0.19213683691059824,
+  "text": "-19",
+  "src": "P4/postreview_E13.json",
+  "key": "min scenarios.rel_err",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "scenErrHi": {
+  "value": 0.0788874129910164,
+  "text": "8",
+  "src": "P4/postreview_E13.json",
+  "key": "max scenarios.rel_err",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "sharedPool": {
+  "value": 0.11330430265945024,
+  "text": "11",
+  "src": "P4/postreview_E13.json",
+  "key": "scenarios.Pooled ±2.shared_share_of_u",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "sharedBre": {
+  "value": 0.36644190849969627,
+  "text": "37",
+  "src": "P4/postreview_E13.json",
+  "key": "scenarios.BRE-only.shared_share_of_u",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "unsPool": {
+  "value": 0.13707904286910488,
+  "text": "0.14",
+  "src": "P4/postreview_E13.json",
+  "key": "scenarios.Pooled ±2.u_ns",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "inServRank": {
+  "value": 0.4876847290640394,
+  "text": "48.8",
+  "src": "P2/_sens_h3h4.csv",
+  "key": "inservice_x2|A.H3_est",
+  "label": "pre-specified descriptive"
+ },
+ "inServUnres": {
+  "value": 0.6183485343608253,
+  "text": "61.8",
+  "src": "P2/_sens_h3h4.csv",
+  "key": "inservice_x2|A.H4_est",
+  "label": "pre-specified descriptive"
+ },
+ "inServHw": {
+  "value": 0.4010392926264308,
+  "text": "0.40",
+  "src": "P2/_sens_h3h4.csv",
+  "key": "inservice_x2|A.median_hw95",
+  "label": "pre-specified descriptive"
+ },
+ "tTwoRank": {
+  "value": 0.1724137931034483,
+  "text": "17.2",
+  "src": "P2/_sens_h3h4.csv",
+  "key": "T2|A.H3_est",
+  "label": "pre-specified descriptive"
+ },
+ "iecPoolRank": {
+  "value": 0.1724137931034483,
+  "text": "17.2",
+  "src": "P2/_sens_h3h4.csv",
+  "key": "elec_IEC1_lt5|B_pooled.H3_est",
+  "label": "pre-specified descriptive"
+ },
+ "iecPoolUnres": {
+  "value": 0.21982148953811637,
+  "text": "22.0",
+  "src": "P2/_sens_h3h4.csv",
+  "key": "elec_IEC1_lt5|B_pooled.H4_est",
+  "label": "pre-specified descriptive"
+ },
+ "aOneRank": {
+  "value": 0.24630541871921183,
+  "text": "24.6",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "A_elec1pct_P1cmp.H3_est",
+  "label": "pre-specified descriptive"
+ },
+ "aOneUnres": {
+  "value": 0.3181973369750768,
+  "text": "31.8",
+  "src": "P2/m1_v1_resolvability.json",
+  "key": "A_elec1pct_P1cmp.H4_est",
+  "label": "pre-specified descriptive"
+ },
+ "nSensVar": {
+  "value": 17.0,
+  "text": "17",
+  "src": "P2/_sens_h3h4.csv",
+  "key": "rows minus 2 main rows",
+  "label": "pre-specified descriptive"
+ },
+ "tAhwLow": {
+  "value": 0.22822288280121694,
+  "text": "0.23",
+  "src": "P4/postreview_E14.json",
+  "key": "low.layerA_hw_median",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tCovLow": {
+  "value": 0.3809548037963917,
+  "text": "38",
+  "src": "P4/postreview_E14.json",
+  "key": "low.bench_covered_heat_frac",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tDtMaxLow": {
+  "value": 3.3165187126704945,
+  "text": "3.3",
+  "src": "P4/postreview_E14.json",
+  "key": "low.dT_w_max",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tLtThreeLow": {
+  "value": 0.6112269828907276,
+  "text": "61",
+  "src": "P4/postreview_E14.json",
+  "key": "low.heat_lt3K_frac",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tAhwHigh": {
+  "value": 0.1698592783126196,
+  "text": "0.17",
+  "src": "P4/postreview_E14.json",
+  "key": "high.layerA_hw_median",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tCovHigh": {
+  "value": 0.7782789568321438,
+  "text": "78",
+  "src": "P4/postreview_E14.json",
+  "key": "high.bench_covered_heat_frac",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tDtMaxHigh": {
+  "value": 8.671767365713574,
+  "text": "8.7",
+  "src": "P4/postreview_E14.json",
+  "key": "high.dT_w_max",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tLtThreeHigh": {
+  "value": 0.14594649547808652,
+  "text": "15",
+  "src": "P4/postreview_E14.json",
+  "key": "high.heat_lt3K_frac",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tAhwMid": {
+  "value": 0.20127228336031378,
+  "text": "0.20",
+  "src": "P4/postreview_E14.json",
+  "key": "mid.layerA_hw_median",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tCovMid": {
+  "value": 0.6100264731009408,
+  "text": "61",
+  "src": "P4/postreview_E14.json",
+  "key": "mid.bench_covered_heat_frac",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tDtMaxMid": {
+  "value": 4.119374722392283,
+  "text": "4.1",
+  "src": "P4/postreview_E14.json",
+  "key": "mid.dT_w_max",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "tLtThreeMid": {
+  "value": 0.3720987706097843,
+  "text": "37",
+  "src": "P4/postreview_E14.json",
+  "key": "mid.heat_lt3K_frac",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "diagWidth": {
+  "value": 50.0,
+  "text": "50",
+  "src": "P4/diag_identical_rows.json",
+  "key": "median_rank_width_recomputed",
+  "label": "post-review, exploratory (P4b) — in paper: exploratory (not pre-specified)"
+ },
+ "benchPointsAll": {
+  "value": 73.0,
+  "text": "73",
+  "src": "P4/paper/tab_bench.tex",
+  "key": "sum Points column",
+  "label": "descriptive (bench table total)"
+ },
+ "benchMetersAll": {
+  "value": 14.0,
+  "text": "14",
+  "src": "P4/paper/tab_bench.tex",
+  "key": "sum (n meters)",
+  "label": "descriptive (bench table total)"
+ },
+ "wkId": {
+  "value": 0.0,
+  "text": "446",
+  "src": "P2/e1_v1_by_system.csv",
+  "key": "id closest to median spf_rep_v1",
+  "label": "worked example (public system id)"
+ },
+ "dateExpl": {
+  "value": 0.0,
+  "text": "30 November 2026",
+  "src": "_data/N08/fetch_log.tsv",
+  "key": "exploratory-year 300 s downloads (local UTC+7 → UTC)",
+  "label": "procedure (log)"
+ }
+}

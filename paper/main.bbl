@@ -1,0 +1,256 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{hpmon_2026}
+{OpenEnergyMonitor},
+  \href{https://heatpumpmonitor.org/about}{{HeatpumpMonitor.org: open data on
+  heat pump performance (CC BY 4.0)}} (2026).
+\newline\urlprefix\url{https://heatpumpmonitor.org/about}
+
+\bibitem{brudermueller2025}
+T.~Brudermueller, U.~Potthoff, E.~Fleisch, F.~Wortmann, T.~Staake, {Estimation
+  of energy efficiency of heat pumps in residential buildings using real
+  operation data}, Nature Communications 16~(1) (2025) 2834.
+\newblock \href {https://doi.org/10.1038/s41467-025-58014-y}
+  {\path{doi:10.1038/s41467-025-58014-y}}.
+
+\bibitem{guenther2020}
+D.~G{\"u}nther, J.~Wapler, R.~Langner, S.~Helmling, M.~Miara, D.~Fischer,
+  D.~Zimmermann, T.~Wolf, B.~Wille-Hausmann,
+  \href{https://wp-monitoring.ise.fraunhofer.de/wpqs-im-bestand/download/Berichte/BMWi-03ET1272A-WPsmart_im_Bestand-Schlussbericht.pdf}{{WPsmart
+  im Bestand: Felduntersuchung optimal abgestimmter
+  W{\"a}rmepumpenheizungssysteme in Bestandsgeb{\"a}uden beim Betrieb im
+  konventionellen sowie im intelligenten Stromnetz (Smart Grid).
+  Abschlussbericht, Version 2.1}}, Tech. rep., Fraunhofer ISE (2020).
+\newline\urlprefix\url{https://wp-monitoring.ise.fraunhofer.de/wpqs-im-bestand/download/Berichte/BMWi-03ET1272A-WPsmart_im_Bestand-Schlussbericht.pdf}
+
+\bibitem{rhpp_final_2016}
+{Department of Energy and Climate Change},
+  \href{https://assets.publishing.service.gov.uk/media/5a82b8faed915d74e62374d8/DECC_RHPP_161214_Final_Report_v1-13.pdf}{{Final
+  report on analysis of heat pump data from the Renewable Heat Premium Payment
+  (RHPP) scheme}}, Tech. rep. (2016).
+\newline\urlprefix\url{https://assets.publishing.service.gov.uk/media/5a82b8faed915d74e62374d8/DECC_RHPP_161214_Final_Report_v1-13.pdf}
+
+\bibitem{eoh2023}
+{Energy Systems Catapult},
+  \href{https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report-1.pdf}{{Electrification
+  of Heat Demonstration Project: Interim heat pump performance data analysis
+  report}}, Tech. rep., Energy Systems Catapult (2023).
+\newline\urlprefix\url{https://es.catapult.org.uk/wp-content/uploads/2023/03/EoH-Interim-Heat-Pump-Performance-Data-Analysis-Report-1.pdf}
+
+\bibitem{oiml_r75_2002}
+{International Organization of Legal Metrology},
+  \href{https://www.oiml.org/en/files/pdf_r/r075-1-e02.pdf}{{Heat meters. Part
+  1: General requirements (OIML R 75-1)}}, Tech. rep. (2002).
+\newline\urlprefix\url{https://www.oiml.org/en/files/pdf_r/r075-1-e02.pdf}
+
+\bibitem{en1434_2022}
+{CEN}, \href{https://evs.ee/en/evs-en-1434-1-2022}{{EN 1434-1:2022 Thermal
+  energy meters -- Part 1: General requirements}}, Tech. rep., European
+  Committee for Standardization, Brussels (2022).
+\newline\urlprefix\url{https://evs.ee/en/evs-en-1434-1-2022}
+
+\bibitem{domoney2026}
+L.~Domoney, R.~O. Hegarty, A.~O’Donovan, J.~Crawley, O.~Kinnane, P.~D.
+  O’Sullivan, {Measurement bias in heat pump monitoring systems}, Applied
+  Thermal Engineering 302 (2026) 131727.
+\newblock \href {https://doi.org/10.1016/j.applthermaleng.2026.131727}
+  {\path{doi:10.1016/j.applthermaleng.2026.131727}}.
+
+\bibitem{oem_bench_2024}
+{OpenEnergyMonitor community},
+  \href{https://community.openenergymonitor.org/t/heat-meter-accuracy-testing/27306}{{Heat
+  meter accuracy testing (forum thread and bench spreadsheet)}}, accessed 30
+  November 2026. Archived copy of 1 September 2025:
+  \url{https://web.archive.org/web/20250901195335/https://community.openenergymonitor.org/t/heat-meter-accuracy-testing/27306}
+  (2024).
+\newline\urlprefix\url{https://community.openenergymonitor.org/t/heat-meter-accuracy-testing/27306}
+
+\bibitem{bre_2016}
+{BRE for Department of Energy and Climate Change},
+  \href{https://assets.publishing.service.gov.uk/media/5a8050cd40f0b62302692c81/Heat_Meter_Accuracy_Testing_Final_Report_16_Jun_incAnxG_for_publication.pdf}{{Heat
+  meter accuracy testing: Final report (incl. Annex G)}}, Tech. rep. (2016).
+\newline\urlprefix\url{https://assets.publishing.service.gov.uk/media/5a8050cd40f0b62302692c81/Heat_Meter_Accuracy_Testing_Final_Report_16_Jun_incAnxG_for_publication.pdf}
+
+\bibitem{goldstein1996}
+H.~Goldstein, D.~J. Spiegelhalter, {League Tables and Their Limitations:
+  Statistical Issues in Comparisons of Institutional Performance}, Journal of
+  the Royal Statistical Society. Series A (Statistics in Society) 159 (1996)
+  385.
+\newblock \href {https://doi.org/10.2307/2983325} {\path{doi:10.2307/2983325}}.
+
+\bibitem{marshall1998}
+E.~C. Marshall, C.~Sanderson, D.~J. Spiegelhalter, M.~McKee, {Reliability of
+  league tables of in vitro fertilisation clinics: retrospective analysis of
+  live birth rates}, BMJ 316 (1998) 1701--1705.
+\newblock \href {https://doi.org/10.1136/bmj.316.7146.1701}
+  {\path{doi:10.1136/bmj.316.7146.1701}}.
+
+\bibitem{mid_2014}
+{European Parliament and Council},
+  \href{https://eur-lex.europa.eu/eli/dir/2014/32/oj}{{Directive 2014/32/EU on
+  the harmonisation of the laws of the Member States relating to the making
+  available on the market of measuring instruments (recast)}} (2014).
+\newline\urlprefix\url{https://eur-lex.europa.eu/eli/dir/2014/32/oj}
+
+\bibitem{jcgm106_2012}
+{JCGM}, {Evaluation of measurement data -- The role of measurement uncertainty
+  in conformity assessment}, Tech. rep., Joint Committee for Guides in
+  Metrology (2012).
+\newblock \href {https://doi.org/10.59161/JCGM106-2012}
+  {\path{doi:10.59161/JCGM106-2012}}.
+
+\bibitem{iea_hpt_a52_2021}
+{IEA Heat Pumping Technologies},
+  \href{https://heatpumpingtechnologies.org/content/uploads/sites/60/2021/11/uncertaintycalculationguidelines2021.pdf}{{Guidelines
+  for uncertainty calculation in field measurements of heat pump systems (IEA
+  HPT Annex 52)}}, Tech. rep. (2021).
+\newline\urlprefix\url{https://heatpumpingtechnologies.org/content/uploads/sites/60/2021/11/uncertaintycalculationguidelines2021.pdf}
+
+\bibitem{aecom_2016}
+{AECOM for Department of Energy and Climate Change},
+  \href{https://assets.publishing.service.gov.uk/media/5a7efbcee5274a2e87db31e9/An_Investigation_into_Heat_Meter_Measurement_Errors_Final_Report_AECOM.pdf}{{An
+  investigation into heat meter measurement errors: Final report}}, Tech. rep.
+  (2016).
+\newline\urlprefix\url{https://assets.publishing.service.gov.uk/media/5a7efbcee5274a2e87db31e9/An_Investigation_into_Heat_Meter_Measurement_Errors_Final_Report_AECOM.pdf}
+
+\bibitem{ficco2019}
+G.~Ficco, A.~Frattolillo, A.~Malengo, G.~Puglisi, F.~Saba, F.~Zuena, {Field
+  verification of thermal energy meters through ultrasonic clamp-on master
+  meters}, Measurement 151 (2019) 107152.
+\newblock \href {https://doi.org/10.1016/j.measurement.2019.107152}
+  {\path{doi:10.1016/j.measurement.2019.107152}}.
+
+\bibitem{goszczyski2009}
+T.~Goszczyński, {Temperature Difference Error Determination for Heat Meter
+  Validation}, Heat Transfer Engineering 31~(1) (2009) 83--89.
+\newblock \href {https://doi.org/10.1080/01457630903263549}
+  {\path{doi:10.1080/01457630903263549}}.
+
+\bibitem{lundstrm2020}
+L.~Lundström, E.~Dahlquist, {Uncertainty in Hourly Readings from District Heat
+  Billing Meters}, Linköping electronic conference proceedings 170 (2020)
+  212--216.
+\newblock \href {https://doi.org/10.3384/ecp20170212}
+  {\path{doi:10.3384/ecp20170212}}.
+
+\bibitem{schaffer2023}
+M.~Schaffer, D.~Leiria, J.~E. Vera‐Valdés, A.~Marszal-Pomianowska,
+  {Increasing the accuracy of low-resolution commercial smart heat meter data
+  and analysing its error}, Computing in construction 4 (2023).
+\newblock \href {https://doi.org/10.35490/ec3.2023.208}
+  {\path{doi:10.35490/ec3.2023.208}}.
+
+\bibitem{sepemo2011}
+A.~Zottl, R.~Nordman, M.~Miara, H.~Huber,
+  \href{https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/}{{System
+  boundaries for SPF-calculation (SEPEMO-Build)}}, Conference paper, IEA Heat
+  Pump Centre (HPP-CONF10) (2011).
+\newline\urlprefix\url{https://heatpumpingtechnologies.org/publications/system-boundaries-for-spf-calculation/}
+
+\bibitem{rhpp_bias_2016}
+{Department of Energy and Climate Change},
+  \href{https://assets.publishing.service.gov.uk/media/5a8204a3e5274a2e8ab57110/DECC_RHPP_160404_Note_on_bias_errors_v9.pdf}{{RHPP
+  heat pump monitoring: Note on bias errors (v9)}}, Tech. rep. (2016).
+\newline\urlprefix\url{https://assets.publishing.service.gov.uk/media/5a8204a3e5274a2e8ab57110/DECC_RHPP_160404_Note_on_bias_errors_v9.pdf}
+
+\bibitem{rhpp_detailed_2016}
+{Department of Energy and Climate Change},
+  \href{https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/606778/DECC_RHPP_160112_Detailed_analysis_report_v5.3.pdf}{{Detailed
+  analysis of data from heat pumps installed via the Renewable Heat Premium
+  Payment Scheme (RHPP), v5.3}}, Tech. rep. (2016).
+\newline\urlprefix\url{https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/606778/DECC_RHPP_160112_Detailed_analysis_report_v5.3.pdf}
+
+\bibitem{carroll2020}
+P.~Carroll, M.~Chesser, P.~F. Lyons, {Air Source Heat Pumps field studies: A
+  systematic literature review}, Renewable and Sustainable Energy Reviews 134
+  (2020) 110275.
+\newblock \href {https://doi.org/10.1016/j.rser.2020.110275}
+  {\path{doi:10.1016/j.rser.2020.110275}}.
+
+\bibitem{gleeson2013}
+C.~P. Gleeson, R.~Lowe, {Meta-analysis of European heat pump field trial
+  efficiencies}, Energy and Buildings 66 (2013) 637--647.
+\newblock \href {https://doi.org/10.1016/j.enbuild.2013.07.064}
+  {\path{doi:10.1016/j.enbuild.2013.07.064}}.
+
+\bibitem{ate_inverter2026}
+F.~Benà, M.~H. Khajedehi, J.~Vivian, A.~Zarrella, {A method to evaluate the
+  energy performance of inverter-driven heat pumps in real operating
+  conditions}, Applied Thermal Engineering 292 (2026) 130133.
+\newblock \href {https://doi.org/10.1016/j.applthermaleng.2026.130133}
+  {\path{doi:10.1016/j.applthermaleng.2026.130133}}.
+
+\bibitem{ate_co2field2026}
+F.~Di~Salvatore, A.~Mauro, A.~Passarelli, F.~Pelella, R.~Trinchieri, D.~Urbano,
+  L.~Viscito, {CO2 dual-source (air/solar) heat pump on-field testing: results
+  and performance maps development for optimal mode selection}, Applied Thermal
+  Engineering 304 (2026) 132684.
+\newblock \href {https://doi.org/10.1016/j.applthermaleng.2026.132684}
+  {\path{doi:10.1016/j.applthermaleng.2026.132684}}.
+
+\bibitem{chesser2021}
+M.~Chesser, P.~F. Lyons, P.~O’Reilly, P.~Carroll, {Air source heat pump
+  in-situ performance}, Energy and Buildings 251 (2021) 111365.
+\newblock \href {https://doi.org/10.1016/j.enbuild.2021.111365}
+  {\path{doi:10.1016/j.enbuild.2021.111365}}.
+
+\bibitem{laird1989}
+N.~M. Laird, T.~A. Louis, {Empirical Bayes ranking methods}, Journal of
+  Educational Statistics 14~(1) (1989) 29--46.
+\newblock \href {https://doi.org/10.3102/10769986014001029}
+  {\path{doi:10.3102/10769986014001029}}.
+
+\bibitem{xie2009}
+M.~Xie, K.~Singh, C.-H. Zhang, {Confidence intervals for population ranks in
+  the presence of ties and near ties}, Journal of the American Statistical
+  Association 104~(486) (2009) 775--788.
+\newblock \href {https://doi.org/10.1198/jasa.2009.0142}
+  {\path{doi:10.1198/jasa.2009.0142}}.
+
+\bibitem{hall2009}
+P.~Hall, H.~Miller, {Using the bootstrap to quantify the authority of an
+  empirical ranking}, The Annals of Statistics 37 (2009) 3929--3959.
+\newblock \href {https://doi.org/10.1214/09-AOS699}
+  {\path{doi:10.1214/09-AOS699}}.
+
+\bibitem{klein2020}
+M.~Klein, T.~Wright, J.~Wieczorek, {A joint confidence region for an overall
+  ranking of populations}, Journal of the Royal Statistical Society Series C:
+  Applied Statistics 69~(3) (2020) 589--606.
+\newblock \href {https://doi.org/10.1111/rssc.12402}
+  {\path{doi:10.1111/rssc.12402}}.
+
+\bibitem{mogstad2024}
+M.~Mogstad, J.~P. Romano, A.~M. Shaikh, D.~Wilhelm, {Inference for Ranks with
+  Applications to Mobility across Neighbourhoods and Academic Achievement
+  across Countries}, Review of Economic Studies 91 (2024) 476--518.
+\newblock \href {https://doi.org/10.1093/restud/rdad006}
+  {\path{doi:10.1093/restud/rdad006}}.
+
+\bibitem{oem_emonhp}
+{OpenEnergyMonitor},
+  \href{https://files.openenergymonitor.org/emonhp-pi2.pdf}{{emonHP heat pump
+  monitoring bundle: installation guide (emonPi2), version 4.9}}, accessed 30
+  November 2026 (2026).
+\newline\urlprefix\url{https://files.openenergymonitor.org/emonhp-pi2.pdf}
+
+\bibitem{axioma_e4_manual}
+{Axioma Metering},
+  \href{https://files.openenergymonitor.org/e4-manual.pdf}{{Qalcosonic E4
+  ultrasonic heat and cooling meter: technical description and manual
+  (PEE4V02)}} (2023).
+\newline\urlprefix\url{https://files.openenergymonitor.org/e4-manual.pdf}
+
+\bibitem{jcgm101_2008}
+{JCGM},
+  \href{https://www.bipm.org/documents/20126/2071204/JCGM_101_2008_E.pdf}{{Evaluation
+  of measurement data -- Supplement 1 to the GUM: Propagation of distributions
+  using a Monte Carlo method (JCGM 101:2008)}}, Tech. rep. (2008).
+\newline\urlprefix\url{https://www.bipm.org/documents/20126/2071204/JCGM_101_2008_E.pdf}
+
+\end{thebibliography}

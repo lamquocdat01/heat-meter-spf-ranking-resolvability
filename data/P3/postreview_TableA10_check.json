@@ -1,0 +1,36 @@
+{
+ "label": "post-review, exploratory",
+ "rows_full_precision": [
+  {
+   "variant": "elec_IEC1_lt5",
+   "layer": "A",
+   "H3_est": 0.24630541871921183,
+   "H3_est_ranks": 50.0,
+   "H4_est": 0.3178559235233868,
+   "H3_pass": true,
+   "H4_pass": true,
+   "H3_ci_lo": 0.22167487684729065,
+   "H3_ci_hi": 0.27586206896551724,
+   "H4_ci_lo": 0.28452713107748717,
+   "H4_ci_hi": 0.35461373429746107,
+   "median_hw95": 0.18391552851286064,
+   "min_resolvable_dSPF_median": 0.26897365023182074
+  },
+  {
+   "variant": "Axioma2K_ref_only",
+   "layer": "A",
+   "H3_est": 0.24630541871921183,
+   "H3_est_ranks": 50.0,
+   "H4_est": 0.317758376822904,
+   "H3_pass": true,
+   "H4_pass": true,
+   "H3_ci_lo": 0.22179802955665012,
+   "H3_ci_hi": 0.28078817733990147,
+   "H4_ci_lo": 0.2850680273018209,
+   "H4_ci_hi": 0.35482342058223393,
+   "median_hw95": 0.18168564170577595,
+   "min_resolvable_dSPF_median": 0.2683416652284071
+  }
+ ],
+ "explanation": "H3 là trung vị độ rộng khoảng hạng (số nguyên bậc) / N, nên chỉ nhận các giá trị k/203; hai biến thể cùng cho 50 bậc. H3 cận dưới, H4 và H4 cận dưới khác nhau ở chữ số thứ 4 (0,22167 / 0,22180; 0,31786 / 0,31776; 0,28453 / 0,28507), trùng nhau khi làm tròn 1 chữ số thập phân. Biến thể Axioma 2 K chạy với điện chính MID2_lt5 (XA mặc định). Không phải lỗi."
+}

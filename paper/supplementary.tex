@@ -1,0 +1,314 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\input{numbers.tex}
+\graphicspath{{./}}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\title{Supplementary material for\\ ``How well do heat meters resolve heat pump performance rankings? Error propagation through one year of data from \nMain{} monitored systems''}
+\author{Dat Lam Quoc}
+\date{}
+
+\begin{document}
+\maketitle
+\noindent Symbols follow the nomenclature of the main paper. F denotes heat-meter errors fixed for the year; D denotes errors of which half is fixed and half varies from day to day. ``Exploratory'' marks analyses that were not pre-specified.
+
+\section{Data and timeline}
+\label{s:data}
+\begin{table}[h]
+\centering
+\caption{Data and filtering steps (analysis year, \wAna{}).}
+\label{tab:s-data}
+\small
+\begin{tabular}{lr}
+\toprule
+Step & Systems \\
+\midrule
+Public, H4 boundary, MID meters, $\geq$330 days in the window & \nIds{} \\
+Interface error (excluded) & \nApiErr{} \\
+More than 10\,\% missing steps (excluded) & 0 \\
+Analysed & \nMain{} \\
+\quad heat meter Axioma / Sontex / Kamstrup / other & \nBrandAxioma{} / \nBrandSontex{} / \nBrandKamstrup{} / \nBrandOther{} \\
+\quad electricity meter SDM120 / other & \nSdm{} / \nNotSdm{} \\
+\quad also in the other year (\wExp{}) & \nOverlap{} \\
+\quad not in the other year & \nNew{} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Timeline (dates only). All analyses were automated scripts; the pre-specification documents, their SHA-256 hashes and the download log are deposited with the code.}
+\label{tab:s-time}
+\small
+\begin{tabular}{lp{0.7\linewidth}}
+\toprule
+Date & Step \\
+\midrule
+30 November 2026 & Time series of the other year (\wExp{}, \exN{} systems) downloaded and examined. All downloads were made on \dateExpl{}, the last day of that window, so that day is incomplete in the other year's data. \\
+1 December 2026 & Pre-specification of thresholds, models and sensitivity variants for the analysis year hashed (prefix \preHash{}); then analysis-year time series downloaded. Before the hash, only the system list and the platform's monthly statistics (including SPF) had been retrieved, for the eligibility filter. \\
+1 December 2026 & Year-on-year drift sensitivity specified and hashed, after the main year-on-year result was known. \\
+1 December 2026 & Further exploratory analyses (coverage by bench source, shared errors, generic error-to-rank relation and its check, $\Delta T$ terciles) listed and hashed before being run. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+After the hash the code was test-run on \nTestRun{} analysis-year systems to catch errors; no method changed.
+The analysis-year data had been public throughout, and the hash was kept locally rather than lodged with a registry.
+
+\section{Bench data and bench-informed model}
+\label{s:bench}
+\begin{table}[h]
+\centering
+\caption{Bench data. The table lists \benchPointsAll{} points from \benchMetersAll{} meters; the single Kamstrup point was not fitted, leaving \benchPoints{} points from \benchMeters{} meters. Reference uncertainty: BRE, digitised from figures, $\pm$0.2\,\%; OpenEnergyMonitor, electrical input to a resistive load minus losses, $U(\pm 1\,\%)$ + $N(0, 0.3\,\%)$. The digitised table is deposited with the code.}
+\label{tab:s-bench}
+\small
+\resizebox{\linewidth}{!}{\input{tab_bench_s.tex}}
+\end{table}
+
+Bench coverage was defined in two ways.
+The pre-specified definition counted a step as covered when $\Delta T$ lay between 1.4 and 10\,K and flow between 0.18 and 7.2\,m$^3$/h (or was unknown), excluding the first step after a compressor start; it treats the two sources as one box and gave \notCov{}\,\% of heat outside coverage.
+The stricter definition used in the main paper places each step in the flow--$\Delta T$ box of each source separately and counts heat inside either box (\eTwoUnion{}\,\%).
+
+\begin{table}[h]
+\centering
+\caption{Bench-informed model parameters: estimate and 95\,\% bootstrap interval over meters. $^{b}$Degenerate or edge intervals: the bootstrap resamples three Axioma and two Sontex meters, so several intervals collapse onto or exclude the point estimate and should not be read as ordinary confidence intervals.}
+\label{tab:s-layerB}
+\small
+\resizebox{\linewidth}{!}{\input{tab_layerB_s.tex}}
+\end{table}
+
+\section{Pre-specified checks and stability between years}
+\label{s:checks}
+Four quantities were checked against thresholds fixed before the analysis-year time series were downloaded (Table~\ref{tab:s-hyp}).
+Each threshold was set below the value seen in the other year, which shares \nOverlap{} of the \nMain{} systems.
+A check was met when the lower bound of its 95\,\% bootstrap interval over systems reached the threshold.
+Meeting a check therefore shows stability between two years, not independent confirmation.
+The rank-interval threshold of \thrHthree{}\,\% of the fleet is the proportional form of a planning threshold of 30 of \exN{} places.
+
+\begin{table}[h]
+\centering
+\caption{Pre-specified checks. ``Other year'': value seen in \wExp{}, from which the threshold was set. CI: bootstrap over systems; model range: across the four error models.}
+\label{tab:s-hyp}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrrl}
+\toprule
+Check & Threshold & Other year & Estimate (CI) & Model range & Result \\
+\midrule
+H1: $\Delta T_w$ $-$ platform time mean (K) & $\geq$\thrHone{} & \exHone{} & \HoneEst{} (\HoneLo{}--\HoneHi{}) & -- & met \\
+H2: heat at $\Delta T<\cThreeK{}$\,K (\%) & $\geq$\thrHtwo{} & \exLtThree{} & \HtwoEst{} (\HtwoLo{}--\HtwoHi{}) & -- & met \\
+H3: rank interval (\% of fleet) & $\geq$\thrHthree{} & \exRankBmidFrac{} & \HthreeBpool{} (\HthreeBpoolLo{}--\HthreeBpoolHi{}) & \HthreeBbre{}--\HthreeA{} & met in all models \\
+H4: unresolvable pairs (\%) & $\geq$\thrHfour{} & \exUnresBmid{} & \HfourBpool{} (\HfourBpoolLo{}--\HfourBpoolHi{}) & \HfourBbre{}--\HfourA{} & not met under BRE-only \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+H1 is the median of per-system differences, not the difference of the medians (\dTwMed{} and \dTtmMed{}\,K).
+H1 and H2 are 5-minute values without correction for averaging; corrected values are \HoneCorr{}\,K and \HtwoCorr{}\,\% (Section~\ref{s:res}).
+The interval \HthreeBpoolLo{}--\HthreeBpoolHi{} for H3 resamples systems of a self-selected fleet and describes sensitivity to fleet composition only; the range across error models is much wider.
+
+\begin{table}[h]
+\centering
+\caption{Other year versus analysis year. Half-widths state the electricity assumption; the ratio is the Monte Carlo legal-limit half-width ($\pm$\cElecIec{}\,\% electricity) divided by the single-operating-point value.}
+\label{tab:s-excf}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{lrr}
+\toprule
+Quantity & Other year & Analysis year \\
+\midrule
+Systems & \exN{} & \nMain{} \\
+Energy-weighted / platform time-mean $\Delta T$, medians (K) & \exdTw{} / \exdTtm{} & \dTwMed{} / \dTtmMed{} \\
+Heat at $\Delta T<\cThreeK{}$\,K (\%) & \exLtThree{} & \HtwoEst{} \\
+Heat outside bench coverage, pre-specified definition (\%) & \exNotCov{} & \notCov{} \\
+Legal-limit half-width, $\pm$\cElecIec{}\,\% electricity & \exHwA{} & \hwAone{} \\
+Bench pooled half-width, $\pm$\cElecIec{}\,\% / $\pm$\litMidB{}\,\% electricity & \exHwB{} / \exHwBmid{} & \hwBpoolOne{} / \hwBpool{} \\
+Expected bias, Axioma systems (SPF) & \exBiasAx{} & \biasAxioma{} \\
+Electricity share of variance, bench pooled, $\pm$\litMidB{}\,\% (\%) & \exElecB{} & \elecShareBMid{} \\
+Rank interval, bench pooled, $\pm$\litMidB{}\,\% (places; \% of fleet) & \exRankBmid{}; \exRankBmidFrac{} & \HthreeRankBpool{}; \HthreeBpool{} (models: \HthreeBbre{}--\HthreeA{}) \\
+Unresolvable pairs, bench pooled, $\pm$\litMidB{}\,\% (\%) & \exUnresBmid{} & \HfourBpool{} \\
+Resolvable difference, same / different brand (by SPF tercile) & \exdSameLo{}--\exdSameHi{} / \exdDiffLo{}--\exdDiffHi{} & \dSameLo{}--\dSameHi{} / \dDiffLo{}--\dDiffHi{} \\
+Probability of staying in the top decile (bench pooled) & \exTopStay{} & \topStayBpool{} \\
+Monte Carlo / single-point half-width & \exDomRatio{} & \domRatio{} \\
+Meter brand effect, Axioma vs Sontex, specification S1 (\%) & \exXPct{} & \xPct{} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+The top decile is \topN{} systems in the analysis year and 35 in the other year; under the legal-limit scenario the probability of staying in it was \topStayA{}.
+
+\section{Sensitivity analyses}
+\label{s:sens}
+Table~\ref{tab:s-sens} lists the \nSensVar{} pre-specified variants and the two main configurations.
+Each variant targets one assumption and acts only on the layer it modifies.
+The triangular distribution replaces the rectangular one; D lets half of the heat-meter error vary from day to day; the in-service variant doubles all limits.
+Four electricity variants replace the $\pm$\litMidB{}\,\% bound: $\pm$1\,\%, $\pm$2.5\,\%, $\pm$10\,\% below $I_{\min}$, and no registration below $I_{\min}$.
+The compressor-on threshold changes which steps count as covered; the $\Delta T$ floor changes the weight of near-zero $\Delta T$ under legal limits.
+The Axioma $\Delta\Theta_{\min}$ of 2\,K uses $\pm$\litMidB{}\,\% electricity.
+
+$^{a}$The rows for $\pm$1\,\% electricity and Axioma 2\,K print the same rank interval.
+A diagnostic rerun of the random stream reproduced both draw matrices: they differ (median correlation between matching columns near zero), and the electricity configuration of each row is as labelled.
+Both have a median rank interval of exactly \diagWidth{} places, and rank intervals are integers, so the share of the fleet is identical; the other columns are shown with two decimals and differ.
+The coincidence arises because a smaller electricity error and a smaller $\Delta\Theta_{\min}$ for Axioma meters both narrow the legal-limit half-width by a similar amount (Table~\ref{tab:s-sens}).
+
+\begin{table}[h]
+\centering
+\caption{Pre-specified sensitivity variants (values in per cent). ``Changes'': whether the outcome of a check differs from the main configuration of the same scenario. Bold: outcome changes.}
+\label{tab:s-sens}
+\small
+\resizebox{\linewidth}{!}{\input{tab_sensitivity_s.tex}}
+\end{table}
+
+\section{Meter brand and fleet SPF}
+\label{s:x}
+An observational regression of log SPF on heat-meter brand tested whether the bench-predicted brand bias is visible in the field.
+Specification S1 includes the platform's weighted flow temperature and weighted flow-minus-outside temperature; S2 adds hot-water share, rated output, heat pump type and latitude; S3 adds manufacturer fixed effects.
+Only Axioma, Sontex and Kamstrup systems were included; systems lacking a covariate were dropped.
+The intervals are several times wider than the bench-predicted difference of about 2\,\%, so the regression lacks the power to detect it, and the bench-informed scenario is not validated in the field.
+
+\begin{table}[h]
+\centering
+\caption{Heat-meter brand effect on SPF relative to Sontex (OLS, HC3 standard errors).}
+\label{tab:s-x}
+\small
+\input{tab_x_s.tex}
+\end{table}
+
+\section{Comparing a system with itself over time}
+\label{s:drift}
+For the \mtwoN{} systems present in both years, the change $\Delta\mathrm{SPF}_s$ between years was examined.
+With the same meter in both years, its measurement error is
+\begin{equation}
+\Delta e_s = \mathrm{SPF}_{s,y_0}\!\left(\frac{1+e_{E,s,y_0}}{1+e_{Q,s,y_0}}-1\right) - \mathrm{SPF}_{s,y_1}\!\left(\frac{1+e_{E,s,y_1}}{1+e_{Q,s,y_1}}-1\right),
+\end{equation}
+where the standardised errors are shared between years and only the operating weights differ.
+Drift was added to one year only, independently per system.
+A temperature-pair drift $\delta_s \sim U(-b, b)$ with bound $b$ adds $\delta_s W^{\mathrm{bin}}_s$ to $e_Q$, where $W^{\mathrm{bin}}_s$ is the heat-weighted mean of $1/\max(\Delta T, 0.5\,\mathrm{K})$ over 0.5\,K bins.
+Flow drift, electricity drift and replacement of 5, 10 or 20\,\% of meters were also tested, with a combined scenario; the bounds are assumptions.
+
+With no drift, the median error on a year-on-year change was \mtwoWithinB{} under the pooled bench scenario, against \mtwoBetweenB{} between two systems.
+The rank correlation between years was \mtwoRhoObs{}, whereas measurement error alone would give \mtwoRhoExpThree{}.
+A temperature-pair drift bound of \beObsB{}\,K made the within-system error equal to the median observed change, and \beBetB{}\,K made it equal to the between-system error.
+The combined scenario raised the within/between ratio to \driftDfiveRatio{}, above the placement threshold of \thrPlace{} set in advance, so this comparison is reported in the Supplementary material rather than as a main result.
+An exploratory check of $\Delta T$ at idle circulation found a median change of \dsixMed{}\,K between years, with \dsixGtTen{}\,\% of systems changing by more than 0.1\,K.
+
+In the replacement rows the ratio is larger under F than under D, the reverse of all other rows.
+Replacement redraws the fixed part of the error; under F the whole error is fixed, so a replaced meter contributes its full error to the change, whereas under D half of the error is day-to-day noise that averages over the year.
+At 5\,\% replacement the event lies at the edge of the central 95\,\% interval and barely widens it.
+
+\begin{table}[h]
+\centering
+\caption{Drift sensitivity: ratio of the median within-system error to the median between-system error, and, for the pooled bench scenario, the share of systems whose change is resolvable and the expected rank correlation under measurement error alone. Bounds in K for the temperature pair.}
+\label{tab:s-drift}
+\small
+\resizebox{\linewidth}{!}{\input{tab_drift_s.tex}}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.75\linewidth]{fig6_within_between.pdf}
+\caption{Pooled bench scenario, no drift: measurement error on each system's year-on-year SPF change, the observed change, and the median error of a comparison between two systems in the same year.}
+\label{fig:s-within}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\linewidth]{figS_drift.pdf}
+\caption{Median within-system error on the year-on-year SPF change against the temperature-pair drift bound, with the between-system error of each scenario (dotted) and the median observed change (dashed).}
+\label{fig:s-drift}
+\end{figure}
+
+\section{Further results on ranks and per-system errors}
+\label{s:ranks}
+\textit{Monte Carlo convergence.} The median rank interval under the pooled bench scenario was \eSevenOne{} places with \cDrawsLo{} draws and \eSevenEight{} with \cDrawsHi{}.
+
+\textit{Leave one bench meter out.} Refitting without one meter at a time gave pooled half-widths of $\pm$\eTenHwLo{} to $\pm$\eTenHwHi{} at the point estimates, with $\beta$ between \eTenBetaLo{} and \eTenBetaHi{}.
+
+\textit{Shared errors.} Sharing half of the electricity error between systems narrowed the pooled bench rank interval from \HthreeBpool{} to \eEightBFrac{}\,\%; sharing half of the heat-meter error within a brand narrowed the legal-limit interval from \HthreeA{} to \eEightAFrac{}\,\%.
+
+\textit{Subsets.} Restricted to the \phN{} systems with bench-tested brands, the pooled bench interval was \phFrac{}\,\%; among the \nNew{} systems not in the other year, ranked among themselves, it was \eThreeWithinB{}\,\%.
+
+\textit{Spread measure.} With the interquartile range divided by 1.349 as the spread ($s=$\,\sOne{}) the fitted constant was \cOne{}, giving the same predictions on this fleet; the 10\,\% threshold is then $u_{ns}/s\approx$\,\xTenOne{}. The inverse density was preferred because it describes the neighbourhood of the median, where most systems lie.
+
+\textit{Legal-limit half-width by $\Delta T_w$.} The median was $\pm$\hwAdtLt{} for systems below 3\,K (\nAdtLt{} systems), $\pm$\hwAdtMid{} for 3--4\,K, $\pm$\hwAdtHi{} for 4--5\,K and $\pm$\hwAdtTop{} above 5\,K (\nAdtTop{} systems), with $\pm$\litMidB{}\,\% electricity.
+The worked example (system \wkId{}) has $\pm$\wkHwA{} under the same assumptions; the fleet median is $\pm$\hwAmid{}, and $\pm$\hwAone{} with $\pm$\cElecIec{}\,\% electricity.
+
+\textit{Resolvable differences.} Table~\ref{tab:s-dmin} gives medians by pair type. The definition $d_{95} = h_{95} + |\text{expected bias}|$ adds the brand bias implied by the bench model linearly; it describes comparisons of published values, and $h_{95}$ applies if a platform corrected that bias.
+
+\begin{table}[h]
+\centering
+\caption{Smallest resolvable SPF difference, medians over pairs or groups. Groups: difference of group means over 500 random pairs of disjoint groups (exploratory).}
+\label{tab:s-dmin}
+\small
+\resizebox{\linewidth}{!}{\begin{tabular}{lrrrr}
+\toprule
+Comparison & Bench pooled & Bench OEM-only & Bench BRE-only & Legal limits \\
+\midrule
+Pair, same brand, $d_{95}$ & \eFiveBSameBias{} & \eFiveOemSameBias{} & \eFiveBreSameBias{} & \eFiveASameBias{} \\
+Pair, different brand, $d_{95}$ & \eFiveBDiffBias{} & \eFiveOemDiffBias{} & \eFiveBreDiffBias{} & \eFiveADiffBias{} \\
+Pair, Axioma--Sontex, $d_{95}$ & \eFiveBAxSoBias{} & \eFiveOemAxSoBias{} & \eFiveBreAxSoBias{} & \eFiveAAxSoBias{} \\
+Pair, same brand, $h_{95}$ & \eFiveBSame{} & \eFiveOemSame{} & \eFiveBreSame{} & \eFiveASame{} \\
+Pair, different brand, $h_{95}$ & \eFiveBDiff{} & \eFiveOemDiff{} & \eFiveBreDiff{} & \eFiveADiff{} \\
+Pair involving an untested brand, $h_{95}$ & \eFiveBUntested{} & \eFiveOemUntested{} & \eFiveBreUntested{} & \eFiveAUntested{} \\
+\midrule
+Groups of \cGfive{} / \cGtwenty{}, same brand, $d_{95}$ & \eFourBSameFive{} / \eFourBSameTwenty{} & -- & -- & \eFourASameFive{} / \eFourASameTwenty{} \\
+Groups of \cGfive{} / \cGtwenty{} / \cGfifty{}, Axioma vs Sontex, $d_{95}$ & \eFourBDiffFive{} / \eFourBDiffTwenty{} / \eFourBDiffFifty{} & -- & -- & \eFourADiffFive{} / \eFourADiffTwenty{} / \eFourADiffFifty{} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\linewidth]{fig5_min_resolvable.pdf}
+\caption{Smallest resolvable SPF difference of a pair by SPF tercile and pair type, per scenario.}
+\label{fig:s-dmin}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.9\linewidth]{fig3_halfwidth.pdf}
+\caption{Per-system 95\,\% half-width of SPF by heat-meter brand under the legal-limit and bench-informed scenarios.}
+\label{fig:s-hw}
+\end{figure}
+
+\textit{Generic error-to-rank curve.} Table~\ref{tab:s-e12} and Fig.~\ref{fig:s-e12} give the curve for independent normal errors and two variants: rectangular errors, and a term of $\pm$\cBrandHw{} shared by all systems of a heat-meter brand. By interpolation, a rank interval of \cTenPctFleet{}\,\% of the fleet corresponds to $u=$\,\uTen{} for normal errors, \uTenRect{} for rectangular errors and \uTenBrand{} with the shared brand term.
+
+\begin{table}[h]
+\centering
+\caption{Generic error-to-rank curve (exploratory): median rank interval and unresolvable pairs for an independent per-system error with 95\,\% half-width $u$ at the median system.}
+\label{tab:s-e12}
+\small
+\resizebox{\linewidth}{!}{\input{tab_e12.tex}}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.8\linewidth]{figS_e12_curve.pdf}
+\caption{Generic error-to-rank curve for the analysis-year fleet. Dash-dotted lines: 5\,\% and 10\,\% of the fleet.}
+\label{fig:s-e12}
+\end{figure}
+
+\section{Five-minute versus 10-second data}
+\label{s:res}
+To estimate the effect of 5-minute averaging, 30 systems stratified by heat-meter brand and $\Delta T$ were downloaded at 10-second resolution for four weeks spread over the year.
+Of the \nResWeeks{} system-weeks, \resNweeks{} had at least 1\,kWh of heat at both resolutions and were used.
+Table~\ref{tab:s-res} reports medians over system-weeks at each resolution and the median of paired differences; the median of differences is not the difference of medians.
+These are per-system-week medians, whereas the fleet values in the main paper (\dTwMed{}\,K, \HtwoEst{}\,\%) are a median over systems and a share of total fleet heat, so the two are not directly comparable.
+The correction applied to H1 and H2 (Section~\ref{s:checks}) used the median paired difference; the main paper reports uncorrected 5-minute values with the corrected values alongside.
+The MPE at each step was computed from the averaged $\Delta T$, which gives a slightly lower MPE than 10-second data (median difference in the table).
+
+\begin{table}[h]
+\centering
+\caption{Five-minute versus 10-second data on \resNweeks{} system-weeks.}
+\label{tab:s-res}
+\small
+\resizebox{\linewidth}{!}{\input{tab_resolution.tex}}
+\end{table}
+
+\end{document}

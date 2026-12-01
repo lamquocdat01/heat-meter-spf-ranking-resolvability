@@ -1,0 +1,67 @@
+{
+ "p0.05_replacement_freq_mean": 0.050218023255813954,
+ "p0.05_A_T1_frac_draws_changed": 0.04961918604651163,
+ "p0.05_A_T1_median_halfwidth_no_replacement": 0.012588646632122334,
+ "p0.05_A_T1_median_halfwidth_with_replacement": 0.0187840930295093,
+ "p0.1_replacement_freq_mean": 0.10001162790697675,
+ "p0.1_A_T1_frac_draws_changed": 0.09963372093023255,
+ "p0.1_A_T1_median_halfwidth_no_replacement": 0.012588646632122334,
+ "p0.1_A_T1_median_halfwidth_with_replacement": 0.09200645349079284,
+ "table_values": [
+  {
+   "scenario": "D4_replace_5pct",
+   "variant": "A_T1",
+   "median_d95_within": 0.0184,
+   "ratio_within_over_between": 0.0633
+  },
+  {
+   "scenario": "D4_replace_5pct",
+   "variant": "A_T2",
+   "median_d95_within": 0.0163,
+   "ratio_within_over_between": 0.0912
+  },
+  {
+   "scenario": "D4_replace_5pct",
+   "variant": "B_pooled",
+   "median_d95_within": 0.0148,
+   "ratio_within_over_between": 0.0534
+  },
+  {
+   "scenario": "D4_replace_10pct",
+   "variant": "A_T1",
+   "median_d95_within": 0.0951,
+   "ratio_within_over_between": 0.3276
+  },
+  {
+   "scenario": "D4_replace_10pct",
+   "variant": "A_T2",
+   "median_d95_within": 0.0484,
+   "ratio_within_over_between": 0.27
+  },
+  {
+   "scenario": "D4_replace_10pct",
+   "variant": "B_pooled",
+   "median_d95_within": 0.0427,
+   "ratio_within_over_between": 0.1545
+  },
+  {
+   "scenario": "D4_replace_20pct",
+   "variant": "A_T1",
+   "median_d95_within": 0.1608,
+   "ratio_within_over_between": 0.5541
+  },
+  {
+   "scenario": "D4_replace_20pct",
+   "variant": "A_T2",
+   "median_d95_within": 0.0813,
+   "ratio_within_over_between": 0.4538
+  },
+  {
+   "scenario": "D4_replace_20pct",
+   "variant": "B_pooled",
+   "median_d95_within": 0.0775,
+   "ratio_within_over_between": 0.2803
+  }
+ ],
+ "verdict": "Mã đúng: tần suất thay ≈ p; bước nhảy giữa 5 % và 10 % là hiệu ứng phân vị (khoảng 95 % bỏ 2,5 % mỗi đuôi, nên biến cố có xác suất ≈ 5 % nằm sát mép; ở 10 % biến cố vào trong khoảng). T1 lớn hơn T2 vì ở T1 toàn bộ sai số hệ thống được rút lại, ở T2 chỉ nửa hệ thống; mẫu số (d95 giữa-hệ) của T2 cũng nhỏ hơn."
+}

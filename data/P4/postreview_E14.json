@@ -1,0 +1,42 @@
+{
+ "label": "post-review, exploratory",
+ "terciles": [
+  {
+   "tercile": "low",
+   "n": 68,
+   "dT_w_min": 2.03504610052731,
+   "dT_w_max": 3.3165187126704945,
+   "dT_w_median": 3.012331096947096,
+   "layerA_hw_median": 0.22822288280121694,
+   "layerB_hw_median": 0.1586289252652302,
+   "bench_covered_heat_frac": 0.3809548037963917,
+   "bench_covered_median_sys": 0.37360010146059663,
+   "heat_lt3K_frac": 0.6112269828907276
+  },
+  {
+   "tercile": "mid",
+   "n": 67,
+   "dT_w_min": 3.3223169634332845,
+   "dT_w_max": 4.119374722392283,
+   "dT_w_median": 3.6880864300975698,
+   "layerA_hw_median": 0.20127228336031378,
+   "layerB_hw_median": 0.16008723870877395,
+   "bench_covered_heat_frac": 0.6100264731009408,
+   "bench_covered_median_sys": 0.5968650100272829,
+   "heat_lt3K_frac": 0.3720987706097843
+  },
+  {
+   "tercile": "high",
+   "n": 68,
+   "dT_w_min": 4.1281311872552156,
+   "dT_w_max": 8.671767365713574,
+   "dT_w_median": 4.562390679490539,
+   "layerA_hw_median": 0.1698592783126196,
+   "layerB_hw_median": 0.1507552422073818,
+   "bench_covered_heat_frac": 0.7782789568321438,
+   "bench_covered_median_sys": 0.8098338761856088,
+   "heat_lt3K_frac": 0.14594649547808652
+  }
+ ],
+ "note": "descriptive; under layer B the 1/\u0394T slope does not differ from zero"
+}

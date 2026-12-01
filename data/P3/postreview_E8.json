@@ -1,0 +1,17 @@
+{
+ "label": "post-review, exploratory",
+ "B_pooled_elec_50pct_common": {
+  "rank_width_median": 37.0,
+  "rank_width_frac": 0.18226600985221675,
+  "unresolvable": 0.23220992049943912
+ },
+ "A_50pct_common_within_brand": {
+  "rank_width_median": 51.0,
+  "rank_width_frac": 0.2512315270935961,
+  "unresolvable": 0.3167829098180754
+ },
+ "reference_P2": {
+  "B_pooled": 40.02499999999999,
+  "A": 54.0
+ }
+}

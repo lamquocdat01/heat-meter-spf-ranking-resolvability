@@ -1,0 +1,31 @@
+{
+ "requests_p2_log": 534,
+ "requests_fetch_log_after_prereg": 534,
+ "http_codes_after_prereg": {
+  "200": 534
+ },
+ "first_request_after_prereg": "2026-12-01T06:39:10",
+ "last_request": "2026-12-01T07:32:21",
+ "results": {
+  "ok": 527,
+  "partial:success_false": 7
+ },
+ "max_attempts": "attempt1",
+ "min_gap_s": 1.0,
+ "step_received_5m_files": {
+  "median_s": 300.0,
+  "n_files": 414,
+  "n_not_300": 7
+ },
+ "step_received_10s_files": {
+  "median_s": 10.0,
+  "n_files": 120,
+  "n_not_10": 0
+ },
+ "status_counts": {
+  "OK": 203,
+  "API_ERROR": 4
+ },
+ "missing_frac_median_ok": 0.0024828767123287188,
+ "missing_frac_p90_ok": 0.035780060882800585
+}

@@ -1,0 +1,24 @@
+{
+ "label": "post-review, exploratory",
+ "boxes_m3h": {
+  "OEM": [
+   1.43,
+   5.84,
+   0.324,
+   0.5760000000000001
+  ],
+  "BRE": [
+   3.0,
+   10.0,
+   0.18000000000000002,
+   7.2
+  ]
+ },
+ "frac_heat_in_OEM_box": 0.0160683442314451,
+ "frac_heat_in_BRE_box": 0.609264515133086,
+ "frac_heat_in_union": 0.6102684578557318,
+ "frac_heat_flow_unknown": 0.034014670949909204,
+ "frac_lt3K_heat_in_OEM_box": 0.002846450289359395,
+ "frac_heat_lt3K": 0.35269989656896283,
+ "old_definition_covered_fleet": 0.932665166532657
+}

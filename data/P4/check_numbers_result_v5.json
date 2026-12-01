@@ -1,0 +1,71 @@
+{
+ "typed_numbers": {
+  "highlights": [],
+  "abstract": [],
+  "results": []
+ },
+ "typed_contexts": {
+  "highlights": [],
+  "abstract": [],
+  "results": []
+ },
+ "macros_used": 132,
+ "macros_undefined": [],
+ "macros_not_in_trace": [],
+ "sentences_gt35": [],
+ "n_words_body": 3430,
+ "banned_hits": {},
+ "first_occurrences": [
+  1591,
+  4542,
+  4733,
+  4884,
+  10410,
+  17156,
+  22417,
+  24056,
+  26416,
+  30439
+ ],
+ "first_contexts": [
+  " $s$ the spread of SPF in the fleet and $c=$\\,\\cTwo{}. This first-order relation had a median error of \\errMedOther{}\\,\\",
+  " rank uncertainty~\\cite{goldstein1996,marshall1998}, and to first order the rank interval of a system is twice its error",
+  "o a monitored heat pump fleet. It contributes three things. First, a map of where the fleet operates relative to the rat",
+  " the range of published bench tests. Second, a check of the first-order relation on real fleets, with the error split in",
+  "verse kernel density at the median \\\\ $c$ & constant of the first-order rank relation \\\\ $h_{95}$, $d_{95}$ & half-width",
+  "shares \\nOverlap{} of the \\nMain{} systems and was examined first. A check was met when the lower bound of its 95\\,\\% bo",
+  "rgest deviation on the grid was \\eThirteenMaxErr{}\\,\\%. The first-order argument (rank interval $\\approx$ twice the erro",
+  ". The other year is from the same platform and was examined first.} \\label{tab:e13check} \\small \\input{tab_e13check.tex}",
+  "able effect is known~\\cite{goldstein1996,marshall1998}. The first-order relation itself is elementary. What this study a",
+  "ain{} heat pumps, the rank interval of a system follows the first-order relation $c\\,u_{ns}/s$ with $c=$\\,\\cTwo{}, which"
+ ],
+ "H3_without_range": [],
+ "internal_refs": [],
+ "todo_count": 0,
+ "highlights": [
+  [
+   77,
+   "Rank intervals of 203 heat pumps scale with non-shared error over SPF spread."
+  ],
+  [
+   84,
+   "Error scenarios give rank intervals of 11.3–31.5 % of the fleet (48.8 % in service)."
+  ],
+  [
+   72,
+   "Only 61.0 % of heat lies where bench tests exist; almost none below 3 K."
+  ],
+  [
+   66,
+   "35.3 % of heat was metered below the meters' rated 3 K minimum ΔT."
+  ],
+  [
+   70,
+   "A pair of systems needs a median 0.15–0.31 SPF apart to be told apart."
+  ]
+ ],
+ "abstract_words": 248,
+ "n_keywords": 6,
+ "post_review_in_body": 0,
+ "post_review_in_supp": 0
+}

@@ -1,0 +1,44 @@
+{
+ "electricity_configuration": {
+  "elec_IEC1_lt5|A": "IEC1_lt5 (±1 % above Imin, ±5 % below), heat ΔΘmin standard",
+  "Axioma2K_ref_only|A": "MID2_lt5 (main: ±2 % above Imin, ±5 % below), heat ΔΘmin 2 K for Axioma"
+ },
+ "matrices_identical": false,
+ "max_abs_diff": 0.6794272769506651,
+ "corr_columns_median": -0.0009130028527548921,
+ "median_halfwidth": {
+  "IEC1|A": 0.18391552851286064,
+  "Ax2K|A": 0.18168564170577595
+ },
+ "median_rank_width_recomputed": {
+  "IEC1|A": 50.0,
+  "Ax2K|A": 50.0
+ },
+ "mean_rank_width_recomputed": {
+  "IEC1|A": 45.214039408867,
+  "Ax2K|A": 45.92278325123153
+ },
+ "frac_systems_same_width": 0.06403940886699508,
+ "table_rows_unrounded": [
+  {
+   "variant": "elec_IEC1_lt5",
+   "layer": "A",
+   "H3_est": 0.24630541871921183,
+   "H3_ci_lo": 0.22167487684729065,
+   "H4_est": 0.3178559235233868,
+   "H4_ci_lo": 0.28452713107748717,
+   "median_hw95": 0.18391552851286064
+  },
+  {
+   "variant": "Axioma2K_ref_only",
+   "layer": "A",
+   "H3_est": 0.24630541871921183,
+   "H3_ci_lo": 0.22179802955665012,
+   "H4_est": 0.317758376822904,
+   "H4_ci_lo": 0.2850680273018209,
+   "median_hw95": 0.18168564170577595
+  }
+ ],
+ "matches_P2_median_hw": true,
+ "verdict": "Không phải lỗi cấu hình: hai ma trận khác nhau, cấu hình điện đúng như nhãn; trùng ở bảng do H3 là trung vị số bậc nguyên (cùng 50 bậc) và các cột còn lại chỉ khác ở chữ số thứ 4."
+}

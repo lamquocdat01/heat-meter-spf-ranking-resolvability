@@ -1,0 +1,67 @@
+{
+ "typed_numbers": {
+  "highlights": [],
+  "abstract": [],
+  "results": []
+ },
+ "typed_contexts": {
+  "highlights": [],
+  "abstract": [],
+  "results": []
+ },
+ "macros_used": 321,
+ "macros_undefined": [],
+ "macros_not_in_trace": [],
+ "sentences_gt35": [],
+ "n_words_body": 6240,
+ "banned_hits": {},
+ "first_occurrences": [
+  20883,
+  21261,
+  29178,
+  29308,
+  31942,
+  35343,
+  40541,
+  43081,
+  63909
+ ],
+ "first_contexts": [
+  "by the flow reading lay between 0.5 and 2; L/min was tested first. \\nFlowLmin{} systems reported L/min, \\nFlowMh{} repor",
+  "and 7.2\\,m$^3$/h (or was unknown), and the step was not the first after a compressor start. These bounds span the combin",
+  "ups.  Two kinds of uncertainty are reported separately. The first is a 95\\,\\% confidence interval from \\nBoot{} bootstra",
+  "s of systems, with ranks recomputed in each resample on the first 1\\,000 draws. Because the fleet is a self-selected set",
+  "an of $1/\\max(\\Delta T, 0.5\\,\\mathrm{K})$ over 0.5\\,K bins (first-order approximation $\\delta/\\Delta T$). Flow drift of ",
+  " of heat lay outside bench coverage: \\regStart{}\\,\\% in the first \\cStartMin{} minutes after a start, \\regLowdT{}\\,\\% be",
+  "eq$\\,\\uFive{}. A rectangular error distribution changed the first threshold to \\uTenRect{}, and a shared brand term of $",
+  "and unresolvable pairs by error model. Pre-specified models first; post-review rows are exploratory. Rank-interval width",
+  " SHA-256 (prefix \\preHash{}) at \\preTime{} (UTC+7), and the first request for its time series followed at \\firstReq{}. T"
+ ],
+ "H3_without_range": [],
+ "internal_refs": [],
+ "todo_count": 1,
+ "highlights": [
+  [
+   80,
+   "Rank intervals of 203 heat pumps grow almost linearly with per-system SPF error."
+  ],
+  [
+   66,
+   "Ranks within 10 % of the fleet need SPF errors below about ±0.069."
+  ],
+  [
+   76,
+   "Error scenarios give ±0.11–0.24: rank intervals of 11.3–31.5 % of the fleet."
+  ],
+  [
+   72,
+   "Only 61.0 % of heat lies where bench tests exist; almost none below 3 K."
+  ],
+  [
+   64,
+   "A pair of systems needs 0.15–0.33 in SPF apart to be told apart."
+  ]
+ ],
+ "abstract_words": 229,
+ "n_keywords": 6
+}

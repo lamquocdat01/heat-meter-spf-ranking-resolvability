@@ -1,0 +1,29 @@
+{
+ "hits": {
+  "submission\\cover_letter_ATE.md": {
+   "email": 1
+  }
+ },
+ "zip_email_counts": {
+  "main.tex": 1,
+  "supplementary.tex": 0,
+  "numbers.tex": 0,
+  "refs.bib": 0,
+  "main.bbl": 0,
+  "tab_bench_s.tex": 0,
+  "tab_drift_s.tex": 0,
+  "tab_e12.tex": 0,
+  "tab_e13check.tex": 0,
+  "tab_e14.tex": 0,
+  "tab_layerB_s.tex": 0,
+  "tab_resolution.tex": 0,
+  "tab_scen.tex": 0,
+  "tab_sensitivity_s.tex": 0,
+  "tab_x_s.tex": 0
+ },
+ "violations_outside_allowed": {},
+ "files_submission": 14,
+ "files_repo": 146,
+ "cover_letter_words": 350,
+ "highlights_max_chars": 84
+}

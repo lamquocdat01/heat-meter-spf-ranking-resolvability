@@ -1,0 +1,5 @@
+{
+ "n_S1": 132,
+ "rule": "chỉ chạy nếu n ≥ 100 ở S1",
+ "ran": true
+}
