@@ -250,9 +250,11 @@ They rest on bench data that cover \eTwoUnion{}\,\% of the fleet's heat and almo
 Treating the bench residual as fixed raised the pooled value to $\pm$\eOneHwFull{}.
 The legal-limit scenario gave $\pm$\hwAmid{} with $\pm$\litMidB{}\,\% electricity and $\pm$\hwAone{} with $\pm$\cElecIec{}\,\%; with $\pm$\litMidB{}\,\% it fell from $\pm$\tAhwLow{} to $\pm$\tAhwHigh{} from the lowest to the highest $\Delta T_w$ tercile, and doubled in-service limits gave $\pm$\inServHw{}.
 Electricity accounted for \elecShareBMid{}\,\% of the variance of log SPF in the pooled bench scenario with $\pm$\litMidB{}\,\%, and \elecShareBIec{}\,\% with $\pm$\cElecIec{}\,\%.
+Two assumed inputs mattered little (exploratory). Changing the permanent flow rate $q_p$ of every meter from \cQpLo{} to \cQpHi{} cubic metres per hour moved the heat-weighted flow limit from \qpAfLo{} to \qpAfHi{}\,\%. The legal-limit rank interval stayed at \qpRank{}\,\% of the fleet, and the flow term contributed a median \qpFlowShare{}\,\% of the heat-error variance.
+Power factors from \cPfLo{} to \cPfHi{} placed a median \pfLtIminLo{}--\pfLtIminHi{}\,\% of electricity below $I_{\min}$ and left both the legal-limit and bench rank intervals unchanged (Supplementary Table~S7).
 
-The bench model implies a brand bias: Axioma meters read \muAxSo{} percentage points below Sontex meters (95\,\% CI \muAxSoLo{} to \muAxSoHi{}). At the point estimates, Axioma systems would have a true SPF about \axBiasPoint{} higher than reported.
-An observational regression did not have the power to detect this in the field (Supplementary Table~S8).
+The bench model also illustrates a shared error component: an offset between the two brand-labelled groups, which rests on three Axioma and two Sontex bench meters. The Axioma group read \muAxSo{} percentage points below the Sontex group (95\,\% CI \muAxSoLo{} to \muAxSoHi{}), which at the point estimates would shift the SPF of Axioma systems by about \axBiasPoint{}.
+This offset has not been checked in the field, where an observational regression lacked the power to detect it (Supplementary Table~S8), and it is not a finding about either brand.
 Applied to this fleet, the single-operating-point method of Domoney et al.\ gave $\pm$\domUthree{}, above their range of $\pm$\litDomLo{}--\litDomHi{}, and the legal-limit scenario with $\pm$\cElecIec{}\,\% electricity gave $\pm$\hwAone{}. Only the bench-informed scenarios fall within their range.
 Platform SPF and SPF recomputed from the \cFiveMin{}-minute series differed with a standard deviation of \eNineSd{}, related to how negative defrost heat is counted. This data-processing difference is not meter error, but it is of similar size.
 
@@ -297,8 +299,8 @@ Rank intervals were widest in the middle of the ranking, where systems are dense
 Between \HfourBbre{}\,\% (BRE-only) and \eOneUnresFull{}\,\% (bench residual fixed) of the \nPairs{} pairs could not be ordered at verification limits, and \inServUnres{}\,\% at in-service limits.
 Among each system's \cNear{} nearest neighbours in SPF, \eSixBre{}--\eSixA{}\,\% of pairs could not be ordered.
 The median resolvable difference of a pair ranged from \dSameBre{} (BRE-only) to \eFiveOemDiffBias{} (OEM-only, different brands; Table~\ref{tab:scen}), and was \dSameA{} under legal limits.
-A brand difference appears only under scenarios with OpenEnergyMonitor bench data.
-For groups of systems with the same brand, independent errors average. Under the pooled bench scenario the mean of \cGtwenty{} systems resolved about \eFourBSameTwenty{}, while a brand offset of about \eFourBDiffFifty{} remained between brands of \cGfifty{} systems each.
+Same- and different-brand pairs differ only under scenarios with OpenEnergyMonitor bench data, where the brand offset acts as a shared error component.
+For groups of systems with the same brand, independent errors average. Under the pooled bench scenario the mean of \cGtwenty{} systems resolved about \eFourBSameTwenty{}, while the shared brand offset of the bench model, about \eFourBDiffFifty{}, remained between groups of \cGfifty{} systems each.
 
 \begin{figure}[t]
 \centering
@@ -324,10 +326,11 @@ A rectangular $\pm$2\,\% electricity error alone has a 95\,\% half-width of 1.9\
 Under legal limits, systems with a larger operating $\Delta T$ are metered more precisely (Table~\ref{tab:e14}); this follows from the MPE formulas, since the bench data do not resolve a $\Delta T$ dependence.
 For a $\Delta\Theta_{\min}$ of 3\,K, the temperature-pair and calculator limits sum to 5\,\% at $\Delta T=3$\,K and 3.4\,\% at 5\,K, and the flow limit stays near 2\,\% down to a tenth of $q_p$.
 Bench tests at field flows and at $\Delta T$ below 3\,K would narrow the widest part of the uncertainty.
+These results connect metering with hydraulic design. A system that runs at a small $\Delta T$ and a high flow operates its heat meter near the lower end of the rated range. In the lowest tercile of $\Delta T_w$, \tLtThreeLow{}\,\% of the heat was delivered below \cThreeK{}\,K and \tCovLow{}\,\% lay within the bench range, against \tLtThreeHigh{}\,\% and \tCovHigh{}\,\% in the highest tercile (Table~\ref{tab:e14}). The SPF of these systems is known least precisely. A before--after comparison of a hydraulic change that alters $\Delta T$, such as rebalancing, also changes the metering error, so part of an apparent change may come from the meter. This holds under the legal limits; under the bench-informed scenario the $\Delta T$ coefficient does not differ from zero.
 
 \subsection{Reporting rules for monitoring platforms}
 A platform can show each SPF with an interval whose width depends on the metering scenario, from about $\pm$\hwBbre{} to $\pm$\eOneHwFull{} at verification limits, and show rank positions as bands.
-Under the bench data used here, comparisons within a meter brand are tighter than across brands, but this rests on five brand-labelled meters and should be treated as an observation, not a rule.
+Under the bench data used here, comparisons within a meter brand appear tighter than across brands. This illustrates how a shared error component behaves; it rests on three and two brand-labelled bench meters, has not been checked in the field, and is not a rule.
 
 \subsection{Comparing a system with itself over time}
 For the \mtwoN{} systems present in both years, meter errors that stay fixed cancel in a year-on-year comparison, leaving a median error of \mtwoWithinB{} against \mtwoBetweenB{} between two systems.
@@ -360,7 +363,7 @@ Rankings of this fleet are informative only as broad bands; bench data at field 
 \section*{Data availability}
 The monitoring data are public on HeatpumpMonitor.org and are used under CC BY 4.0; the contributors of HeatpumpMonitor.org and the OpenEnergyMonitor community are gratefully acknowledged.
 Bench data were taken from the OpenEnergyMonitor tests~\cite{oem_bench_2024} and the BRE report~\cite{bre_2016}.
-The analysis code, the digitised bench table, the list of system identifiers and derived tables are available at \url{https://github.com/lamquocdat01/heat-meter-spf-ranking-resolvability} (tag v1.0-submission). The repository also holds the pre-specification documents with their SHA-256 hashes and the download log.
+The analysis code, the digitised bench table, the list of system identifiers and derived tables are available at \url{https://github.com/lamquocdat01/heat-meter-spf-ranking-resolvability} (tag v1.1-submission). The repository also holds the pre-specification documents with their SHA-256 hashes and the download log.
 
 \section*{CRediT authorship contribution statement}
 Dat Lam Quoc: Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Writing -- original draft, Writing -- review \& editing, Visualization.

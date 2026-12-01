@@ -1,0 +1,125 @@
+{
+ "label": "exploratory (not pre-specified)",
+ "plan": "P5/PLAN4_N08.md",
+ "checks": {
+  "abar_qp1.5_max_abs_diff": 0.0,
+  "bands_pf0.8_max_abs_diff": 0.0,
+  "qp1.5_vs_main_A": {
+   "hw": 0.0,
+   "rank_frac": 0.0,
+   "unres": 5.551115123125783e-17
+  },
+  "pf0.8_vs_main_A": {
+   "hw": 0.0,
+   "rank_frac": 0.0,
+   "unres": 5.551115123125783e-17
+  },
+  "pf0.8_vs_main_B": {
+   "hw": 0.0,
+   "rank_frac": 0.0,
+   "unres": 5.551115123125783e-17
+  },
+  "reproduces_main": true
+ },
+ "E15_qp": {
+  "0.6": {
+   "hw_median": 0.19821165056626389,
+   "rank_width_places": 54.0,
+   "rank_width_frac": 0.2660098522167488,
+   "unresolvable": 0.33936497097985663,
+   "flow_var_share_median": 0.22765963091380165,
+   "Af_median_pct": 2.0119218564464716
+  },
+  "1.5": {
+   "hw_median": 0.19842781019828104,
+   "rank_width_places": 54.0,
+   "rank_width_frac": 0.2660098522167488,
+   "unresolvable": 0.3401941179339609,
+   "flow_var_share_median": 0.22984511624982842,
+   "Af_median_pct": 2.0295913365654465
+  },
+  "2.5": {
+   "hw_median": 0.1989658290040457,
+   "rank_width_places": 54.0,
+   "rank_width_frac": 0.2660098522167488,
+   "unresolvable": 0.3414134516899966,
+   "flow_var_share_median": 0.23346432150375632,
+   "Af_median_pct": 2.0493089731821312
+  }
+ },
+ "E16_pf": {
+  "0.7": {
+   "energy_ltImin_median": 0.01802245645149295,
+   "energy_Imin_Itr_median": 0.001181779349320045,
+   "energy_ltImin_fleet": 0.020151997675503807,
+   "energy_Imin_Itr_fleet": 0.006383296317321265,
+   "A": {
+    "hw_median": 0.1984050524769272,
+    "rank_width_places": 54.0,
+    "rank_width_frac": 0.2660098522167488,
+    "unresolvable": 0.33999902453299513
+   },
+   "B_pooled": {
+    "hw_median": 0.15732727492022125,
+    "rank_width_places": 40.02499999999999,
+    "rank_width_frac": 0.19716748768472903,
+    "unresolvable": 0.25215822074818317
+   }
+  },
+  "0.8": {
+   "energy_ltImin_median": 0.018935417009404303,
+   "energy_Imin_Itr_median": 0.0010968391069160052,
+   "energy_ltImin_fleet": 0.021779742977918355,
+   "energy_Imin_Itr_fleet": 0.00537670254450462,
+   "A": {
+    "hw_median": 0.19842781019828104,
+    "rank_width_places": 54.0,
+    "rank_width_frac": 0.2660098522167488,
+    "unresolvable": 0.3401941179339609
+   },
+   "B_pooled": {
+    "hw_median": 0.15732834681990626,
+    "rank_width_places": 40.02499999999999,
+    "rank_width_frac": 0.19716748768472903,
+    "unresolvable": 0.2523045407989075
+   }
+  },
+  "0.9": {
+   "energy_ltImin_median": 0.019462955092709854,
+   "energy_Imin_Itr_median": 0.0011587324044729482,
+   "energy_ltImin_fleet": 0.0225412927486303,
+   "energy_Imin_Itr_fleet": 0.0054533634071475,
+   "A": {
+    "hw_median": 0.19842801365493346,
+    "rank_width_places": 54.0,
+    "rank_width_frac": 0.2660098522167488,
+    "unresolvable": 0.3401941179339609
+   },
+   "B_pooled": {
+    "hw_median": 0.1573406394143495,
+    "rank_width_places": 40.02499999999999,
+    "rank_width_frac": 0.19716748768472903,
+    "unresolvable": 0.25225576744866607
+   }
+  },
+  "1.0": {
+   "energy_ltImin_median": 0.021013237202119228,
+   "energy_Imin_Itr_median": 0.001251482614697865,
+   "energy_ltImin_fleet": 0.02363511453764729,
+   "energy_Imin_Itr_fleet": 0.005051253703032806,
+   "A": {
+    "hw_median": 0.19842982228544837,
+    "rank_width_places": 54.0,
+    "rank_width_frac": 0.2660098522167488,
+    "unresolvable": 0.34009657123347803
+   },
+   "B_pooled": {
+    "hw_median": 0.15734241929360837,
+    "rank_width_places": 40.02499999999999,
+    "rank_width_frac": 0.19716748768472903,
+    "unresolvable": 0.25215822074818317
+   }
+  }
+ },
+ "note": "E15 legal-limit scenario only; E16 shares are medians over systems and fleet means of per-system shares (energy fraction of each system's electricity)"
+}

@@ -79,6 +79,13 @@
 | `code/p5_bib_paper.py` | 1949 | 36cea701410b8d00 |
 | `code/p5_check_numbers.py` | 5479 | edec89190ebf381e |
 | `code/p5_package.py` | 19380 | d46b310108787ec6 |
+| `code/p5_selfcheck.py` | 5352 | 741ebe7302f3e516 |
+| `code/p5b_check_numbers.py` | 5476 | ceed3c68bacebdd2 |
+| `code/p5b_e15_e16.py` | 5394 | 498dba00bc09c8e0 |
+| `code/p5b_numbers.py` | 3995 | c915fcf27245a2c8 |
+| `code/p5b_package.py` | 19772 | 29f50b41e4285e76 |
+| `code/p5b_selfcheck.py` | 6499 | 73bb9d2bfcd1969d |
+| `code/p5b_tables.py` | 1295 | 1c410c0289a36d0d |
 | `code/selfcheck.py` | 2764 | 6b3d2ac28e215027 |
 | `code/verify_refs.py` | 3253 | 8d56e24d8dda8626 |
 | `data/P2/_sens_h3h4.csv` | 3887 | 66a2e8e814d55880 |
@@ -139,6 +146,8 @@
 | `data/P4/postreview_E14.csv` | 619 | ddbf2cb1ca83221c |
 | `data/P4/postreview_E14.json` | 1315 | 0df287775771f86c |
 | `data/P4/sensitive_scan.json` | 598 | 744d8adba9b62385 |
+| `data/P5/numbers_v5b.json` | 121025 | 06877ec65ade77ef |
+| `data/P5/postreview_E15_E16.json` | 3823 | ccac06d5adfd0cdc |
 | `LICENSE` | 1214 | af5b69499c8113bc |
 | `logs/fetch_log.tsv` | 322074 | 959ac4f425fea16e |
 | `paper/fig1_method_v5.pdf` | 22019 | ebfe3ff14a3158fa |
@@ -151,10 +160,10 @@
 | `paper/figS_drift.pdf` | 24097 | fcbd312c4c421dbc |
 | `paper/figS_e12_curve.pdf` | 21925 | ab525f47d8bf56a6 |
 | `paper/main.bbl` | 13433 | 3b953feece048516 |
-| `paper/main.tex` | 34061 | d04f80ffb737e3bf |
-| `paper/numbers.tex` | 18506 | 72596bb2796c87f0 |
+| `paper/main.tex` | 35787 | 7077cee8c3c62ba0 |
+| `paper/numbers.tex` | 19144 | 36944fefddb8c605 |
 | `paper/refs.bib` | 12501 | 0d1348b3e6eaa482 |
-| `paper/supplementary.tex` | 20879 | ee433fde20ed8a81 |
+| `paper/supplementary.tex` | 21696 | da7d521ac9879708 |
 | `paper/tab_bench_s.tex` | 434 | 3ea6dd849cc09882 |
 | `paper/tab_drift_s.tex` | 1055 | b3cbeb568f93e4c1 |
 | `paper/tab_e12.tex` | 618 | a8e377cadcdac836 |
@@ -163,8 +172,10 @@
 | `paper/tab_layerB_s.tex` | 805 | 0240f3b4119eafc0 |
 | `paper/tab_resolution.tex` | 516 | 05724cedeee356b4 |
 | `paper/tab_scen.tex` | 1200 | 448e3c4015b7fdea |
-| `paper/tab_sensitivity_s.tex` | 1727 | 453aca4750f7fa4b |
+| `paper/tab_sensitivity_s.tex` | 2547 | 1dd289462b1980cf |
 | `paper/tab_x_s.tex` | 573 | 0ebeb4b820de7b62 |
+| `prespecification/PLAN4_N08.md` | 3288 | d7e107a616961295 |
+| `prespecification/PLAN4_N08.sha256` | 105 | 1e12f8f5c738bf5e |
 | `prespecification/POSTREVIEW_PLAN2_N08.md` | 5906 | a33a56a4dcb302f1 |
 | `prespecification/POSTREVIEW_PLAN2_N08.sha256` | 116 | 582d4c4d01e76edf |
 | `prespecification/POSTREVIEW_PLAN3_N08.md` | 5819 | 2f8efb31c398b785 |
@@ -175,4 +186,4 @@
 | `prespecification/PREREG_M2_DRIFT_N08.sha256` | 115 | e0ae9f589d8756c6 |
 | `prespecification/PREREG_P2_N08.md` | 14466 | 1d267116c137a1a3 |
 | `prespecification/PREREG_P2_N08.sha256` | 109 | 21670b8603565ee0 |
-| `README.md` | 2902 | 6034922ce93512af |
+| `README.md` | 2968 | de7a14cffa3dfde6 |

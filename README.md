@@ -8,9 +8,9 @@ We acknowledge the HeatpumpMonitor.org contributors and the OpenEnergyMonitor co
 ## Layout
 - `code/` — all analysis scripts, in stage order: `b*` (exploration year), `p0_*`–`p4_*`. Scripts `p0_novelty.py`, `p0_refs.py`, `p0_venue_oa.py`, `p3_ate_refs.py`, `p3_abstracts.py` need an OpenAlex helper (`_tools/frontier_common.py`) that is not included; they only support the literature search.
 - `data/P2` — derived tables of the analysis year (per-system summaries, Monte Carlo results, rank intervals).
-- `data/P3`, `data/P4` — drift sensitivity, further exploratory checks (E1–E14), numbers used in the paper (`data/P4/numbers_v5.json`, rendered to `paper/numbers.tex`).
+- `data/P3`, `data/P4` — drift sensitivity, further exploratory checks (E1–E14); `data/P5` — E15/E16 sensitivity to q_p and power factor and the numbers used in the paper (`data/P5/numbers_v5b.json`, rendered to `paper/numbers.tex`).
 - `paper/` — LaTeX source of the submitted manuscript and supplementary material (same files as the journal submission, without the corresponding-author e-mail line).
-- `prespecification/` — the five pre-specification documents with SHA-256 hashes and time stamps.
+- `prespecification/` — the six pre-specification documents with SHA-256 hashes and time stamps.
 - `bench/` — digitised bench data with sources.
 
 ## Reproduce from derived tables

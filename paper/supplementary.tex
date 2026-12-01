@@ -145,7 +145,7 @@ The top decile is \topN{} systems in the analysis year and 35 in the other year;
 
 \section{Sensitivity analyses}
 \label{s:sens}
-Table~\ref{tab:s-sens} lists the \nSensVar{} pre-specified variants and the two main configurations.
+Table~\ref{tab:s-sens} lists the \nSensVar{} pre-specified variants and the two main configurations, followed by exploratory rows for $q_p$ and the power factor.
 Each variant targets one assumption and acts only on the layer it modifies.
 The triangular distribution replaces the rectangular one; D lets half of the heat-meter error vary from day to day; the in-service variant doubles all limits.
 Four electricity variants replace the $\pm$\litMidB{}\,\% bound: $\pm$1\,\%, $\pm$2.5\,\%, $\pm$10\,\% below $I_{\min}$, and no registration below $I_{\min}$.
@@ -156,6 +156,8 @@ $^{a}$The rows for $\pm$1\,\% electricity and Axioma 2\,K print the same rank in
 A diagnostic rerun of the random stream reproduced both draw matrices: they differ (median correlation between matching columns near zero), and the electricity configuration of each row is as labelled.
 Both have a median rank interval of exactly \diagWidth{} places, and rank intervals are integers, so the share of the fleet is identical; the other columns are shown with two decimals and differ.
 The coincidence arises because a smaller electricity error and a smaller $\Delta\Theta_{\min}$ for Axioma meters both narrow the legal-limit half-width by a similar amount (Table~\ref{tab:s-sens}).
+
+$^{c}$Exploratory rows (not pre-specified) use the same random draws as the main configuration and were not bootstrapped. A permanent flow rate of \cQpLo{} or \cQpHi{}\,m$^3$/h for every meter changed the heat-weighted flow limit from \qpAfLo{} to \qpAfHi{}\,\% and the median legal-limit half-width from $\pm$\qpHwLo{} to $\pm$\qpHwHi{}; the flow term contributed a median \qpFlowShare{}\,\% of the variance of the heat error. Power factors from \cPfLo{} to \cPfHi{} placed a median \pfLtIminLo{}--\pfLtIminHi{}\,\% of a system's electricity below $I_{\min}$ and \pfMidLo{}--\pfMidHi{}\,\% between $I_{\min}$ and $I_{tr}$; median half-widths stayed at $\pm$\pfHwALo{} (legal limits) and $\pm$\pfHwBLo{} (pooled bench), and rank intervals did not change.
 
 \begin{table}[h]
 \centering
